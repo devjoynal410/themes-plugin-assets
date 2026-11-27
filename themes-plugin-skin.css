@@ -1,0 +1,557 @@
+/* Themes Plugin v16 — themebari maroon palette (#b1063b), Hind Siliguri first, production-ready: OG/Twitter/JSON-LD, WhatsApp newsletter join (no dead form). Based on v15. No themebari content, logo, testimonials, prices or address copied. */
+:root{
+  --navy:#b1063b; --navy-dark:#8f0530; --navy-soft:#fff0f3;
+  --indigo:#b1063b; --indigo-dark:#8f0530; --indigo-light:#e11d48; --violet:#e11d48; --emerald:#10B981;
+  --gold:#b1063b; --gold-light:#e11d48; --gold-soft:#fff0f3;
+  --crimson:#b1063b; --crimson-light:#e11d48; --pink:#ffe4e8; --pink-soft:#fff0f3; --pink-pale:#ffe4e8; --rose:#e11d48;
+  --ink:#0F172A; --muted:#64748B; --line:#E2E8F0; --bg:#ffffff; --bg-soft:#ffe4e8;
+  --radius:14px; --shadow:0 6px 24px rgba(177,6,59,.10); --shadow-sm:0 2px 10px rgba(177,6,59,.08);
+  --section-pad:56px;
+}
+/* ===== THEME SETTINGS — রং / ডিজাইন বদলাতে শুধু এখানকার মান বদলান =====
+   --crimson = মূল রং (বাটন, লিংক), --crimson-light = হালকা রং,
+   --pink-soft = হালকা গোলাপি ব্যাকগ্রাউন্ড, --ink = লেখার রং,
+   --radius = কোণার গোলভাব, --section-pad = সেকশনের উপর-নিচের ফাঁকা জায়গা */
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;padding-top:72px;font-family:'Hind Siliguri','Nirmala UI','Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+html,body{overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy);text-decoration:none}
+a:hover{color:var(--gold)}
+h1,h2,h3{color:#0F172A;line-height:1.25;margin:0 0 .6em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:200}
+.skip-link:focus{left:10px;top:10px;color:#fff}
+/* ---------- Header ---------- */
+/* v8: position:fixed (not sticky) — sticky breaks live because html/body carry overflow-x:hidden, which fixed positioning is not affected by. Body padding-top (72px desktop / 64px mobile) keeps content from hiding under the fixed header. */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:100;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 8px rgba(177,6,59,.06)}
+.header-inner{display:flex;align-items:center;gap:24px;height:72px}
+.site-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.site-logo img{height:46px;width:auto}
+.site-logo .logo-text{font-size:26px;font-weight:800;color:var(--navy);letter-spacing:-.5px;line-height:1}
+.site-logo .logo-text span{color:var(--gold)}
+.site-logo .logo-tag{font-size:11px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:10px 13px;font-weight:600;font-size:15px;color:var(--navy);border-radius:8px;text-transform:uppercase}
+.main-nav a:hover,.main-nav a.active{background:var(--navy-soft);color:var(--navy)}
+.main-nav a.cta{background:var(--crimson);color:#fff}
+.main-nav a.cta:hover{background:var(--crimson-light);color:#fff}
+.nav-toggle{display:none;margin-left:0;background:var(--crimson);color:#fff;border:0;border-radius:8px;width:44px;height:44px;font-size:22px;cursor:pointer;line-height:1}
+/* ---------- Header controls: dark-mode toggle + Translate pill (v6, themebari position: right of menu) ---------- */
+.header-controls{position:relative;display:flex;align-items:center;gap:10px;margin-left:0;flex-shrink:0}
+.dark-toggle{background:none;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;font-size:20px;line-height:1;cursor:pointer;color:#111111;display:flex;align-items:center;justify-content:center;padding:0}
+.dark-toggle:hover{border-color:var(--crimson);color:var(--crimson)}
+/* v18: Google Translate Element widget REMOVED completely — it DID render in the owner's real
+   Chrome and its white "Select Language" dropdown broke out of the maroon pill. Our own
+   language-list panel (v15) is the only Translate control now. */
+.translate-widget{display:flex;align-items:center;gap:6px;background:var(--crimson);color:#fff;border-radius:999px;padding:6px 8px 6px 14px;font-weight:700;font-size:14px;white-space:nowrap;cursor:pointer}
+.translate-widget:hover{background:var(--crimson-light)}
+.translate-widget .tr-globe{font-size:15px;line-height:1}
+.translate-widget .tr-label{font-weight:700}
+/* v15 Translate panel: a themebari-style dropdown LIST of language names (clickable links to the
+   translate.goog proxy). Google's widget failed to render 3x (v7/v13/v14) and a <select> fallback
+   failed too, so this panel is the PRIMARY control. Anchored to .header-controls (position:relative). */
+/* v27 Translate MEGA MENU (was a 230px single-column dropdown list): wide multi-column grid. */
+.translate-panel{position:absolute;top:calc(100% + 8px);right:0;z-index:200;display:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 12px 32px rgba(0,0,0,.20);width:min(680px,calc(100vw - 24px));max-height:calc(100vh - 120px);overflow-y:auto}
+.translate-panel.open{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.tp-panel-head{grid-column:1 / -1;margin:0 0 10px;padding:0 12px;font-size:15px;font-weight:700;color:var(--ink)}
+.translate-panel a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink);font-size:14px;font-weight:400;text-decoration:none;white-space:nowrap}
+.translate-panel a:hover{background:#fff0f3;color:var(--crimson)}
+.translate-panel a.tp-lang-current{font-weight:700}
+/* ---------- Dark mode (v6): toggled by .dark-mode on <body>, saved in localStorage ---------- */
+body.dark-mode{background:#0F172A;color:#E2E8F0}
+body.dark-mode h1,body.dark-mode h2,body.dark-mode h3{color:#ffffff}
+body.dark-mode a{color:#f9a8c1}
+body.dark-mode .site-header{background:#1E293B;border-color:#334155}
+body.dark-mode .main-nav a{color:#e8e8e8}
+body.dark-mode .main-nav a:hover,body.dark-mode .main-nav a.active{background:#2c2c2c;color:#ffffff}
+body.dark-mode .dark-toggle{color:#f5f5f5;border-color:#555555}
+body.dark-mode .dark-toggle:hover{border-color:var(--crimson-light);color:var(--crimson-light)}
+body.dark-mode .translate-widget{background:var(--crimson)}
+body.dark-mode .translate-panel{background:#1E293B;border-color:#334155}
+body.dark-mode .translate-panel a{color:#E2E8F0}
+body.dark-mode .translate-panel a:hover{background:#4A0E22;color:#f9a8c1}
+body.dark-mode .translate-panel .tp-panel-head{color:#ffffff}
+body.dark-mode .hero{background:linear-gradient(135deg,#2A0A14 0%,#0F172A 55%,#4A0E22 100%);color:#f5f5f5}
+body.dark-mode .hero h1{color:#ffffff}
+body.dark-mode .hero p{color:#e0e0e0}
+body.dark-mode .section.soft{background:#1a1a1a}
+body.dark-mode .section-head p,body.dark-mode .why-item p,body.dark-mode .feature-item p,body.dark-mode .post-card .card-snippet,body.dark-mode .post-card .card-meta{color:#bdbdbd}
+body.dark-mode .post-card,body.dark-mode .why-item,body.dark-mode .feature-item,body.dark-mode .cat-tile,body.dark-mode .shop-tile,body.dark-mode .explainer article,body.dark-mode .popular-list li{background:#1E293B;border-color:#334155}
+body.dark-mode .post-card h3 a,body.dark-mode .cat-tile,body.dark-mode .shop-tile h3{color:#ffffff}
+body.dark-mode .shop-tile p{color:#bdbdbd}
+body.dark-mode .cat-txt{color:#ffffff}
+body.dark-mode .cat-txt span{color:#bdbdbd}
+body.dark-mode .cat-ico{filter:saturate(.85) brightness(.92)}
+body.dark-mode .about-strip p{color:#e0e0e0}
+body.dark-mode .btn-preview{background:#1E293B;border-color:var(--crimson-light);color:#f9a8c1}
+body.dark-mode .post-full{background:#0F172A}
+body.dark-mode .post-full .post-meta{color:#bdbdbd}
+body.dark-mode .post-actions{background:#2A0A14;border-color:#4A0E22}
+body.dark-mode .newsletter{background:#4A0E22}
+body.dark-mode .newsletter form{background:#2c2c2c}
+body.dark-mode .newsletter input{background:#2c2c2c;color:#f5f5f5}
+body.dark-mode .mobile-nav{background:#1E293B}
+body.dark-mode .mobile-nav a{color:#f5f5f5;border-color:#333333}
+body.dark-mode .mobile-nav .close-nav{color:#f5f5f5}
+body.dark-mode .site-footer{background:#1E293B;color:#CBD5E1}
+body.dark-mode .whatsapp-bubble{background:#1E293B;color:#f5f5f5;border-color:#334155}
+body.dark-mode .premium-card{background:#1E293B;border-color:#333333}
+body.dark-mode .premium-card p{color:#bdbdbd}
+body.dark-mode .review-empty{background:#1E293B;border-color:#334155}
+body.dark-mode .reviewer{color:#f1f5f9}
+body.dark-mode .site-footer h3{color:#ffffff}
+body.dark-mode .site-footer a{color:#d0d0d0}
+body.dark-mode .about-strip{background:#1E293B}
+body.dark-mode .footer-contact b{color:#ffffff}
+body.dark-mode .tp-empty-state,body.dark-mode .status-msg{background:#2A0A14;border-color:#4A0E22}
+body.dark-mode .tp-empty-state p{color:#d0d0d0}
+.mobile-nav{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:#fff;z-index:300;box-shadow:-8px 0 30px rgba(0,0,0,.18);transform:translateX(105%);transition:transform .25s ease;padding:20px;display:flex;flex-direction:column}
+.mobile-nav.open{transform:translateX(0)}
+.mobile-nav .close-nav{align-self:flex-end;background:none;border:0;font-size:26px;cursor:pointer;color:var(--navy)}
+.mobile-nav ul{list-style:none;margin:16px 0 0;padding:0}
+.mobile-nav a{display:block;padding:13px 8px;font-weight:700;font-size:17px;color:var(--navy);border-bottom:1px solid var(--line);text-transform:uppercase;letter-spacing:.4px}
+/* v10: email must render lowercase — the mobile menu uppercases all links */
+.mobile-nav a[href^='mailto:'],.footer-contact a[href^='mailto:']{text-transform:none}
+.nav-overlay{position:fixed;inset:0;background:rgba(60,10,30,.45);z-index:250;display:none}
+.nav-overlay.show{display:block}
+/* ---------- Hero (v21: PROFESSIONAL TWO-COLUMN — left: about the owner, right: professional image.
+     v16 pale-pink/white hero, dark text kept. v23: search pill + suggestions + popular row REMOVED by owner request.) ---------- */
+.hero{background:linear-gradient(135deg,#fff0f3 0%,#ffffff 60%,#ffe4e8 100%);color:#252525;padding:64px 0 56px;text-align:left}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-about{min-width:0}
+.hero h1{color:#161616;font-size:clamp(28px,4.5vw,46px);font-weight:800;margin-bottom:12px;line-height:1.25}
+.hero-eyebrow{color:#b1063b;font-weight:800;letter-spacing:2px;font-size:13px;text-transform:uppercase;margin:0 0 14px!important}
+.hero h1 .gold{color:#b1063b}
+.hero p{max-width:720px;margin:0 auto 26px;color:#444444;font-size:clamp(15px,2vw,18px)}
+.hero-about p{margin:0 0 20px;max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 20px}
+.hero-cta .btn{flex:0 1 auto;padding:12px 22px;font-size:15px}
+.hero-about .hero-trust{margin:0!important;text-align:left}
+/* v21: professional image panel (replaces the old CSS mockup) */
+.hero-visual{min-width:0}
+.hero-image-card{position:relative;margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.hero-image-card img{display:block;width:100%;height:auto}
+.hero-image-card figcaption{padding:12px 16px;font-size:14px;font-weight:700;text-align:center}
+.hero-image-card figcaption a{color:var(--crimson)}
+.hero-image-card figcaption a:hover{color:var(--crimson-light)}
+.hero-badge{position:absolute;z-index:2;background:var(--crimson);color:#fff;font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.hero-badge.badge-tl{top:14px;left:14px}
+.hero-badge.badge-br{bottom:54px;right:14px;background:#25D366}
+.hero-trust{margin:16px auto 0!important;font-size:14px;font-weight:600;color:#252525}
+.hero-trust b{color:#10B981}
+/* v21: image card keeps its light frame in dark mode so the illustration stays readable */
+body.dark-mode .hero-image-card{background:#fff}
+body.dark-mode .hero-image-card figcaption{color:#252525}
+body.dark-mode .hero-image-card figcaption a{color:var(--crimson)}
+.hero-stats{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-top:30px}
+.hero-stats div{text-align:center}
+.hero-stats b{display:block;font-size:24px;color:var(--crimson)}
+.hero-stats span{font-size:13px;color:#666666}
+/* ---------- Sections ---------- */
+.section{padding:var(--section-pad) 0}
+.section.soft{background:var(--bg-soft)}
+.section.gold-soft{background:var(--gold-soft)}
+.section-head{text-align:center;max-width:720px;margin:0 auto 36px}
+.section-head h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:8px}
+.section-head p{color:var(--muted);margin:0}
+.section-head .eyebrow{display:inline-block;color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px;margin-bottom:8px}
+/* ---------- Template grid (Blog widget) ---------- */
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.post-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.post-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+/* v10: subtle hover lift on all cards/tiles site-wide */
+.feature-item,.cat-tile,.shop-tile,.explainer article{transition:transform .18s ease,box-shadow .18s ease}
+.feature-item:hover,.cat-tile:hover,.shop-tile:hover,.explainer article:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(177,6,59,.16)}
+.post-card .card-thumb{aspect-ratio:16/9;overflow:hidden;background:var(--navy-soft)}
+.post-card .card-thumb img{width:100%;height:100%;object-fit:cover}
+.post-card .card-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.post-card .card-labels{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.post-card h3{font-size:18px;margin:0 0 8px}
+.post-card h3 a{color:var(--navy)}
+.post-card .card-meta{font-size:13px;color:var(--muted);margin-bottom:12px}
+.post-card .card-snippet{font-size:14px;color:var(--muted);margin:0 0 16px;flex:1}
+.card-actions{display:flex;gap:10px;margin-top:auto}
+.btn{display:inline-block;text-align:center;padding:11px 16px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid transparent;cursor:pointer}
+.btn-buy{flex:1;background:var(--crimson);color:#fff}
+.btn-buy:hover{background:var(--crimson-light);color:#fff}
+.btn-preview{flex:1;background:#fff;border-color:var(--navy);color:var(--navy)}
+.btn-preview:hover{background:var(--navy-soft)}
+.btn-gold{background:var(--crimson);color:#fff}
+/* v10: solid crimson buttons must ALWAYS have white text — the dark-mode link colour
+   (body.dark-mode a) and footer link colour previously overrode .btn-gold/.btn-buy,
+   which rendered the About-strip and footer buttons as blank magenta rectangles. */
+.btn-buy,.btn-gold,.btn-pink,.newsletter button{color:#fff!important}
+.btn-pink{background:#b1063b;color:#fff}
+.btn-pink:hover{background:#8f0530;color:#fff}
+.btn-gold:hover{background:var(--crimson-light)}
+/* Full post (item page) */
+.post-full{max-width:820px;margin:0 auto;background:#fff}
+.post-full h1{font-size:clamp(26px,4vw,38px)}
+.post-body h2{font-size:22px;margin:26px 0 8px}
+.post-full .post-meta{color:var(--muted);font-size:14px;margin-bottom:18px}
+.post-full .post-body img{border-radius:12px}
+.post-full .post-labels{margin:24px 0;font-size:14px}
+.post-full .post-labels a{display:inline-block;background:var(--navy-soft);padding:5px 11px;border-radius:999px;margin:0 6px 6px 0;font-size:13px;font-weight:600}
+/* ---------- v50: light two-column product page (themebari-style) ---------- */
+body.tp-product-page{background:#eef1f4}
+body.tp-product-page.dark-mode{background:#eef1f4;color:var(--ink)}
+.post-full.post-product{max-width:1120px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0 28px;padding:28px 32px;border:1px solid var(--line);border-radius:16px}
+.post-full.post-product>*{grid-column:1;min-width:0}
+.post-full.post-product>.post-sidebar{grid-column:2;grid-row:1/span 30}
+body.tp-product-page .post-full{background:#ffffff;color:var(--ink)}
+body.tp-product-page.dark-mode .post-full{background:#ffffff}
+body.tp-product-page.dark-mode .post-full h1,body.tp-product-page.dark-mode .post-full h2,body.tp-product-page.dark-mode .post-full h3{color:#0F172A}
+body.tp-product-page.dark-mode .post-full a{color:var(--navy)}
+body.tp-product-page.dark-mode .post-full a:hover{color:var(--crimson)}
+body.tp-product-page.dark-mode .post-full .btn-preview{background:#fff;border-color:var(--navy);color:var(--navy)}
+body.tp-product-page.dark-mode .post-actions{background:var(--gold-soft);border-color:#f9a8c1}
+body.tp-product-page.dark-mode .post-full .post-labels a{background:var(--navy-soft);color:#0F172A}
+.post-sidebar{position:sticky;top:88px;align-self:start;display:grid;gap:16px}
+.side-card{background:#ffffff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.side-price-label{font-size:13px;color:var(--muted);margin:0 0 2px}
+.side-price{font-size:34px;font-weight:800;color:var(--crimson);margin:0 0 12px}
+.side-price .tp-from{font-size:15px;font-weight:600;color:var(--muted)}
+.post-sidebar .post-actions{margin:0 0 10px}
+.post-sidebar .post-actions .btn-buy{width:100%;justify-content:center}
+.side-wa{width:100%;justify-content:center}
+.side-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.side-card h3{font-size:16px;margin:0 0 10px}
+.side-card ul{list-style:none;margin:0;padding:0}
+.side-card li{font-size:14px;margin-bottom:8px}
+.post-body .feature-list{list-style:none;margin:0 0 8px;padding:0;columns:2;column-gap:28px}
+.post-body .feature-list li{break-inside:avoid;margin:0 0 10px;padding-left:26px;position:relative}
+.post-body .feature-list li::before{content:'\2713';position:absolute;left:0;top:0;color:var(--crimson);font-weight:800}
+.screenshot-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 8px}
+.screenshot-grid img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+/* v54: spec cards (themebari-style 3+1) for the eShop Green post body */
+.spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.spec-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 12px;text-align:center;box-shadow:0 1px 3px rgba(15,23,42,.08)}
+body.tp-product-page .post-full .spec-card h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:0 0 6px}
+.spec-card p{font-size:16px;font-weight:700;margin:0;color:#0F172A}
+.spec-card.spec-release{grid-column:2}
+/* v56: circular share icons + related-posts card grid (themebari-style) */
+.share-icons{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.share-icons a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;color:#fff;font-weight:700;font-size:15px;text-decoration:none}
+.share-icons a.sh-fb{background:#1877F2}
+.share-icons a.sh-x{background:#000}
+.share-icons a.sh-pin{background:#E60023}
+.share-icons a.sh-in{background:#0A66C2}
+.share-icons a.sh-wa{background:#25D366}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 8px}
+.related-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.related-card img{width:100%;height:150px;object-fit:cover;display:block}
+.related-card p{margin:0;padding:10px 12px;font-size:14px;font-weight:600;color:#0F172A}
+.related-card p a{color:#0F172A;text-decoration:none}
+@media (max-width:560px){
+.post-body .feature-list{columns:1}
+.screenshot-grid{grid-template-columns:1fr}
+.spec-grid{grid-template-columns:1fr}
+.spec-card.spec-release{grid-column:auto}
+.related-grid{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+.post-full.post-product{grid-template-columns:1fr;padding:20px}
+.post-full.post-product>.post-sidebar{grid-column:1;grid-row:auto;position:static}
+}
+.post-actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0;padding:20px;background:var(--gold-soft);border:1px solid #f9a8c1;border-radius:12px}
+.post-actions .btn{flex:1;min-width:180px}
+/* Why buy / features / categories */
+.why-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.why-item,.feature-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;text-align:center;box-shadow:var(--shadow-sm)}
+.why-item .icon,.feature-item .icon{font-size:30px;margin-bottom:10px}
+.feature-item .icon svg{width:32px;height:32px;stroke:var(--crimson);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.why-item h3,.feature-item h3{font-size:16px;margin-bottom:6px}
+.why-item p,.feature-item p{font-size:14px;color:var(--muted);margin:0}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+/* v26: horizontal reference-style tiles, 4 columns */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat-tile{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-align:left;font-weight:700;color:var(--navy);box-shadow:var(--shadow-sm)}
+.cat-tile:hover{border-color:var(--gold);background:var(--gold-soft)}
+.cat-ico{flex:0 0 52px;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#ffe4e8}
+.cat-ico svg{width:26px;height:26px;stroke:#b1063b;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cat-tile:nth-child(5n+2) .cat-ico{background:#f3e8ff}
+.cat-tile:nth-child(5n+2) .cat-ico svg{stroke:#7c3aed}
+.cat-tile:nth-child(5n+3) .cat-ico{background:#dbeafe}
+.cat-tile:nth-child(5n+3) .cat-ico svg{stroke:#2563eb}
+.cat-tile:nth-child(5n+4) .cat-ico{background:#dcfce7}
+.cat-tile:nth-child(5n+4) .cat-ico svg{stroke:#16a34a}
+.cat-tile:nth-child(5n+5) .cat-ico{background:#fef3c7}
+.cat-tile:nth-child(5n+5) .cat-ico svg{stroke:#d97706}
+.cat-txt{display:block;min-width:0;font-size:16px;font-weight:700;color:var(--navy);line-height:1.35}
+.cat-txt span{display:block;font-size:13px;color:var(--muted);font-weight:500;margin-top:2px}
+.explainer{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.explainer article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+.learn-thumb{margin:-24px -24px 18px;aspect-ratio:16/9;overflow:hidden;border-radius:var(--radius) var(--radius) 0 0;background:var(--navy-soft)}
+.learn-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.explainer h3{font-size:18px;min-height:45px}
+.explainer article>p:first-of-type{flex:1}
+/* Newsletter */
+.newsletter{background:var(--crimson);color:#fff;text-align:center}
+.newsletter h2{color:#fff}
+.newsletter p{color:#fff0f3}
+.newsletter form{max-width:520px;margin:22px auto 0;display:flex;background:#fff;border-radius:999px;overflow:hidden}
+.newsletter input{flex:1;border:0;border-radius:999px 0 0 999px;padding:14px 16px;font-size:15px;outline:none;min-width:0}
+.newsletter button{border:0;border-radius:0 999px 999px 0;background:var(--crimson);color:#fff;font-weight:800;padding:0 22px;cursor:pointer}
+.btn-whatsapp-join{display:inline-block;background:#25D366;color:#fff!important;font-weight:800;padding:14px 28px;border-radius:999px;font-size:16px;margin-top:8px}
+.btn-whatsapp-join:hover{background:#1EBE5B;color:#fff!important}
+/* Sidebar / popular posts */
+.sidebar{max-width:820px;margin:40px auto 0}
+.sidebar h2{font-size:22px}
+.popular-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.popular-list li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.popular-list a{font-weight:600}
+/* ---------- Footer ---------- */
+.site-footer{background:#fff0f3;color:#333333;margin-top:0;border-top:1px solid var(--line)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px;padding:36px 0 24px}
+.site-footer .section{padding:0}
+.site-footer h3{color:#111111;font-size:17px;margin-bottom:14px}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:9px}
+.site-footer a{color:#333333}
+.site-footer a:hover{color:var(--crimson)}
+.footer-about img{height:44px;width:auto;margin-bottom:12px}
+.social-icons{display:flex;gap:10px;margin-top:14px}
+.social-icons a{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--pink);color:var(--crimson);font-size:19px}
+.social-icons a:hover{background:var(--crimson);color:#fff}
+.footer-contact .btn{margin:6px 6px 0 0}
+.footer-about p{font-size:14px;margin:0 0 14px}
+.footer-contact p{font-size:14px;margin:0 0 8px}
+.footer-contact b{color:#0F172A}
+.footer-bottom{border-top:1px solid #f9a8c1;padding:18px 0 28px;font-size:13px;display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.footer-bottom a{color:#333333}
+/* WhatsApp float */
+.whatsapp-wrap{position:fixed;right:18px;bottom:18px;z-index:150;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.whatsapp-bubble{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.15);white-space:nowrap}
+.whatsapp-float{background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 6px 20px rgba(0,0,0,.28);flex-shrink:0}
+.whatsapp-float:hover{color:#fff;transform:scale(1.06)}
+/* v28: bubble can be dismissed (x) and auto-collapses after 8s — stops it covering page content. Circle click brings it back. */
+.whatsapp-bubble{position:relative;padding-right:32px}
+.whatsapp-bubble-x{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font-size:19px;line-height:1;cursor:pointer;padding:4px 7px}
+.whatsapp-bubble-x:hover{color:var(--crimson)}
+.whatsapp-wrap.bubble-hidden .whatsapp-bubble{display:none}
+/* ---------- v31: ON-BLOG CART + CHECKOUT (no external store links) ---------- */
+.card-price{font-size:20px;font-weight:800;color:var(--crimson);margin:0 0 12px}
+.card-price:empty{display:none}
+.card-price .tp-from{font-size:13px;font-weight:600;color:var(--muted)}
+.card-actions .btn-buy,.post-actions .btn-buy{font-family:inherit}
+/* header cart button */
+.cart-btn{position:relative;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:19px;cursor:pointer;flex-shrink:0}
+.cart-btn:hover{border-color:var(--crimson);color:var(--crimson)}
+.cart-count{position:absolute;top:-5px;right:-5px;min-width:19px;height:19px;padding:0 4px;border-radius:999px;background:var(--crimson);color:#fff;font-size:11px;font-weight:800;line-height:19px;text-align:center}
+/* cart drawer + overlay */
+.tp-cart-overlay{position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:400;display:none}
+.tp-cart-overlay.show{display:block}
+.tp-cart-drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,92vw);background:#fff;z-index:401;box-shadow:-10px 0 34px rgba(0,0,0,.22);transform:translateX(105%);transition:transform .28s ease;display:flex;flex-direction:column}
+.tp-cart-drawer.open{transform:translateX(0)}
+.tp-cart-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.tp-cart-head h3{margin:0;font-size:19px}
+.tp-cart-close{border:0;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:var(--muted);padding:4px 8px}
+.tp-cart-close:hover{color:var(--crimson)}
+.tp-cart-body{flex:1;overflow-y:auto;padding:16px 20px}
+.tp-cart-empty{text-align:center;color:var(--muted);padding:36px 10px}
+.tp-cart-empty p{margin:0 0 16px;font-size:15px}
+.tp-cart-item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tp-cart-item:last-child{border-bottom:0}
+.tp-cart-thumb{width:72px;height:54px;object-fit:cover;border-radius:8px;flex-shrink:0;background:var(--pink-soft)}
+.tp-cart-info{flex:1;min-width:0}
+.tp-cart-name{font-weight:700;font-size:15px;margin:0 0 4px}
+.tp-cart-name a{color:var(--ink);text-decoration:none}
+.tp-cart-plan{width:100%;margin:6px 0;padding:7px 8px;border:1px solid var(--line);border-radius:8px;font-size:13px;background:#fff;color:var(--ink)}
+.tp-cart-plan-label{font-size:13px;color:var(--muted)}
+.tp-cart-row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.tp-qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.tp-qty button{width:30px;height:30px;border:0;background:#fff;font-size:16px;cursor:pointer;color:var(--ink)}
+.tp-qty button:hover{background:var(--pink-soft);color:var(--crimson)}
+.tp-qty span{min-width:28px;text-align:center;font-weight:700;font-size:14px}
+.tp-cart-line-total{font-weight:800;font-size:15px;color:var(--crimson)}
+.tp-cart-remove{border:0;background:transparent;color:var(--muted);font-size:18px;cursor:pointer;padding:2px 6px;line-height:1;align-self:flex-start}
+.tp-cart-remove:hover{color:var(--crimson)}
+.tp-cart-foot{border-top:1px solid var(--line);padding:16px 20px 20px;background:#fff}
+.tp-cart-total-row{display:flex;justify-content:space-between;font-size:17px;font-weight:800;margin-bottom:14px}
+.tp-cart-foot .btn{display:block;width:100%;margin-bottom:10px}
+.tp-cart-foot .btn-preview{width:100%;margin-bottom:0}
+/* checkout + thank-you views (hidden until opened) */
+.tp-checkout,.tp-thankyou{display:none;padding:40px 0 64px}
+body.tp-view-checkout .hero,
+body.tp-view-checkout #main,
+body.tp-view-checkout section.section,
+body.tp-view-checkout footer.site-footer{display:none!important}
+body.tp-view-checkout .tp-checkout{display:block}
+body.tp-view-thankyou .hero,
+body.tp-view-thankyou #main,
+body.tp-view-thankyou section.section,
+body.tp-view-thankyou footer.site-footer{display:none!important}
+body.tp-view-thankyou .tp-thankyou{display:block}
+.tp-back{display:inline-block;margin-bottom:16px;color:var(--crimson);font-weight:700;text-decoration:none}
+.tp-back:hover{text-decoration:underline}
+.tp-checkout h2,.tp-thankyou h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 20px}
+.tp-checkout-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}
+.tp-field{margin-bottom:16px}
+.tp-field label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.tp-field input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:9px;font-size:15px;font-family:inherit;color:var(--ink);background:#fafafa}
+.tp-field input:focus{outline:2px solid var(--crimson-light);border-color:var(--crimson);background:#fff}
+.tp-field .tp-err{display:none;color:#dc2626;font-size:13px;margin-top:5px}
+.tp-field.tp-invalid input{border-color:#dc2626}
+.tp-field.tp-invalid .tp-err{display:block}
+.tp-bkash{border:1px solid #f9a8c1;background:#fff0f3;border-radius:12px;padding:16px 18px;margin:0 0 16px}
+.tp-bkash h3{margin:0 0 8px;font-size:17px;color:var(--crimson)}
+.tp-bkash-num{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:20px;font-weight:800;margin:6px 0 10px}
+.tp-bkash-num button{border:1px solid var(--crimson);background:#fff;color:var(--crimson);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer}
+.tp-bkash-num button:hover{background:var(--crimson);color:#fff}
+.tp-bkash ol{margin:0;padding-left:20px;font-size:14px;line-height:1.7}
+.tp-bkash .tp-copied{color:#15803d;font-size:13px;font-weight:700;display:none}
+.tp-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow-sm)}
+.tp-card>h3{margin:0 0 4px;font-size:19px}
+.tp-card-sub{margin:0 0 18px;font-size:14px;color:#64748b}
+.tp-billing{margin-bottom:24px}
+.tp-field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tp-payment .tp-bkash h3{color:var(--crimson);font-size:17px;margin:0 0 8px}
+.tp-order-card{position:sticky;top:88px}
+.tp-side .tp-submit{margin:16px 0 12px}
+.tp-secure-note{font-size:13px;line-height:1.6;color:#64748b;text-align:center;margin:0}
+.tp-order-summary h3{margin:0 0 12px;font-size:18px}
+.tp-sum-line{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.tp-sum-total{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding-top:12px}
+.tp-submit{width:100%;padding:14px;font-size:16px}
+.tp-thankyou-card{max-width:640px;margin:0 auto;text-align:center;border:1px solid var(--line);border-radius:16px;padding:36px 28px;background:#fff;box-shadow:var(--shadow-sm)}
+.tp-thankyou-card .tp-ok{font-size:52px;line-height:1;color:#16a34a}
+.tp-order-no{display:inline-block;background:var(--pink-soft);color:var(--crimson);font-weight:800;border-radius:999px;padding:8px 18px;margin:14px 0}
+.tp-thankyou-card .tp-sum{text-align:left;margin:18px 0}
+@media (max-width:768px){.tp-checkout-grid{grid-template-columns:1fr}.tp-field-row{grid-template-columns:1fr}.tp-order-card{position:static}}
+body.dark-mode .cart-btn{background:#1E293B;border-color:#334155;color:#f5f5f5}
+body.dark-mode .tp-cart-drawer,body.dark-mode .tp-card,body.dark-mode .tp-thankyou-card{background:#1E293B;border-color:#334155}
+body.dark-mode .tp-card-sub,body.dark-mode .tp-secure-note{color:#CBD5E1}
+body.dark-mode .tp-cart-head,body.dark-mode .tp-cart-foot,body.dark-mode .tp-cart-item{border-color:#334155}
+body.dark-mode .tp-cart-name a,body.dark-mode .tp-cart-head h3{color:#f5f5f5}
+body.dark-mode .tp-field input,body.dark-mode .tp-cart-plan{background:#0F172A;border-color:#334155;color:#f5f5f5}
+body.dark-mode .tp-bkash{background:#2A0A14;border-color:#4A0E22}
+body.dark-mode .tp-qty button{background:#1E293B;color:#f5f5f5}
+.tp-empty-state{display:none;max-width:820px;margin:0 auto 24px;background:var(--gold-soft);border:1px solid #f9a8c1;border-radius:12px;padding:14px 18px;text-align:center}
+/* ---------- v7/v8: hide leftover Blogger chrome (Search box, About Me card, Report Abuse, Powered by Blogger, Blog widget title) ---------- */
+/* v8: these are Blogger LAYOUT widgets — live IDs verified by curl (BlogSearch1, Profile1, Attribution1, ReportAbuse1, PopularPosts1, Header1, PageList1). v18 added BlogArchive1, Labels1 — owner screenshot showed both rendering on the homepage; they are Layout widgets from the old Contempo theme, stored separately, survive theme restores. v7 hid only classes that do not match, so they still showed. Hide by exact ID; class rules kept as fallback. Widget markup is NOT deleted from the XML — Blogger preserves Layout widgets on restore, so hiding by ID is the fix. */
+#BlogSearch1,#Profile1,#Attribution1,#ReportAbuse1,#PopularPosts1,#Header1,#PageList1,#BlogArchive1,#Labels1,#Label1,#Image1,#Image2,#Image3,#Image4,#Image5,#Image6,#Image7,#Image8,#Image9,#Image10,#Image11,#Image12,#Image13,#Image14,#Image15,#Image16,#Image17,#Image18,#Image19,#Image20,#Image21,#Image22,#Image23,#Image24,#Image25,#Image26,#Image27,#Image28,#Image29,#Image30,#Image31,#Image32,#Image33,#Image34,#Image35,#Image36,#Image37,#Image38,#Image39,#Image40,#Image41,#Image42,#Image43,#Image44,#Image45,#Image46,#Image47,#Image48,#Image49,#Image50,#Image51,#Image52,#Image53,#Image54,#Image55,#Image56,#Image57,#Image58,#Image59,#Image60,#Image61,#Image62,#Image63,#Image64,#Image65,#Image66,#Image67,#Image68,#Image69,#Image70,#Image71,#Image72,#Image73,#Image74,#Image75,#Image76,#Image77,#Image78,#Image79,#Image80,#Image81,#Image82,#Image83,#Image84,#Image85,#Image86,#Image87,#Image88,#Image89,#Image90,#Image91,#Image92,#Image93,#Image94,#Image95,#Image96,#Image97,#Image98,#Image99,#Image100,#Image101,#Image102,#Image103,#Image104,#Image105,#Image106,#Image107,#Image108,#Image109,#Image110,#Image111,#Image112,#Image113,#Image114,#Image115,#Image116,#Image117,#Image118,#Image119,#Image120,#Image121,#Image122,#Image123,#Image124,#Image125,#Image126,#Image127,#Image128,#Image129,#Image130,#Image131,#Image132,#Image133,#Image134,#Image135,#Image136,#Image137,#Image138,#Image139,#Image140,#Image141,#Image142,#Image143,#Image144,#Image145,#Image146,#Image147,#Image148,#Image149,#Image150,#Image151,#Image152,#Image153,#Image154,#Image155,#Image156,#Image157,#Image158,#Image159,#Image160,#Image161,#Image162,#Image163,#Image164,#Image165,#Image166,#Image167,#Image168,#Image169,#Image170,#Image171,#Image172,#Image173,#Image174,#Image175,#Image176,#Image177,#Image178,#Image179,#Image180,#Image181,#Image182,#Image183,#Image184,#Image185,#Image186,#Image187,#Image188,#Image189,#Image190,#Image191,#Image192,#Image193,#Image194,#Image195,#Image196,#Image197,#Image198,#Image199,#Image200,#Image201,#Image202,#Image203,#Image204,#Image205,#Image206,#Image207,#Image208,#Image209,#Image210,#Image211,#Image212,#Image213,#Image214,#Image215,#Image216,#Image217,#Image218,#Image219,#Image220,#Image221,#Image222,#Image223,#Image224,#Image225,#Image226,#Image227,#Image228,#Image229,#Image230,#Image231,#Image232,#Image233,#Image234,#Image235,#Image236,#Image237,#Image238,#Image239,#Image240,#Image241,#Image242,#Image243,#Image244,#Image245,#Image246,#Image247,#Image248,#Image249,#Image250,#Image251,#Image252,#Image253,#Image254,#Image255,#Image256,#Image257,#Image258,#Image259,#Image260,#Image261,#Image262,#Image263,#Image264,#Image265,#Image266,#Image267,#Image268,#Image269,#Image270,#Image271,#Image272,#Image273,#Image274,#Image275,#Image276,#Image277,#Image278,#Image279,#Image280,#Image281,#Image282,#Image283,#Image284,#Image285,#Image286,#Image287,#Image288,#Image289,#Image290,#Image291,#Image292,#Image293,#Image294,#Image295,#Image296,#Image297,#Image298,#Image299,#Image300,#Image301,#Image302,#Image303,#Image304,#Image305,#Image306,#Image307,#Image308,#Image309,#Image310,#Image311,#Image312,#Image313,#Image314,#Image315,#Image316,#Image317,#Image318,#Image319,#Image320,#Image321,#Image322,#Image323,#Image324,#Image325,#Image326,#Image327,#Image328,#Image329,#Image330,#Image331,#Image332,#Image333,#Image334,#Image335,#Image336,#Image337,#Image338,#Image339,#Image340,#Image341,#Image342,#Image343,#Image344,#Image345,#Image346,#Image347,#Image348,#Image349,#Image350,#Image351,#Image352,#Image353,#Image354,#Image355,#Image356,#Image357,#Image358,#Image359,#Image360,#Image361,#Image362,#Image363,#Image364,#Image365,#Image366,#Image367,#Image368,#Image369,#Image370,#Image371,#Image372,#Image373,#Image374,#Image375,#Image376,#Image377,#Image378,#Image379,#Image380,#Image381,#Image382,#Image383,#Image384,#Image385,#Image386,#Image387,#Image388,#Image389,#Image390,#Image391,#Image392,#Image393,#Image394,#Image395,#Image396,#Image397,#Image398,#Image399,#Image400,#Image401,#Image402,#Image403,#Image404,#Image405,#Image406,#Image407,#Image408,#Image409,#Image410,#Image411,#Image412,#Image413,#Image414,#Image415,#Image416,#Image417,#Image418,#Image419,#Image420,#Image421,#Image422,#Image423,#Image424,#Image425,#Image426,#Image427,#Image428,#Image429,#Image430,#Image431,#Image432,#Image433,#Image434,#Image435,#Image436,#Image437,#Image438,#Image439,#Image440,#Image441,#Image442,#Image443,#Image444,#Image445,#Image446,#Image447,#Image448,#Image449,#Image450,#Image451,#Image452,#Image453,#Image454,#Image455,#Image456,#Image457,#Image458,#Image459,#Image460,#Image461,#Image462,#Image463,#Image464,#Image465,#Image466,#Image467,#Image468,#Image469,#Image470,#Image471,#Image472,#Image473,#Image474,#Image475,#Image476,#Image477,#Image478,#Image479,#Image480,#Image481,#Image482,#Image483,#Image484,#Image485,#Image486,#Image487,#Image488,#Image489,#Image490,#Image491,#Image492,#Image493,#Image494,#Image495,#Image496,#Image497,#Image498,#Image499,#Image500,#Image501,#Image502,#Image503,#Image504,#Image505,#Image506,#Image507,#Image508,#Image509,#Image510,#Image511,#Image512,#Image513,#Image514,#Image515,#Image516,#Image517,#Image518,#Image519,#Image520,#Image521,#Image522,#Image523,#Image524,#Image525,#Image526,#Image527,#Image528,#Image529,#Image530,#Image531,#Image532,#Image533,#Image534,#Image535,#Image536,#Image537,#Image538,#Image539,#Image540,#Image541,#Image542,#Image543,#Image544,#Image545,#Image546,#Image547,#Image548,#Image549,#Image550,#Image551,#Image552,#Image553,#Image554,#Image555,#Image556,#Image557,#Image558,#Image559,#Image560,#Image561,#Image562,#Image563,#Image564,#Image565,#Image566,#Image567,#Image568,#Image569,#Image570,#Image571,#Image572,#Image573,#Image574,#Image575,#Image576,#Image577,#Image578,#Image579,#Image580,#Image581,#Image582,#Image583,#Image584,#Image585,#Image586,#Image587,#Image588,#Image589,#Image590,#Image591,#Image592,#Image593,#Image594,#Image595,#Image596,#Image597,#Image598,#Image599,#Image600,#Image601,#Image602,#Image603,#Image604,#Image605,#Image606,#Image607,#Image608,#Image609,#Image610,#Image611,#Image612,#Image613,#Image614,#Image615,#Image616,#Image617,#Image618,#Image619,#Image620,#Image621,#Image622,#Image623,#Image624,#Image625,#Image626,#Image627,#Image628,#Image629,#Image630,#Image631,#Image632,#Image633,#Image634,#Image635,#Image636,#Image637,#Image638,#Image639,#Image640,#Image641,#Image642,#Image643,#Image644,#Image645,#Image646,#Image647,#Image648,#Image649,#Image650,#Image651,#Image652,#Image653,#Image654,#Image655,#Image656,#Image657,#Image658,#Image659,#Image660,#Image661,#Image662,#Image663,#Image664,#Image665,#Image666,#Image667,#Image668,#Image669,#Image670,#Image671,#Image672,#Image673,#Image674,#Image675,#Image676,#Image677,#Image678,#Image679,#Image680,#Image681,#Image682,#Image683,#Image684,#Image685,#Image686,#Image687,#Image688,#Image689,#Image690,#Image691,#Image692,#Image693,#Image694,#Image695,#Image696,#Image697,#Image698,#Image699,#Image700,#Image701,#Image702,#Image703,#Image704,#Image705,#Image706,#Image707,#Image708,#Image709,#Image710,#Image711,#Image712,#Image713,#Image714,#Image715,#Image716,#Image717,#Image718,#Image719,#Image720,#Image721,#Image722,#Image723,#Image724,#Image725,#Image726,#Image727,#Image728,#Image729,#Image730,#Image731,#Image732,#Image733,#Image734,#Image735,#Image736,#Image737,#Image738,#Image739,#Image740,#Image741,#Image742,#Image743,#Image744,#Image745,#Image746,#Image747,#Image748,#Image749,#Image750,#Image751,#Image752,#Image753,#Image754,#Image755,#Image756,#Image757,#Image758,#Image759,#Image760,#Image761,#Image762,#Image763,#Image764,#Image765,#Image766,#Image767,#Image768,#Image769,#Image770,#Image771,#Image772,#Image773,#Image774,#Image775,#Image776,#Image777,#Image778,#Image779,#Image780,#Image781,#Image782,#Image783,#Image784,#Image785,#Image786,#Image787,#Image788,#Image789,#Image790,#Image791,#Image792,#Image793,#Image794,#Image795,#Image796,#Image797,#Image798,#Image799,#Image800,#Image801,#Image802,#Image803,#Image804,#Image805,#Image806,#Image807,#Image808,#Image809,#Image810,#Image811,#Image812,#Image813,#Image814,#Image815,#Image816,#Image817,#Image818,#Image819,#Image820,#Image821,#Image822,#Image823,#Image824,#Image825,#Image826,#Image827,#Image828,#Image829,#Image830,#Image831,#Image832,#Image833,#Image834,#Image835,#Image836,#Image837,#Image838,#Image839,#Image840,#Image841,#Image842,#Image843,#Image844,#Image845,#Image846,#Image847,#Image848,#Image849,#Image850,#Image851,#Image852,#Image853,#Image854,#Image855,#Image856,#Image857,#Image858,#Image859,#Image860,#Image861,#Image862,#Image863,#Image864,#Image865,#Image866,#Image867,#Image868,#Image869,#Image870,#Image871,#Image872,#Image873,#Image874,#Image875,#Image876,#Image877,#Image878,#Image879,#Image880,#Image881,#Image882,#Image883,#Image884,#Image885,#Image886,#Image887,#Image888,#Image889,#Image890,#Image891,#Image892,#Image893,#Image894,#Image895,#Image896,#Image897,#Image898,#Image899,#Image900,#Image901,#Image902,#Image903,#Image904,#Image905,#Image906,#Image907,#Image908,#Image909,#Image910,#Image911,#Image912,#Image913,#Image914,#Image915,#Image916,#Image917,#Image918,#Image919,#Image920,#Image921,#Image922,#Image923,#Image924,#Image925,#Image926,#Image927,#Image928,#Image929,#Image930,#Image931,#Image932,#Image933,#Image934,#Image935,#Image936,#Image937,#Image938,#Image939,#Image940,#Image941,#Image942,#Image943,#Image944,#Image945,#Image946,#Image947,#Image948,#Image949,#Image950,#Image951,#Image952,#Image953,#Image954,#Image955,#Image956,#Image957,#Image958,#Image959,#Image960,#Image961,#Image962,#Image963,#Image964,#Image965,#Image966,#Image967,#Image968,#Image969,#Image970,#Image971,#Image972,#Image973,#Image974,#Image975,#Image976,#Image977,#Image978,#Image979,#Image980,#Image981,#Image982,#Image983,#Image984,#Image985,#Image986,#Image987,#Image988,#Image989,#Image990,#Image991,#Image992,#Image993,#Image994,#Image995,#Image996,#Image997,#Image998,#Image999,#Image1000,#FeaturedPost1{display:none!important}
+#navbar,.navbar,.BlogSearch,.widget.BlogSearch,.Profile,.widget.Profile,.Attribution,.widget.Attribution,.Blog .title,.widget-title,.Blog .widget-title{display:none!important}
+a[href*='blogger.com/go/report-abuse'],a[href*='report-abuse']{display:none!important}
+.tp-empty-state h3{margin-bottom:8px}
+.tp-empty-state p{color:var(--muted);margin:0 0 16px}
+
+/* ---------- v25: Premium two-column layout — heading left, 5 benefit cards right ---------- */
+.premium-section{padding-top:36px}
+.premium-grid{display:grid;grid-template-columns:2fr 3fr;gap:56px;align-items:center}
+
+.premium-intro .section-head{text-align:left;max-width:none;margin:0 0 24px}
+.premium-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;list-style:none;margin:0;padding:0}
+.premium-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease}
+.premium-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.premium-card:last-child{grid-column:1 / -1}
+.premium-icon{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#b1063b,#e11d48);box-shadow:0 6px 14px rgba(177,6,59,.35);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.premium-icon svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.premium-card h3{font-size:17px;margin-bottom:6px}
+.premium-card p{color:var(--muted);font-size:15px;margin:0;line-height:1.55}
+/* ---------- v28: Premium SEO visual (hybrid) — pure-CSS infographic, decorative labels only ---------- */
+/* ---------- Reviews / Shopping / About strip (v4, themebari order) ---------- */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.review-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;text-align:center;box-shadow:var(--shadow-sm)}
+.review-card .stars{color:var(--crimson);font-size:18px;letter-spacing:2px;margin-bottom:10px}
+.review-card p{font-size:14px;color:var(--muted);margin:0}
+.review-reco{color:var(--crimson);font-size:14px;font-weight:700;margin-bottom:10px}
+.reviewer{font-size:13px;font-weight:700;color:var(--navy);margin-top:12px}
+.review-more{text-align:center;margin-top:26px}
+.review-more .review-fb{display:block;margin-bottom:18px;color:var(--crimson);font-weight:700}
+.review-empty{max-width:640px;margin:0 auto;text-align:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px 24px;box-shadow:var(--shadow-sm)}
+.review-empty p{font-size:15px;line-height:1.7;margin:0 0 20px}
+.review-dots{text-align:center;margin-top:24px}
+.review-dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#f9a8c1;border:0;margin:0 5px;cursor:pointer;padding:0}
+.review-dot.active{background:var(--crimson)}
+.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.shop-note{text-align:center;color:var(--muted);font-size:14px;margin:-14px 0 26px}
+.shop-tile{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 20px;text-align:center;box-shadow:var(--shadow-sm)}
+.shop-tile h3{font-size:18px;margin-bottom:6px}
+.shop-tile p{font-size:14px;color:var(--muted);margin:0}
+.shop-tile:hover{border-color:var(--crimson)}
+.about-strip{background:#fff0f3;text-align:center}
+.about-strip p{max-width:760px;margin:0 auto 18px;color:#444444}
+.about-strip .about-links a{display:inline-block;margin:6px 8px 0}
+/* Pagination / status */
+.blog-pager{text-align:center;margin-top:36px}
+.blog-pager a{display:inline-block;padding:11px 20px;background:var(--crimson);color:#fff;border-radius:9px;font-weight:700;margin:0 6px}
+.status-msg{max-width:820px;margin:0 auto 24px;background:var(--gold-soft);border:1px solid #f9a8c1;border-radius:10px;padding:14px 18px}
+/* ---------- Responsive ---------- */
+/* Tablet fix (2026-11-05): the 7-item desktop menu overflows at 944px, so the hamburger takes over at 1100px and below instead of 768px. */
+@media (max-width:1100px){
+  .main-nav{display:none}
+  .nav-toggle{display:block}
+  .header-inner{gap:12px}
+  .site-logo img{height:40px}
+  /* v6: menu hidden, so the controls take the auto margin and stay visible next to the hamburger */
+  .header-controls{margin-left:auto;gap:8px}
+  .dark-toggle{width:36px;height:36px;font-size:18px}
+  .translate-widget{padding:5px 6px 5px 10px;font-size:13px}
+  .nav-toggle{width:40px;height:40px}
+  /* v14: the floating WhatsApp pill covered the hero bottom at 944px — shrink it to an
+     icon-only circle at tablet widths. */
+  .whatsapp-bubble{display:none}
+  .whatsapp-float{width:48px;height:48px;font-size:24px}
+  .whatsapp-wrap{right:12px;bottom:12px}
+  .hero{padding-bottom:88px}
+}
+@media (max-width:900px){
+  /* v21: hero stacks — about text first, professional image after */
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  /* v25: premium stacks — heading first, then cards in one column */
+  .premium-grid{grid-template-columns:1fr;gap:32px}
+  .premium-intro{position:static}
+  .premium-cards{grid-template-columns:1fr}
+  /* v28: SEO visual scales down and centres when stacked */
+  /* v27: Translate mega menu — 3 columns on tablet */
+  .translate-panel.open{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:1024px){
+  .post-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(3,1fr)}
+  .review-grid{grid-template-columns:repeat(3,1fr)}
+  .shop-grid{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .explainer{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .main-nav{display:none}
+  .nav-toggle{display:block}
+  body{padding-top:64px}
+  .header-inner{height:64px}
+  .site-logo img{height:38px}
+  .site-logo .logo-text{font-size:21px}
+  .hero{padding:44px 0 72px}
+  .section{padding:40px 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .post-grid{grid-template-columns:1fr}
+  .why-grid,.feature-grid,.cat-grid,.review-grid,.shop-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:20px}
+  .card-actions{flex-direction:column}
+  .post-actions .btn{min-width:0}
+  /* v27: Translate mega menu — 2 columns on mobile */
+  .translate-panel.open{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  /* v6: keep toggle + hamburger + logo fitting at phone widths — Translate becomes icon-only */
+  .header-controls{gap:6px}
+  .translate-widget{padding:5px 6px}
+  .translate-widget .tr-label{display:none}
+  .site-logo img{height:34px}
+}
+@media (max-width:375px){
+  body{font-size:15px}
+  .wrap{padding:0 14px}
+  .why-grid,.feature-grid,.cat-grid,.review-grid,.shop-grid{grid-template-columns:1fr}
+  .newsletter form{flex-direction:column;background:none;gap:10px}
+  .newsletter input,.newsletter button{border-radius:10px;padding:13px 14px}
+  .newsletter button{padding:13px}
+}
