@@ -555,3 +555,16 @@ a[href*='blogger.com/go/report-abuse'],a[href*='report-abuse']{display:none!impo
   .newsletter input,.newsletter button{border-radius:10px;padding:13px 14px}
   .newsletter button{padding:13px}
 }
+/* ---------- v56: checkout narrow-view fixes (2026-11-27) ---------- */
+/* 1) Stack the checkout grid at <=900px (was 768px): at 845px the 2-col grid
+   squeezed the order card so the line-item price clipped at the card edge.
+   2) Summary rows: let the name shrink/wrap, never let the price shrink or
+   wrap, so the price can never clip. 3) Hide the floating WhatsApp button
+   on checkout/thank-you views so it can never cover the grand total. */
+@media (max-width:900px){
+  .tp-checkout-grid{grid-template-columns:1fr}
+  .tp-order-card{position:static}
+}
+.tp-sum-line span:first-child{min-width:0;overflow-wrap:anywhere}
+.tp-sum-line span:last-child,.tp-sum-total span:last-child{white-space:nowrap;flex-shrink:0}
+body.tp-view-checkout .whatsapp-wrap,body.tp-view-thankyou .whatsapp-wrap{display:none}
