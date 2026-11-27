@@ -1,0 +1,2110 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:responsive='true' b:version='2' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='oP6a0JmUSjQDkfSJbqUQQxkP0vjHmLmIcxU65XvV5Qs' name='google-site-verification'/>
+  <meta charset='utf-8'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <meta content='Themes Plugin — প্রিমিয়াম Blogger ও WordPress থিম ও প্লাগইন, সৎ রিভিউ, লাইভ ডেমো ও ধাপে ধাপে সেটআপ গাইড। SEO-বান্ধব, AdSense-প্রস্তুত, দ্রুত লোডিং।' name='description'/>
+  <meta content='B4E6116123D9C711665E085836B135E9' name='msvalidate.01'/>
+  <meta content='#b1063b' name='theme-color'/>
+  <b:if cond='data:blog.url == data:blog.homepageUrl'>
+  <meta content='Themes Plugin — প্রিমিয়াম Blogger ও WordPress থিম ও প্লাগইন, সৎ রিভিউ, লাইভ ডেমো ও ধাপে ধাপে সেটআপ গাইড।' property='og:title'/>
+  <meta content='Themes Plugin — প্রিমিয়াম Blogger ও WordPress থিম ও প্লাগইন, সৎ রিভিউ, লাইভ ডেমো ও ধাপে ধাপে সেটআপ গাইড। SEO-বান্ধব, AdSense-প্রস্তুত, দ্রুত লোডিং।' property='og:description'/>
+  <meta expr:content='data:blog.homepageUrl' property='og:url'/>
+  <meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguL5sU8F8BGbrrWVmHiCqoS-f-Tk89WrQkFqBrjM4Op0V7Rr4B7X_6MPlbF3RrJu5Gs9PFRjg9UcF9m_C-Xd5i3FhomusudSQnkX2FGIz-ZRrLWwzz32m6G0XKZjvZizlERq_abDxy0TMLoC1Htjj-wL9PWE21dRSIlp9V6SkN4fmOeoRrGqud22UFmUI/s1600/media-generation-themesplugin-logo-wordmark-0-e5d58ea9-1035-476d-b8d6-ea7eaa316e2e.webp' property='og:image'/>
+  </b:if>
+  <meta content='website' property='og:type'/>
+  <meta content='summary_large_image' name='twitter:card'/>
+  <script type='application/ld+json'>
+  {&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;Organization&quot;,&quot;name&quot;:&quot;Themes Plugin&quot;,&quot;url&quot;:&quot;https://www.themesplugin.net/&quot;,&quot;logo&quot;:&quot;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguL5sU8F8BGbrrWVmHiCqoS-f-Tk89WrQkFqBrjM4Op0V7Rr4B7X_6MPlbF3RrJu5Gs9PFRjg9UcF9m_C-Xd5i3FhomusudSQnkX2FGIz-ZRrLWwzz32m6G0XKZjvZizlERq_abDxy0TMLoC1Htjj-wL9PWE21dRSIlp9V6SkN4fmOeoRrGqud22UFmUI/s1600/media-generation-themesplugin-logo-wordmark-0-e5d58ea9-1035-476d-b8d6-ea7eaa316e2e.webp&quot;,&quot;email&quot;:&quot;joynalabddinofficial@gmail.com&quot;,&quot;address&quot;:{&quot;@type&quot;:&quot;PostalAddress&quot;,&quot;streetAddress&quot;:&quot;Nonni, Nalithabari&quot;,&quot;addressLocality&quot;:&quot;Sherpur&quot;,&quot;addressCountry&quot;:&quot;BD&quot;},&quot;contactPoint&quot;:{&quot;@type&quot;:&quot;ContactPoint&quot;,&quot;telephone&quot;:&quot;+8801919052411&quot;,&quot;contactType&quot;:&quot;customer service&quot;,&quot;email&quot;:&quot;joynalabddinofficial@gmail.com&quot;,&quot;availableLanguage&quot;:[&quot;Bengali&quot;,&quot;English&quot;]}}
+  </script>
+  <!-- Themes Plugin logo: TP wordmark header/footer, TP icon favicon. Uploaded to Blogger. -->
+  <b:if cond='data:blog.url == data:blog.homepageUrl'>
+  <link expr:href='data:blog.homepageUrl' rel='canonical'/>
+  </b:if>
+  <link href='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCfDyuTSdyQWbD5teDaMnHE3euFy0C3qIOV7ZXKu9fKdMaPrihN-hepWCxRCDmcQSMa876lhxKWuEINw8NcHJOHC_nVgNNZTYyGR87VIPDfe1STTi76xilRRZVy1_CnufINV6U-J8JuqPWCw9NCwo9CAonOlyEon0CTxIZkQdJSTR4tax__enlPYr_S-Y/s1600/media-generation-themesplugin-logo-tp-0-147eada5-8b66-4737-a99c-f730f6cb4439.webp' rel='icon' sizes='192x192' type='image/webp'/>
+  <link href='https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Inter:wght@400;600;700;800&amp;display=swap' rel='stylesheet'/>
+  <link href='https://cdn.jsdelivr.net/gh/devjoynal410/themes-plugin-assets@main/themes-plugin-skin.css' rel='stylesheet'/>
+  <b:include data='blog' name='all-head-content'/>
+  <title><data:blog.pageTitle/></title>
+  <!-- ===== THEMES PLUGIN &#8212; সহজ গ&#2494;ইড (v22) =====
+       ১) ক&#2507;ন&#2507; স&#2503;কশন বন&#2509;ধ/চ&#2494;ল&#2497; করত&#2503;: ফ&#2494;ইল&#2503; "SECTION ON/OFF" খ&#2497;&#2433;জ&#2497;ন &#8212; স&#2503;খ&#2494;ন&#2503;
+          true ল&#2495;খল&#2503; স&#2503;কশন দ&#2503;খ&#2494;ব&#2503;, false ল&#2495;খল&#2503; ল&#2497;ক&#2495;য&#2492;&#2503; য&#2494;ব&#2503;&#2404; ত&#2494;রপর Save কর&#2497;ন&#2404;
+       ২) র&#2434; / ড&#2495;জ&#2494;ইন বদল&#2494;ত&#2503;: "THEME SETTINGS" অ&#2434;শ&#2503;র ম&#2494;ন বদল&#2494;ন
+          (য&#2503;মন crimson = ম&#2498;ল র&#2434;, radius = ক&#2507;ণ&#2494;র গ&#2507;লভ&#2494;ব)&#2404;
+       ৩) Hero-র ছব&#2495; বদল&#2494;ত&#2503;: ছব&#2495;র জ&#2494;য&#2492;গ&#2494;য&#2492; Blogger-এ ত&#2507;ল&#2494;
+          ছব&#2495;র ল&#2495;&#2434;ক বস&#2494;ন&#2404; ব&#2495;স&#2509;ত&#2494;র&#2495;ত: sections-guide.md দ&#2503;খ&#2497;ন&#2404; -->
+  <b:skin><![CDATA[/* Themes Plugin v16 — full stylesheet loads from GitHub via jsDelivr (see <link> in <head>). Keep this skin minimal; do not paste the full CSS here. */]]></b:skin>
+  <b:template-skin><![CDATA[
+    .widget{margin:0}
+    .Blog .post-card{margin:0}
+  ]]></b:template-skin>
+</head>
+
+<body>
+<a class='skip-link' href='#main'>ম&#2498;ল কনট&#2503;ন&#2509;ট&#2503; য&#2494;ন</a>
+
+<!-- ================= HEADER ================= -->
+<header class='site-header' data-tp-section='header'>
+  <div class='wrap header-inner'>
+    <a class='site-logo' expr:href='data:blog.homepageUrl'>
+      <!-- Replace https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguL5sU8F8BGbrrWVmHiCqoS-f-Tk89WrQkFqBrjM4Op0V7Rr4B7X_6MPlbF3RrJu5Gs9PFRjg9UcF9m_C-Xd5i3FhomusudSQnkX2FGIz-ZRrLWwzz32m6G0XKZjvZizlERq_abDxy0TMLoC1Htjj-wL9PWE21dRSIlp9V6SkN4fmOeoRrGqud22UFmUI/s1600/media-generation-themesplugin-logo-wordmark-0-e5d58ea9-1035-476d-b8d6-ea7eaa316e2e.webp with the uploaded TP wordmark URL before going live -->
+      <img alt='Themes Plugin' height='46' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguL5sU8F8BGbrrWVmHiCqoS-f-Tk89WrQkFqBrjM4Op0V7Rr4B7X_6MPlbF3RrJu5Gs9PFRjg9UcF9m_C-Xd5i3FhomusudSQnkX2FGIz-ZRrLWwzz32m6G0XKZjvZizlERq_abDxy0TMLoC1Htjj-wL9PWE21dRSIlp9V6SkN4fmOeoRrGqud22UFmUI/s1600/media-generation-themesplugin-logo-wordmark-0-e5d58ea9-1035-476d-b8d6-ea7eaa316e2e.webp' width='180'/>
+    </a>
+    <nav aria-label='Main menu' class='main-nav'>
+      <b:section class='nav-section' id='header-nav' maxwidgets='1' name='Primary Menu' showaddelement='no'>
+        <b:widget id='LinkList1' locked='false' title='Primary Menu' type='LinkList' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='link-7'>/p/tutorial.html</b:widget-setting>
+            <b:widget-setting name='link-5'>https://www.themesplugin.net/search/label/domain</b:widget-setting>
+            <b:widget-setting name='link-6'>/p/hosting.html</b:widget-setting>
+            <b:widget-setting name='link-3'>/search/label/E-commerce</b:widget-setting>
+            <b:widget-setting name='link-4'>/p/domain.html</b:widget-setting>
+            <b:widget-setting name='text-1'>ওয&#2492;&#2494;র&#2509;ডপ&#2509;র&#2503;স</b:widget-setting>
+            <b:widget-setting name='text-0'>ব&#2509;লগ&#2494;র</b:widget-setting>
+            <b:widget-setting name='text-3'>ই-কম&#2494;র&#2509;স</b:widget-setting>
+            <b:widget-setting name='text-2'>ইনস&#2509;ট&#2495;ট&#2495;উট</b:widget-setting>
+            <b:widget-setting name='text-5'>ড&#2507;ম&#2503;ইন</b:widget-setting>
+            <b:widget-setting name='text-4'>ড&#2507;ম&#2503;ইন</b:widget-setting>
+            <b:widget-setting name='text-7'>ট&#2495;উট&#2507;র&#2495;য&#2492;&#2494;ল</b:widget-setting>
+            <b:widget-setting name='text-6'>হ&#2507;স&#2509;ট&#2495;&#2434;</b:widget-setting>
+            <b:widget-setting name='sorting'>NONE</b:widget-setting>
+            <b:widget-setting name='link-1'>/search/label/WordPress</b:widget-setting>
+            <b:widget-setting name='link-2'>/search/label/Institute</b:widget-setting>
+            <b:widget-setting name='link-0'>/search/label/Blogger</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+            <ul>
+              <b:loop values='data:links' var='link'>
+                <li><a expr:href='data:link.target'><data:link.name/></a></li>
+              </b:loop>
+            </ul>
+          </b:includable>
+          <b:includable id='content'>
+ <div class='widget-content'>
+   <ul>
+     <b:loop values='data:links' var='link'>
+       <li><a expr:href='data:link.target'><data:link.name/></a></li>
+     </b:loop>
+   </ul>
+ </div>
+</b:includable>
+        </b:widget>
+      </b:section>
+    </nav>
+    <!-- v6 header controls (themebari position: right of menu, before hamburger): dark-mode toggle + Translate pill -->
+    <div class='header-controls'>
+      <button aria-label='ডার্ক মোডে যান' class='dark-toggle' id='darkToggle' title='ডার্ক মোড' type='button'>&#9728;</button>
+      <!-- v15: Translate pill &#8212; clicking it opens OUR OWN language-list panel below (the only
+           Translate control since v18; Google's widget was removed &#8212; it rendered in real Chrome
+           and its white dropdown broke out of the pill). -->
+      <div aria-controls='translatePanel' aria-expanded='false' aria-haspopup='true' class='translate-widget' id='translateWidget' role='button' tabindex='0'>
+        <span aria-hidden='true' class='tr-globe'>🌐</span><span class='tr-label'>Translate</span>
+      </div>
+      <!-- v15 Translate panel (themebari pattern): list of language NAMES as clickable proxy links,
+           built by JS from the tpLangs list. No <select> &#8212; the v14 <select> fallback failed on live click. -->
+      <div aria-label='ভাষা বেছে নিন' class='translate-panel' id='translatePanel' role='menu'/>
+      <!-- v31: on-blog cart button (count badge updates from localStorage) -->
+      <button aria-label='কার্ট দেখুন' class='cart-btn' id='tpCartBtn' title='কার্ট' type='button'>🛒<span class='cart-count' id='tpCartCount'>০</span></button>
+    </div>
+    <button aria-controls='mobileNav' aria-expanded='false' aria-label='মেনু খুলুন' class='nav-toggle' id='navToggle' type='button'>&#9776;</button>
+  </div>
+</header>
+<div class='nav-overlay' id='navOverlay'/>
+<nav aria-label='Mobile menu' class='mobile-nav' id='mobileNav'>
+  <button aria-label='মেনু বন্ধ করুন' class='close-nav' id='navClose' type='button'>&#215;</button>
+  <ul>
+    <li><a href='/search/label/Blogger'>Blogger</a></li>
+    <li><a href='/search/label/WordPress'>WordPress</a></li>
+    <li><a href='/search/label/Institute'>Institute</a></li>
+    <li><a href='/search/label/E-commerce'>E-commerce</a></li>
+    <li><a href='/p/domain.html'>ড&#2507;ম&#2503;ইন</a></li>
+    <li><a href='/p/hosting.html'>হ&#2507;স&#2509;ট&#2495;&#2434;</a></li>
+    <li><a href='/p/tutorial.html'>ট&#2495;উট&#2507;র&#2495;য&#2492;&#2494;ল</a></li>
+  </ul>
+  <p style='margin-top:20px;font-size:14px;color:#5b6577'>হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প: <a href='https://wa.me/8801919052411'>01919052411</a><br/>ইম&#2503;ইল: <a href='mailto:joynalabddinofficial@gmail.com'>joynalabddinofficial@gmail.com</a></p>
+</nav>
+
+<!-- ================= HERO (homepage only) ================= -->
+<!-- v20: was data:blog.pageType == "index" &#8212; but Blogger counts label/search/archive pages as
+     "index" too, so the whole hero showed on every label + search page. Homepage-only now. -->
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+  <section class='hero' data-tp-section='hero'>
+    <div class='wrap'>
+      <!-- v21: PROFESSIONAL TWO-COLUMN HERO &#8212; left: about the owner, right: professional image.
+           v23: search pill + suggestions + popular row removed by owner request. -->
+      <div class='hero-grid'>
+        <div class='hero-about'>
+          <b:section class='hero-text-section' id='hero-text' maxwidgets='1' name='Hero Text' showaddelement='no'>
+            <b:widget id='Text1' locked='false' title='Hero Text' type='Text' version='2' visible='true'>
+              <b:widget-settings>
+                <b:widget-setting name='content'><![CDATA[<p class="hero-eyebrow">🌐 THEMES PLUGIN</p><h1>আমি জয়নাল আবদীন<br/><span class="gold">প্রিমিয়াম থিম ও প্লাগইনের বিশ্বস্ত ঠিকানা</span></h1><p>শেরপুরের নালিতাবাড়ী থেকে WordPress থিম-প্লাগইন ও Blogger টেমপ্লেট নিয়ে কাজ করি। wpthemebazar.com-এ শুধু অরিজিনাল লাইসেন্সের প্রোডাক্ট বিক্রি করি — কোনো GPL, ক্র্যাক বা নাল সংস্করণ নয়। কেনার পর আমি নিজে আপনার সাইটে অ্যাক্টিভ করে দিই, আর যেকোনো সমস্যায় হোয়াটসঅ্যাপে পাশে থাকি।</p>]]></b:widget-setting>
+              </b:widget-settings>
+              <b:includable id='main'><data:content/></b:includable>
+            </b:widget>
+          </b:section>
+          <div class='hero-cta'>
+            <a class='btn btn-buy' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; ম&#2503;স&#2503;জ কর&#2497;ন</a>
+            <a class='btn btn-preview' href='#main'>ট&#2503;মপ&#2509;ল&#2503;ট দ&#2503;খ&#2497;ন</a>
+          </div>
+          <p class='hero-trust'>&#10003; ১০০% অর&#2495;জ&#2495;ন&#2494;ল ল&#2494;ইস&#2503;ন&#2509;স &#160;&#10003; ন&#2495;জ&#2503; অ&#2509;য&#2494;ক&#2509;ট&#2495;ভ কর&#2503; দ&#2495;ই &#160;&#10003; হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প স&#2494;প&#2507;র&#2509;ট</p>
+        </div>
+        <div class='hero-visual'>
+          <figure class='hero-image-card'>
+            <img alt='Themes Plugin — প্রিমিয়াম থিম ও প্লাগইন' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqNVfUuEtgN9zwh3REDvwHr8-y2Pqu0RNtK4cbHzAQsKoGdPskT0v9py4KEFMX-xJbqenQS_Ve2BVR8sKXkGacsEyEmkFdcd449HFVZkIDxEpv7HTUIEV9DndYZsedDgcaVBaPP0gDQ5wzPYthlyRuT26YZLUKFsproeTgAay0GkiqZjRLcI0qkQ5V3p4/s1600/media-generation-themesplugin-hero-professional-0-dd2daa11-3c66-4f8d-964f-9b6af33df500.webp'/>
+            <span class='hero-badge badge-tl'>১০০% অর&#2495;জ&#2495;ন&#2494;ল</span>
+            <span class='hero-badge badge-br'>WhatsApp স&#2494;প&#2507;র&#2509;ট</span>
+            <figcaption><a href='https://www.sherpurdoctors.com/' rel='noopener' target='_blank'>ল&#2494;ইভ ড&#2503;ম&#2507; &#8212; Doctor List Bd &#8594;</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</b:if>
+
+<!-- ================= TEMPLATE GRID / BLOG ================= -->
+<main id='main'>
+<b:section class='main' id='main_body' name='Main Body' showaddelement='yes'>
+  <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+      <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+      <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+      <b:widget-setting name='showAuthor'>true</b:widget-setting>
+      <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+      <b:widget-setting name='timestampLabel'/>
+      <b:widget-setting name='reactionsLabel'/>
+      <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+      <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+      <b:widget-setting name='showLabels'>true</b:widget-setting>
+      <b:widget-setting name='showLocation'>true</b:widget-setting>
+      <b:widget-setting name='postLabelsLabel'/>
+      <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+      <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+      <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+      <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+      <b:widget-setting name='showReactions'>false</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+      <b:if cond='data:blog.pageType == &quot;index&quot;'>
+        <section class='section' data-tp-section='templates'>
+          <div class='wrap'>
+            <div class='section-head'>
+              <span class='eyebrow'>ট&#2503;মপ&#2509;ল&#2503;ট</span>
+              <h2>ট&#2503;মপ&#2509;ল&#2503;ট&#2503;র স&#2434;গ&#2509;রহ</h2>
+              <p>আপন&#2494;র পছন&#2509;দ&#2503;র ক&#2509;য&#2494;ট&#2494;গর&#2495; অন&#2497;য&#2494;য&#2492;&#2496; ট&#2503;মপ&#2509;ল&#2503;ট ব&#2503;ছ&#2503; ন&#2495;ন</p>
+            </div>
+            <b:if cond='data:blog.searchLabel'>
+              <div class='status-msg'>&#8220;<data:blog.searchLabel/>&#8221; ল&#2503;ব&#2503;ল&#2503;র প&#2507;স&#2509;ট দ&#2503;খ&#2494;ন&#2507; হচ&#2509;ছ&#2503;&#2404;</div>
+            </b:if>
+            <b:if cond='data:blog.searchQuery'>
+              <div class='status-msg'>&#8220;<data:blog.searchQuery/>&#8221; এর খ&#2507;&#2433;জ&#2494;র ফল&#2494;ফল&#2404;</div>
+            </b:if>
+            <b:if cond='data:blog.url == data:blog.homepageUrl'>
+              <div id='tpHomeFixed8' style='display:none'/>
+            </b:if>
+            <div class='post-grid'>
+              <b:loop values='data:posts' var='post'>
+                <b:include data='post' name='post'/>
+              </b:loop>
+            </div>
+            <!-- EMPTY-STATE (v10): compact one-line notice bar only &#8212; the big empty card + extra WhatsApp button are gone, so the section no longer leaves a large white void while the blog has 0 posts. JS shows it ONLY when the grid has no post cards. -->
+            <div class='tp-empty-state' id='tpEmptyState'>
+              <p style='margin:0'>আম&#2494;দ&#2503;র প&#2509;রথম ট&#2503;মপ&#2509;ল&#2503;টগ&#2497;ল&#2507; শ&#2496;ঘ&#2509;রই আসছ&#2503; &#8212; হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; জ&#2494;নত&#2503; চ&#2494;ন? <a href='https://wa.me/8801919052411' rel='noopener' target='_blank'>01919052411</a></p>
+            </div>
+            <div class='blog-pager'>
+              <b:if cond='data:blog.pageType == &quot;index&quot;'>
+                <b:if cond='data:blog.homepageUrl != data:blog.url'>
+                  <a expr:href='data:blog.homepageUrl'>&#8592; হ&#2507;ম</a>
+                </b:if>
+              </b:if>
+              <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>&#8592; নত&#2497;ন প&#2507;স&#2509;ট</a></b:if>
+              <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>প&#2497;র&#2507;ন&#2507; প&#2507;স&#2509;ট &#8594;</a></b:if>
+            </div>
+          </div>
+        </section>
+      <b:else/>
+        <section class='section'>
+          <div class='wrap'>
+            <b:loop values='data:posts' var='post'>
+              <b:include data='post' name='post'/>
+            </b:loop>
+          </div>
+        </section>
+      </b:if>
+    </b:includable>
+    <b:includable id='aboutPostAuthor'>
+  <div class='author-name'>
+    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+      <span>
+        <data:post.author.name/>
+      </span>
+    </a>
+  </div>
+  <div>
+    <span class='author-desc'>
+      <data:post.author.aboutMe/>
+    </span>
+  </div>
+</b:includable>
+    <b:includable id='addComments'>
+  <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:message name='messages.postAComment'/>
+  </a>
+</b:includable>
+    <b:includable id='commentAuthorAvatar'>
+  <div class='avatar-image-container'>
+    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+  </div>
+</b:includable>
+    <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+    <b:includable id='commentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+    <b:includable id='commentFormIframeSrc' var='post'>
+  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+    <b:includable id='commentItem' var='comment'>
+  <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+    <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+    <div class='comment-block'>
+      <div class='comment-author'>
+        <b:if cond='data:comment.authorUrl'>
+          <b:message name='messages.authorSaidWithLink'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+            <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+          </b:message>
+        <b:else/>
+          <b:message name='messages.authorSaid'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+          </b:message>
+        </b:if>
+      </div>
+      <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+        <data:comment.body/>
+      </div>
+      <div class='comment-footer'>
+        <span class='comment-timestamp'>
+          <a expr:href='data:comment.url' title='comment permalink'>
+            <data:comment.timestamp/>
+          </a>
+          <b:include data='comment' name='commentDeleteIcon'/>
+        </span>
+      </div>
+    </div>
+  </div>
+</b:includable>
+    <b:includable id='commentList' var='comments'>
+  <div id='comments-block'>
+    <b:loop values='data:comments' var='comment'>
+      <b:include data='comment' name='commentItem'/>
+    </b:loop>
+  </div>
+</b:includable>
+    <b:includable id='commentPicker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threadedComments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+    <b:includable id='comments' var='post'>
+      <div class='comments' id='comments'>
+        <b:if cond='data:post.allowComments'>
+          <h3>মন&#2509;তব&#2509;য</h3>
+          <b:loop values='data:post.comments' var='comment'>
+            <div style='border:1px solid #e5e8f0;border-radius:10px;padding:14px;margin-bottom:12px'>
+              <p style='margin:0 0 6px'><b><data:comment.author/></b> &#183; <data:comment.timestamp/></p>
+              <p style='margin:0'><data:comment.body/></p>
+            </div>
+          </b:loop>
+          <p><a class='btn btn-gold' expr:href='data:post.addCommentUrl'>মন&#2509;তব&#2509;য কর&#2497;ন</a></p>
+        </b:if>
+      </div>
+    </b:includable>
+    <b:includable id='commentsTitle'>
+  <h3 class='title'><data:messages.comments/></h3>
+</b:includable>
+    <b:includable id='feedLinks'>
+  <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:post.allowComments and data:post.feedLinks'>
+          <b:include data='post.feedLinks' name='feedLinksBody'/>
+        </b:if>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:messages.subscribeTo/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+    <b:includable id='homePageLink'>
+  <a class='home-link' expr:href='data:blog.homepageUrl'>
+    <data:messages.home/>
+  </a>
+</b:includable>
+    <b:includable id='iframeComments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+    <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='nextPageLink'>
+  <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+    <data:messages.olderPosts/>
+  </a>
+</b:includable>
+    <b:includable id='post' var='post'>
+      <b:if cond='data:blog.pageType == &quot;index&quot;'>
+        <!-- Card: NO price on the card. Price lives only in the post body, where the author stated it. -->
+        <article class='post-card'>
+          <a class='card-thumb' expr:href='data:post.url'>
+            <b:if cond='data:post.firstImageUrl'>
+              <img expr:alt='data:post.title' expr:src='data:post.firstImageUrl' loading='lazy'/>
+            <b:else/>
+              <!-- v14: data-tp-logo-fallback marks the logo fallback so the feed-image JS can
+                   replace ONLY these images with the post's real first image (see script below). -->
+              <img alt='Themes Plugin টেমপ্লেট' data-tp-logo-fallback='1' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguL5sU8F8BGbrrWVmHiCqoS-f-Tk89WrQkFqBrjM4Op0V7Rr4B7X_6MPlbF3RrJu5Gs9PFRjg9UcF9m_C-Xd5i3FhomusudSQnkX2FGIz-ZRrLWwzz32m6G0XKZjvZizlERq_abDxy0TMLoC1Htjj-wL9PWE21dRSIlp9V6SkN4fmOeoRrGqud22UFmUI/s1600/media-generation-themesplugin-logo-wordmark-0-e5d58ea9-1035-476d-b8d6-ea7eaa316e2e.webp'/>
+            </b:if>
+          </a>
+          <div class='card-body'>
+            <div class='card-labels'>
+              <b:loop values='data:post.labels' var='label'><span><data:label.name/> </span></b:loop>
+            </div>
+            <h3><a expr:href='data:post.url'><data:post.title/></a></h3>
+            <p class='card-price' data-tp-price=''/>
+            <p class='card-snippet'><data:post.snippet/></p>
+            <div class='card-actions'>
+              <!-- v31: ON-BLOG CART &#8212; Buy Now is an add-to-cart BUTTON (never a link). The post ID is rendered server-side (expr:data-tp-add); JS maps it to the catalog (price/plans) and adds it to the localStorage cart, then opens the cart drawer. No wpthemebazar links anywhere in this flow. -->
+              <button class='btn btn-buy' expr:data-tp-add='data:post.id' type='button'>এখনই ক&#2495;ন&#2497;ন</button>
+              <a class='btn btn-preview' expr:href='data:post.url'>প&#2509;র&#2495;ভ&#2495;উ</a>
+            </div>
+          </div>
+        </article>
+      <b:else/>
+        <!-- Full post / static page -->
+        <article class='post-full'>
+          <h1><data:post.title/></h1>
+          <!-- v47: top buy row (themebari puts BUY NOW under the title) &#8212; same block as the bottom one; JS binds '.post-actions .btn-buy' so both work. -->
+          <div class='post-actions' style='margin:0 0 22px'>
+            <b:if cond='data:post.labels'>
+              <button class='btn btn-buy' expr:data-tp-add='data:post.id' type='button'>এখনই ক&#2495;ন&#2497;ন</button>
+            <b:else/>
+              <a class='btn btn-buy' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; ম&#2503;স&#2503;জ কর&#2497;ন &#8212; 01919052411</a>
+            </b:if>
+            <a class='btn btn-preview' expr:href='data:post.url'>প&#2509;র&#2495;ভ&#2495;উ / ব&#2495;স&#2509;ত&#2494;র&#2495;ত দ&#2503;খ&#2497;ন</a>
+          </div>
+          <div class='post-body'><data:post.body/></div>
+          <b:if cond='data:post.labels'>
+            <p class='post-labels'>ল&#2503;ব&#2503;ল:
+              <b:loop values='data:post.labels' var='label'><a expr:href='data:label.url'><data:label.name/></a></b:loop>
+            </p>
+          </b:if>
+          <!-- Order / demo actions. PREVIEW goes to the post itself; the live demo link, if any, is in the post body. BUY NOW opens WhatsApp &#8212; no price is invented here. -->
+          <div class='post-actions'>
+            <b:if cond='data:post.labels'>
+              <!-- v31: product post &#8212; add to cart on this site (same handler as the cards). -->
+              <button class='btn btn-buy' expr:data-tp-add='data:post.id' type='button'>এখনই ক&#2495;ন&#2497;ন</button>
+            <b:else/>
+              <!-- Static page (no labels, no product) &#8212; keep WhatsApp. -->
+              <a class='btn btn-buy' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; ম&#2503;স&#2503;জ কর&#2497;ন &#8212; 01919052411</a>
+            </b:if>
+            <a class='btn btn-preview' expr:href='data:post.url'>প&#2509;র&#2495;ভ&#2495;উ / ব&#2495;স&#2509;ত&#2494;র&#2495;ত দ&#2503;খ&#2497;ন</a>
+          </div>
+          <b:if cond='data:post.labels'>
+            <aside class='post-sidebar'>
+              <div class='side-card side-price-card'>
+                <p class='side-price-label'>দ&#2494;ম</p>
+                <p class='side-price' data-tp-price=''/>
+                <div class='post-actions'>
+                  <button class='btn btn-buy' expr:data-tp-add='data:post.id' type='button'>এখনই ক&#2495;ন&#2497;ন</button>
+                </div>
+                <a class='btn btn-gold side-wa' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>WhatsApp-এ অর&#2509;ড&#2494;র কর&#2497;ন</a>
+                <p class='side-note'>অর&#2509;ড&#2494;র&#2503;র পর ব&#2495;ক&#2509;র&#2503;ত&#2494; ন&#2495;জ&#2503; আপন&#2494;র স&#2494;ইট&#2503; অ&#2509;য&#2494;ক&#2509;ট&#2495;ভ কর&#2503; দ&#2503;ব&#2503;ন&#2404;</p>
+              </div>
+              <div class='side-card side-info-card'>
+                <h3>পণ&#2509;য&#2503;র তথ&#2509;য</h3>
+                <ul>
+                  <li><b>প&#2509;ল&#2509;য&#2494;টফর&#2509;ম:</b> <b:loop values='data:post.labels' var='label'><data:label.name/></b:loop></li>
+                  <li><b>অ&#2509;য&#2494;ক&#2509;ট&#2495;ভ&#2503;শন:</b> ব&#2495;ক&#2509;র&#2503;ত&#2494; ন&#2495;জ&#2503; কর&#2503; দ&#2503;ন</li>
+                  <li><b>স&#2494;প&#2507;র&#2509;ট:</b> WhatsApp (ব&#2494;&#2434;ল&#2494; / English)</li>
+                  <li><b>প&#2503;ম&#2503;ন&#2509;ট:</b> bKash</li>
+                </ul>
+              </div>
+              <div class='side-card side-trust-card'>
+                <h3>ক&#2503;ন আম&#2494;দ&#2503;র থ&#2503;ক&#2503; ক&#2495;নব&#2503;ন?</h3>
+                <ul>
+                  <li>&#10003; ১০০% অর&#2495;জ&#2495;ন&#2494;ল ল&#2494;ইস&#2503;ন&#2509;স</li>
+                  <li>&#10003; ক&#2507;ন&#2507; GPL / ক&#2509;র&#2509;য&#2494;ক / ন&#2494;ল নয&#2492;</li>
+                  <li>&#10003; ব&#2495;ক&#2509;র&#2503;ত&#2494; ন&#2495;জ&#2503; অ&#2509;য&#2494;ক&#2509;ট&#2495;ভ কর&#2503; দ&#2503;ন</li>
+                  <li>&#10003; WhatsApp স&#2494;প&#2507;র&#2509;ট</li>
+                </ul>
+              </div>
+            </aside>
+          </b:if>
+          <b:include data='post' name='comments'/>
+        </article>
+      </b:if>
+    </b:includable>
+    <b:includable id='postBody' var='post'>
+  <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+  <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+    <data:post.body/>
+  </div>
+</b:includable>
+    <b:includable id='postBodySnippet' var='post'>
+  <b:include data='post' name='postBody'/>
+</b:includable>
+    <b:includable id='postCommentsAndAd' var='post'>
+  <article class='post-outer-container'>
+    <!-- Post title and body -->
+    <div class='post-outer'>
+      <b:include data='post' name='post'/>
+    </div>
+
+    <!-- Comments -->
+    <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+    <!-- Show ad inside post container, after comments, if single item. -->
+    <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+  </article>
+
+  <!-- Show ad outside post container (between posts) for feed pages. -->
+  <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+</b:includable>
+    <b:includable id='postCommentsLink'>
+  <b:if cond='data:view.isMultipleItems'>
+    <span class='byline post-comment-link container'>
+      <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+    </span>
+  </b:if>
+</b:includable>
+    <b:includable id='postFooter' var='post'>
+  <div class='post-footer'>
+    <b:include name='footerBylines'/>
+    <b:include data='post' name='postFooterAuthorProfile'/>
+  </div>
+</b:includable>
+    <b:includable id='postFooterAuthorProfile' var='post'>
+  <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+    <div class='author-profile'>
+      <b:if cond='data:post.author.authorPhoto.url'>
+        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <div class='author-about'>
+          <b:include data='post' name='aboutPostAuthor'/>
+        </div>
+      <b:else/>
+        <b:include data='post' name='aboutPostAuthor'/>
+      </b:if>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='postHeader' var='post'>
+  <b:include name='headerByline'/>
+</b:includable>
+    <b:includable id='postMeta' var='post'>
+  <b:include data='post' name='postMetadataJSON'/>
+</b:includable>
+    <b:includable id='postPagination'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+    <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+    <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+  </div>
+</b:includable>
+    <b:includable id='postTitle' var='post'>
+  <a expr:name='data:post.id'/>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title entry-title'>
+      <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+        <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+    </h3>
+  </b:if>
+</b:includable>
+    <b:includable id='previousPageLink'>
+  <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+    <data:messages.newerPosts/>
+  </a>
+</b:includable>
+    <b:includable id='threadedCommentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+    <b:includable id='threadedCommentJs' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+  <b:template-script inline='true' name='threaded_comments'/>
+  <script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+        <data:post.commentJso/>,
+        <data:post.commentMsgs/>,
+        <data:post.commentConfig/>);
+  </script>
+</b:includable>
+    <b:includable id='threadedComments' var='post'>
+  <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+
+    <b:include name='commentsTitle'/>
+
+    <div class='comments-content'>
+      <b:if cond='data:post.embedCommentForm'>
+        <b:include data='post' name='threadedCommentJs'/>
+      </b:if>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threadedCommentForm'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+      <b:if cond='data:post.showManageComments'>
+        <b:include data='post' name='manageComments'/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+    <b:includable id='tooltipCss'>
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+</b:includable>
+  </b:widget>
+                                                                                    <b:widget id='BlogArchive1' locked='false' title='Blog Archive' type='BlogArchive'>
+    <b:widget-settings>
+      <b:widget-setting name='showStyle'>FLAT</b:widget-setting>
+      <b:widget-setting name='yearPattern'>yyyy</b:widget-setting>
+      <b:widget-setting name='showWeekEnd'>true</b:widget-setting>
+      <b:widget-setting name='monthPattern'>MMMM yyyy</b:widget-setting>
+      <b:widget-setting name='dayPattern'>MMM dd</b:widget-setting>
+      <b:widget-setting name='weekPattern'>MM/dd</b:widget-setting>
+      <b:widget-setting name='chronological'>false</b:widget-setting>
+      <b:widget-setting name='showPosts'>true</b:widget-setting>
+      <b:widget-setting name='frequency'>MONTHLY</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+  <div id='ArchiveList'>
+  <div expr:id='data:widget.instanceId + &quot;_ArchiveList&quot;'>
+    <b:include cond='data:style == &quot;HIERARCHY&quot;' data='data' name='interval'/>
+    <b:include cond='data:style == &quot;FLAT&quot;' data='data' name='flat'/>
+    <b:include cond='data:style == &quot;MENU&quot;' data='data' name='menu'/>
+  </div>
+  </div>
+  <b:include name='quickedit'/>
+  </div>
+</b:includable>
+    <b:includable id='flat' var='data'>
+  <ul class='flat'>
+    <b:loop values='data:data' var='i'>
+      <li class='archivedate'>
+        <a expr:href='data:i.url'><data:i.name/></a> (<data:i.post-count/>)
+      </li>
+    </b:loop>
+  </ul>
+</b:includable>
+    <b:includable id='interval' var='intervalData'>
+  <b:loop values='data:intervalData' var='interval'>
+    <ul class='hierarchy'>
+      <li expr:class='&quot;archivedate &quot; + data:interval.expclass'>
+        <b:include cond='data:interval.toggleId' data='interval' name='toggle'/>
+        <a class='post-count-link' expr:href='data:interval.url'>
+          <data:interval.name/>
+        </a>
+        <span class='post-count' dir='ltr'>(<data:interval.post-count/>)</span>
+        <b:include cond='data:interval.data' data='interval.data' name='interval'/>
+        <b:include cond='data:interval.posts' data='interval.posts' name='posts'/>
+      </li>
+    </ul>
+  </b:loop>
+</b:includable>
+    <b:includable id='menu' var='data'>
+  <select expr:id='data:widget.instanceId + &quot;_ArchiveMenu&quot;'>
+    <option value=''><data:title/></option>
+    <b:loop values='data:data' var='i'>
+      <option expr:value='data:i.url'><data:i.name/> (<data:i.post-count/>)</option>
+    </b:loop>
+  </select>
+</b:includable>
+    <b:includable id='posts' var='posts'>
+  <ul class='posts'>
+    <b:loop values='data:posts' var='post'>
+      <li><a expr:href='data:post.url'><data:post.title/></a></li>
+    </b:loop>
+  </ul>
+</b:includable>
+    <b:includable id='toggle' var='interval'>
+  <a class='toggle' href='javascript:void(0)'>
+    <span expr:class='&quot;zippy&quot; + (data:interval.expclass == &quot;expanded&quot; ? &quot; toggle-open&quot; : &quot;&quot;)'>
+      <b:if cond='data:interval.expclass == &quot;expanded&quot;'>
+        &#9660;&#160;
+      <b:elseif cond='data:blog.languageDirection == &quot;rtl&quot;'/>
+        &#9668;&#160;
+      <b:else/>
+        &#9658;&#160;
+      </b:if>
+    </span>
+  </a>
+</b:includable>
+  </b:widget>
+                                                                                                                                                                                                                                                                                                                              <b:widget id='PopularPosts1' locked='false' title='Popular Posts' type='PopularPosts' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='numItemsToShow'>4</b:widget-setting>
+      <b:widget-setting name='showThumbnails'>true</b:widget-setting>
+      <b:widget-setting name='showSnippets'>true</b:widget-setting>
+      <b:widget-setting name='timeRange'>LAST_YEAR</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+        <div class='sidebar'>
+          <h2>Popular Posts</h2>
+          <ul class='popular-list'>
+            <b:loop values='data:posts' var='post'>
+              <li><a expr:href='data:post.href'><data:post.title/></a></li>
+            </b:loop>
+          </ul>
+        </div>
+      </b:includable>
+  </b:widget>
+                                                                                                                                                                                                                                                                                                                          <b:widget id='BlogSearch1' locked='false' title='Search This Blog' type='BlogSearch'>
+    <b:includable id='main'>
+    <!-- only display title if it's non-empty -->
+    <b:if cond='data:title != &quot;&quot;'>
+      <h2 class='title'><data:title/></h2>
+    </b:if>
+
+    <div class='widget-content'>
+      <div expr:id='data:widget.instanceId + &quot;_form&quot;'>
+        <form class='gsc-search-box' expr:action='data:blog.searchUrl'>
+          <b:attr cond='not data:view.isPreview' name='target' value='_top'/>
+          <table cellpadding='0' cellspacing='0' class='gsc-search-box'>
+            <tbody>
+              <tr>
+                <td class='gsc-input'>
+                  <input autocomplete='off' class='gsc-input' expr:value='data:view.isSearch ? data:view.search.query.escaped : &quot;&quot;' name='q' size='10' title='search' type='text'/>
+                </td>
+                <td class='gsc-search-button'>
+                  <input class='gsc-search-button' expr:value='data:messages.search' title='search' type='submit'/>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </form>
+      </div>
+    </div>
+
+    <b:include name='quickedit'/>
+  </b:includable>
+  </b:widget>
+                                                                                                              <b:widget cond='!data:view.isPost' id='PageList1' locked='false' title='' type='PageList'>
+    <b:widget-settings>
+      <b:widget-setting name='pageListJson'><![CDATA[{"home":{"href":"https://www.themesplugin.net/","position":0,"title":"Home"}}]]></b:widget-setting>
+      <b:widget-setting name='homeTitle'>Home</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+  <b:if cond='data:title != &quot;&quot;'><h2><data:title/></h2></b:if>
+  <div class='widget-content'>
+    <b:if cond='data:mobile'>
+      <select expr:id='data:widget.instanceId + &quot;_select&quot;'>
+        <b:if cond='data:showPlaceholder'>
+          <option disabled='disabled' hidden='hidden' value=''>
+            <b:attr cond='!data:hasCurrentPage' name='selected' value='selected'/>
+            <b:message name='messages.moveToPage'/>
+          </option>
+        </b:if>
+        <b:loop values='data:links' var='link'>
+          <option expr:value='data:link.href'>
+            <b:attr cond='data:link.isCurrentPage' name='selected' value='selected'/>
+            <data:link.title/>
+          </option>
+        </b:loop>
+      </select>
+      <span class='pagelist-arrow'>&amp;#9660;</span>
+    <b:else/>
+      <ul>
+        <b:loop values='data:links' var='link'>
+          <li>
+            <b:class cond='data:link.isCurrentPage' name='selected'/>
+            <a expr:href='data:link.href'><data:link.title/></a>
+          </li>
+        </b:loop>
+      </ul>
+    </b:if>
+    <b:include name='quickedit'/>
+  </div>
+</b:includable>
+  </b:widget>
+                                                                                    <b:widget id='ReportAbuse1' locked='false' title='' type='ReportAbuse'>
+    <b:includable id='main'>
+  <b:include name='reportAbuse'/>
+</b:includable>
+  </b:widget>
+  <b:widget cond='data:view.isHomepage' id='FeaturedPost1' locked='false' title='' type='FeaturedPost'>
+    <b:widget-settings>
+      <b:widget-setting name='showSnippet'>true</b:widget-setting>
+      <b:widget-setting name='showPostTitle'>true</b:widget-setting>
+      <b:widget-setting name='showFirstImage'>true</b:widget-setting>
+      <b:widget-setting name='useMostRecentPost'>true</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+  <!-- Only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <b:include name='content'/>
+
+  <b:include name='quickedit'/>
+</b:includable>
+    <b:includable id='content'>
+  <div class='post-summary'>
+    <b:if cond='data:showPostTitle and data:postTitle != &quot;&quot;'>
+      <h3><a expr:href='data:postUrl'><data:postTitle/></a></h3>
+    </b:if>
+    <b:if cond='data:showSnippet and data:postSummary != &quot;&quot;'>
+      <p>
+        <data:postSummary/>
+      </p>
+    </b:if>
+    <b:if cond='data:showFirstImage and data:postFirstImage != &quot;&quot;'>
+      <img class='image' expr:src='data:postFirstImage'/>
+    </b:if>
+  </div>
+
+  <style type='text/css'>
+    .image {
+      width: 100%;
+    }
+  </style>
+</b:includable>
+  </b:widget>
+                                                                                                                            <b:widget id='Label1' locked='false' title='Labels' type='Label'>
+    <b:widget-settings>
+      <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+      <b:widget-setting name='display'>LIST</b:widget-setting>
+      <b:widget-setting name='selectedLabelsList'/>
+      <b:widget-setting name='showType'>ALL</b:widget-setting>
+      <b:widget-setting name='showFreqNumbers'>false</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2><data:title/></h2>
+  </b:if>
+  <div expr:class='&quot;widget-content &quot; + data:display + &quot;-label-widget-content&quot;'>
+    <b:if cond='data:display == &quot;list&quot;'>
+      <ul>
+        <b:loop values='data:labels' var='label'>
+          <li>
+            <b:if cond='data:blog.url == data:label.url'>
+              <span expr:dir='data:blog.languageDirection'><data:label.name/></span>
+            <b:else/>
+              <a expr:dir='data:blog.languageDirection' expr:href='data:label.url'><data:label.name/></a>
+            </b:if>
+            <b:if cond='data:showFreqNumbers'>
+              <span dir='ltr'>(<data:label.count/>)</span>
+            </b:if>
+          </li>
+        </b:loop>
+      </ul>
+    <b:else/>
+      <b:loop values='data:labels' var='label'>
+        <span expr:class='&quot;label-size label-size-&quot; + data:label.cssSize'>
+          <b:if cond='data:blog.url == data:label.url'>
+            <span expr:dir='data:blog.languageDirection'><data:label.name/></span>
+          <b:else/>
+            <a expr:dir='data:blog.languageDirection' expr:href='data:label.url'><data:label.name/></a>
+          </b:if>
+          <b:if cond='data:showFreqNumbers'>
+            <span class='label-count' dir='ltr'>(<data:label.count/>)</span>
+          </b:if>
+        </span>
+      </b:loop>
+    </b:if>
+    <b:include name='quickedit'/>
+  </div>
+</b:includable>
+  </b:widget>
+                                                                                                                                                                                                                            <b:widget id='Header1' locked='false' title='Themes Plugin (Header)' type='Header'>
+    <b:widget-settings>
+      <b:widget-setting name='displayUrl'/>
+      <b:widget-setting name='displayHeight'>0</b:widget-setting>
+      <b:widget-setting name='sectionWidth'>-1</b:widget-setting>
+      <b:widget-setting name='useImage'>false</b:widget-setting>
+      <b:widget-setting name='shrinkToFit'>false</b:widget-setting>
+      <b:widget-setting name='imagePlacement'>BEHIND</b:widget-setting>
+      <b:widget-setting name='displayWidth'>0</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+
+  <b:if cond='data:useImage'>
+    <b:if cond='data:imagePlacement == &quot;BEHIND&quot;'>
+      <!--
+      Show image as background to text. You can't really calculate the width
+      reliably in JS because margins are not taken into account by any of
+      clientWidth, offsetWidth or scrollWidth, so we don't force a minimum
+      width if the user is using shrink to fit.
+      This results in a margin-width's worth of pixels being cropped. If the
+      user is not using shrink to fit then we expand the header.
+      -->
+      <b:if cond='data:mobile'>
+        <div id='header-inner'>
+          <div class='titlewrapper' style='background: transparent'>
+            <h1 class='title' style='background: transparent; border-width: 0px'>
+              <b:include name='title'/>
+            </h1>
+          </div>
+          <b:include name='description'/>
+        </div>
+      <b:else/>
+        <b:with value='data:shrinkToFit ? &quot;background-size: 100%;&quot; : &quot;&quot;' var='backgroundSizeStyle'>
+        <div expr:style='&quot;background-image: url(\&quot;&quot; + data:sourceUrl + &quot;\&quot;); &quot;                      + &quot;background-position: &quot;                      + data:backgroundPositionStyleStr + &quot;; &quot;                      + data:widthStyleStr                      + data:heightStyleStr                      + &quot;background-repeat: no-repeat; &quot;                      + data:backgroundSizeStyle' id='header-inner'>
+          <div class='titlewrapper' style='background: transparent'>
+            <h1 class='title' style='background: transparent; border-width: 0px'>
+              <b:include name='title'/>
+            </h1>
+          </div>
+          <b:include name='description'/>
+        </div>
+        </b:with>
+      </b:if>
+    <b:else/>
+      <!--Show the image only-->
+      <div id='header-inner'>
+        <a expr:href='data:blog.homepageUrl' style='display: block'>
+          <img expr:alt='data:title' expr:height='data:height' expr:id='data:widget.instanceId + &quot;_headerimg&quot;' expr:src='data:sourceUrl' expr:width='data:width' style='display: block'>
+            <b:attr cond='data:shrinkToFit' name='class' value='header-widget-img-shrink-to-fit'/>
+        </img>
+        </a>
+        <!--Show the description-->
+        <b:if cond='data:imagePlacement == &quot;BEFORE_DESCRIPTION&quot;'>
+          <b:include name='description'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <!--No header image -->
+    <div id='header-inner'>
+      <div class='titlewrapper'>
+        <h1 class='title'>
+          <b:include name='title'/>
+        </h1>
+      </div>
+      <b:include name='description'/>
+    </div>
+  </b:if>
+  <b:include cond='data:shrinkToFit and data:imagePlacement != &quot;BEHIND&quot;' name='shrinkToFitStyle'/>
+</b:includable>
+    <b:includable id='description'>
+  <div class='descriptionwrapper'>
+    <p class='description'><span><data:description/></span></p>
+  </div>
+</b:includable>
+    <b:includable id='shrinkToFitStyle'>
+  <style type='text/css'>
+    .header-widget-img-shrink-to-fit {
+      max-width: 100%;
+      height: auto;
+      object-fit: scale-down;
+    }
+  </style>
+</b:includable>
+    <b:includable id='title'>
+  <b:tag cond='data:blog.url != data:blog.homepageUrl' expr:href='data:blog.homepageUrl' name='a'>
+    <data:title/>
+  </b:tag>
+</b:includable>
+  </b:widget>
+                                                                                                                                                                                                                                                                                                                                                          <b:widget id='Attribution1' locked='false' title='' type='Attribution'>
+    <b:widget-settings>
+      <b:widget-setting name='copyright'/>
+    </b:widget-settings>
+    <b:includable id='main'>
+    <div class='widget-content' style='text-align: center;'>
+      <b:if cond='data:attribution != &quot;&quot;'>
+       <data:attribution/>
+      </b:if>
+    </div>
+
+    <b:include name='quickedit'/>
+  </b:includable>
+  </b:widget>
+                                                                                                                                                                                                                                                                                                                                                                                          <b:widget id='Profile1' locked='false' title='Contributors' type='Profile'>
+    <b:widget-settings>
+      <b:widget-setting name='showaboutme'>true</b:widget-setting>
+      <b:widget-setting name='showlocation'>false</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+    <b:if cond='data:title != &quot;&quot;'>
+      <h2><data:title/></h2>
+    </b:if>
+    <div class='widget-content'>
+    <b:if cond='data:team'> <!-- team blog profile -->
+      <ul>
+        <b:loop values='data:authors' var='i'>
+          <li><a class='profile-name-link g-profile' expr:href='data:i.userUrl' expr:style='&quot;background-image: url(&quot; + data:i.profileLogo + &quot;);&quot;'><data:i.display-name/></a></li>
+        </b:loop>
+      </ul>
+
+    <b:else/> <!-- normal blog profile -->
+
+      <b:if cond='data:photo.url != &quot;&quot;'>
+        <a expr:href='data:userUrl'><img class='profile-img' expr:alt='data:messages.myPhoto' expr:height='data:photo.height' expr:src='data:photo.url' expr:width='data:photo.width'/></a>
+      </b:if>
+
+      <dl class='profile-datablock'>
+        <dt class='profile-data'>
+          <a class='profile-name-link g-profile' expr:href='data:userUrl' expr:style='&quot;background-image: url(&quot; + data:profileLogo + &quot;);&quot;' rel='author'>
+            <data:displayname/>
+          </a>
+        </dt>
+
+        <b:if cond='data:showlocation'>
+          <dd class='profile-data'><data:location/></dd>
+        </b:if>
+
+        <b:if cond='data:aboutme != &quot;&quot;'><dd class='profile-textblock'><data:aboutme/></dd></b:if>
+      </dl>
+      <a class='profile-link' expr:href='data:userUrl' rel='author'><data:viewProfileMsg/></a>
+    </b:if>
+
+     <b:include name='quickedit'/>
+    </div>
+  </b:includable>
+  </b:widget>
+                                        </b:section>
+</main>
+
+<!-- ================= HOMEPAGE SECTIONS (homepage only) ================= -->
+<!-- v20: same fix as hero &#8212; pageType "index" also matches label/search/archive pages. -->
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+
+  <!-- Premium &#8212; v25: professional two-column layout (heading left, 5 benefit cards right).
+       v28 (hybrid): pure-CSS SEO visual added to the left column under the button.
+       Bengali text unchanged from v13/v24 &#8212; same eyebrow, H2, intro and 5 benefits. -->
+  <section class='section soft' data-tp-section='shopping'>
+    <div class='wrap'>
+      <div class='section-head'>
+        <span class='eyebrow'>শপ&#2495;&#2434; ট&#2503;মপ&#2509;ল&#2503;ট</span>
+        <h2>এব&#2494;র আপন&#2494;র পছন&#2509;দ&#2503;র শপ&#2495;&#2434; ট&#2503;মপ&#2509;ল&#2503;ট ব&#2503;ছ&#2503; ন&#2503;ওয&#2492;&#2494;র সময&#2492;</h2>
+        <p>ক&#2509;য&#2494;ট&#2494;গর&#2495; অন&#2497;য&#2494;য&#2492;&#2496; আম&#2494;দ&#2503;র শপ&#2495;&#2434; ট&#2503;মপ&#2509;ল&#2503;ট দ&#2503;খ&#2497;ন &#8212; অথব&#2494; হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; জ&#2495;জ&#2509;ঞ&#2503;স কর&#2497;ন, সঠ&#2495;কট&#2495; ব&#2503;ছ&#2503; ন&#2495;ত&#2503; স&#2494;হ&#2494;য&#2509;য করব&#2404;</p>
+      </div>
+      <p class='shop-note'>নত&#2497;ন ট&#2503;মপ&#2509;ল&#2503;ট য&#2507;গ কর&#2494; হচ&#2509;ছ&#2503; &#8212; শ&#2496;ঘ&#2509;রই এখ&#2494;ন&#2503; প&#2509;র&#2507;ড&#2494;ক&#2509;ট দ&#2503;খ&#2494; য&#2494;ব&#2503;&#2404;</p>
+      <div class='shop-grid'>
+        <a class='shop-tile' href='/search/label/E-commerce'><h3>ই-কম&#2494;র&#2509;স ট&#2503;মপ&#2509;ল&#2503;ট</h3><p>অনল&#2494;ইন দ&#2507;ক&#2494;ন&#2503;র জন&#2509;য থ&#2495;ম&#2404;</p></a>
+        <a class='shop-tile' href='/search/label/Blogger'><h3>Blogger ট&#2503;মপ&#2509;ল&#2503;ট</h3><p>খবর, ম&#2509;য&#2494;গ&#2494;জ&#2495;ন ও ব&#2509;যক&#2509;ত&#2495;গত ব&#2509;লগ&#2503;র জন&#2509;য&#2404;</p></a>
+        <a class='shop-tile' href='/search/label/WordPress'><h3>WordPress থ&#2495;ম</h3><p>ব&#2509;যবস&#2494; ও ব&#2509;লগ স&#2494;ইট&#2503;র জন&#2509;য থ&#2495;ম&#2404;</p></a>
+      </div>
+      <p style='text-align:center;margin-top:24px'><a class='btn btn-pink' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>য&#2507;গ&#2494;য&#2507;গ কর&#2497;ন</a></p>
+    </div>
+  </section>
+  <!-- Features -->
+  <section class='section soft' data-tp-section='features'>
+    <div class='wrap'>
+      <div class='section-head'>
+        <span class='eyebrow'>ব&#2504;শ&#2495;ষ&#2509;ট&#2509;য</span>
+        <h2>Themes Plugin ট&#2503;মপ&#2509;ল&#2503;ট&#2503;র উন&#2509;নত ব&#2504;শ&#2495;ষ&#2509;ট&#2509;য</h2>
+        <p>এখ&#2494;ন&#2503; ত&#2494;ল&#2495;ক&#2494;ভ&#2497;ক&#2509;ত কর&#2494;র আগ&#2503; আমর&#2494; য&#2503;সব থ&#2495;ম ও প&#2509;ল&#2494;গইন র&#2495;ভ&#2495;উ ব&#2494; ব&#2495;ক&#2509;র&#2495; কর&#2495;, প&#2509;রত&#2495;ট&#2495; ড&#2495;জ&#2494;ইন, গত&#2495; ও SEO-ত&#2503; য&#2494;চ&#2494;ই কর&#2494; হয&#2492;&#2404;</p>
+      </div>
+      <div class='feature-grid'>
+        <div class='feature-item'><div class='icon'><svg aria-hidden='true' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'/><line x1='16.5' x2='21' y1='16.5' y2='21'/></svg></div><h3>SEO অপ&#2509;ট&#2495;ম&#2494;ইজড</h3><p>পর&#2495;ষ&#2509;ক&#2494;র হ&#2503;ড&#2495;&#2434; ক&#2494;ঠ&#2494;ম&#2507;, সঠ&#2495;ক ম&#2503;ট&#2494; স&#2494;প&#2507;র&#2509;ট ও দ&#2509;র&#2497;ত Core Web Vitals&#2404;</p></div>
+        <div class='feature-item'><div class='icon'><svg aria-hidden='true' viewBox='0 0 24 24'><path d='M4 20V10M10 20V4M16 20v-8M22 20H2'/></svg></div><h3>AdSense প&#2509;রস&#2509;ত&#2497;ত</h3><p>ল&#2503;আউট&#2503;র ভ&#2503;তর&#2503; ঠ&#2495;কঠ&#2494;ক ব&#2495;জ&#2509;ঞ&#2494;পন&#2503;র জ&#2494;য&#2492;গ&#2494;, য&#2494; কনট&#2503;ন&#2509;টক&#2503; ঠ&#2503;ল&#2503; সর&#2494;য&#2492; ন&#2494;&#2404;</p></div>
+        <div class='feature-item'><div class='icon'><svg aria-hidden='true' viewBox='0 0 24 24'><polygon points='13,2 4,14 11,14 10,22 20,9 13,9'/></svg></div><h3>দ&#2509;র&#2497;ত ল&#2507;ড&#2495;&#2434;</h3><p>হ&#2494;লক&#2494; ক&#2507;ড, ল&#2503;জ&#2495;-ল&#2507;ড ছব&#2495; ও আধ&#2497;ন&#2495;ক ছব&#2495;র ফরম&#2509;য&#2494;ট&#2404;</p></div>
+        <div class='feature-item'><div class='icon'><svg aria-hidden='true' viewBox='0 0 24 24'><rect height='20' rx='2' width='10' x='7' y='2'/><line x1='11' x2='13' y1='18' y2='18'/></svg></div><h3>সম&#2509;প&#2498;র&#2509;ণ র&#2503;সপন&#2509;স&#2495;ভ</h3><p>প&#2509;রত&#2495;ট&#2495; ড&#2495;ভ&#2494;ইস&#2503; আপন&#2494;র ব&#2509;লগ ঠ&#2495;কঠ&#2494;ক দ&#2503;খ&#2494;য&#2492; ও ম&#2507;ব&#2494;ইল-ব&#2494;ন&#2509;ধব থ&#2494;ক&#2503;&#2404;</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browse by Category &#8212; label links, not hard-coded counts -->
+  <section class='section' data-tp-section='category'>
+    <div class='wrap'>
+      <div class='section-head'>
+        <span class='eyebrow'>ক&#2509;য&#2494;ট&#2494;গর&#2495;</span>
+        <h2>ক&#2509;য&#2494;ট&#2494;গর&#2495; অন&#2497;য&#2494;য&#2492;&#2496; ট&#2503;মপ&#2509;ল&#2503;ট দ&#2503;খ&#2497;ন</h2>
+        <p>আপন&#2494;র ব&#2509;লগ&#2503;র সঙ&#2509;গ&#2503; ম&#2494;ন&#2494;নসই ক&#2509;য&#2494;ট&#2494;গর&#2495; দ&#2495;য&#2492;&#2503; শ&#2497;র&#2497; কর&#2497;ন, ত&#2494;রপর ইনস&#2509;টল কর&#2494;র আগ&#2503; প&#2497;র&#2507; র&#2495;ভ&#2495;উ পড&#2492;&#2497;ন&#2404;</p>
+      </div>
+      <div class='cat-grid'>
+        <a class='cat-tile' href='/search/label/Blogger'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><circle cx='12' cy='12' r='9'/><path d='M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18'/></svg></span><span class='cat-txt'>Blogger<span>ট&#2503;মপ&#2509;ল&#2503;ট ও র&#2495;ভ&#2495;উ</span></span></a>
+        <a class='cat-tile' href='/search/label/WordPress'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><path d='M6 3h12a1 1 0 0 1 1 1v16l-3-2-2 2-2-2-2 2-2-2-2 2V4a1 1 0 0 1 1-1z'/><path d='M9 8h6M9 12h6'/></svg></span><span class='cat-txt'>WordPress<span>গ&#2494;ইড ও র&#2495;ভ&#2495;উ</span></span></a>
+        <a class='cat-tile' href='/search/label/Newspaper'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><rect height='16' rx='2' width='18' x='3' y='4'/><path d='M7 9h6M7 13h10M7 17h4'/></svg></span><span class='cat-txt'>ন&#2495;উজপ&#2503;প&#2494;র<span>প&#2507;র&#2509;ট&#2494;ল থ&#2495;ম</span></span></a>
+        <a class='cat-tile' href='/search/label/Magazine'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><path d='M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z'/><path d='M19 19H6a2 2 0 0 0-2 2'/></svg></span><span class='cat-txt'>ম&#2509;য&#2494;গ&#2494;জ&#2495;ন<span>ন&#2495;উজ ও ফ&#2495;চ&#2494;র ল&#2503;আউট</span></span></a>
+        <a class='cat-tile' href='/search/label/E-commerce'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><circle cx='9' cy='20' r='1.5'/><circle cx='17' cy='20' r='1.5'/><path d='M3 4h2l2.5 11h10L20 8H6'/></svg></span><span class='cat-txt'>ই-কম&#2494;র&#2509;স<span>দ&#2507;ক&#2494;ন&#2503;র থ&#2495;ম</span></span></a>
+        <a class='cat-tile' href='/search/label/Portfolio'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><rect height='14' rx='2' width='18' x='3' y='5'/><circle cx='9' cy='10' r='2'/><path d='M3 17l5-4 4 3 4-3 5 4'/></svg></span><span class='cat-txt'>প&#2507;র&#2509;টফ&#2507;ল&#2495;ও<span>ক&#2494;জ&#2503;র নম&#2497;ন&#2494; দ&#2503;খ&#2494;ন&#2507;র থ&#2495;ম</span></span></a>
+        <a class='cat-tile' href='/search/label/Free'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><path d='M20 12v8H4v-8M2 7h20v5H2zM12 21V7M12 7s-4 0-5.5-2C5 3 6 2 8 2c2.5 0 4 5 4 5s1.5-5 4-5c2 0 3 1 1.5 3C16 7 12 7 12 7z'/></svg></span><span class='cat-txt'>ফ&#2509;র&#2495; থ&#2495;ম<span>ব&#2495;ন&#2494;ম&#2498;ল&#2509;য&#2503;র ট&#2503;মপ&#2509;ল&#2503;ট</span></span></a>
+        <a class='cat-tile' href='/search/label/Premium'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><path d='M12 2l2.6 5.6 6 .7-4.5 4.2 1.2 5.9L12 15.5 6.7 18.4 7.9 12.5 3.4 8.3l6-.7z'/></svg></span><span class='cat-txt'>প&#2509;র&#2495;ম&#2495;য&#2492;&#2494;ম<span>স&#2503;র&#2494; ম&#2494;ন&#2503;র প&#2503;ইড থ&#2495;ম</span></span></a>
+        <a class='cat-tile' href='/search/label/Education'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><path d='M2 9l10-5 10 5-10 5L2 9z'/><path d='M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v5'/></svg></span><span class='cat-txt'>শ&#2495;ক&#2509;ষ&#2494;<span>স&#2509;ক&#2497;ল ও ক&#2507;র&#2509;স&#2503;র থ&#2495;ম</span></span></a>
+        <a class='cat-tile' href='/search/label/Guides'><span class='cat-ico'><svg aria-hidden='true' viewBox='0 0 24 24'><path d='M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01'/></svg></span><span class='cat-txt'>গ&#2494;ইড<span>ধ&#2494;প&#2503; ধ&#2494;প&#2503; শ&#2503;খ&#2494;র প&#2507;স&#2509;ট</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explainer -->
+  <section class='section soft' data-tp-section='learn'>
+    <div class='wrap'>
+      <div class='section-head'>
+        <span class='eyebrow'>শ&#2495;খ&#2497;ন</span>
+        <h2>Blogger ট&#2503;মপ&#2509;ল&#2503;ট ক&#2496; &#8212; এব&#2434; ক&#2503;ন Blogger ব&#2503;ছ&#2503; ন&#2503;ব&#2503;ন?</h2>
+      </div>
+      <div class='explainer'>
+        <article><div class='learn-thumb'><img alt='Blogger টেমপ্লেট' loading='lazy' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_E-QfJMwhc41D8ZroMEnenugkbO8jmhsQYtSCsiscfqy6FL88pxtSsYDal5bCZiuvpgXf5dZOSQscp68lBUIrut5AjkUJVvE9xQhShdGwVmJGTeeS5My2HlZcdtSaNWShc9nrUjUy_RUPauIGyM70oxmhOTTCw8dAbMk0x4BL1tuXsZO1yHhw48mAoYM/s1600/media-generation-learn-blogger-template-0-b29acf44-319e-4657-9761-d6a334316407.webp'/></div><h3>Blogger ট&#2503;মপ&#2509;ল&#2503;ট ক&#2496;?</h3><p>ট&#2503;মপ&#2509;ল&#2503;ট ঠ&#2495;ক কর&#2503; দ&#2503;য&#2492; আপন&#2494;র ব&#2509;লগ ক&#2503;মন দ&#2503;খ&#2494;ব&#2503; ও কত দ&#2509;র&#2497;ত ল&#2507;ড হব&#2503;&#2404; এর ন&#2495;চ&#2503;র প&#2509;ল&#2509;য&#2494;টফর&#2509;মট&#2494;ও ঠ&#2495;ক ততট&#2494;ই গ&#2497;র&#2497;ত&#2509;বপ&#2498;র&#2509;ণ &#8212; ভ&#2494;ল&#2507; ট&#2503;মপ&#2509;ল&#2503;ট ম&#2494;ন&#2503;ই স&#2497;ন&#2509;দর ড&#2495;জ&#2494;ইন, দ&#2509;র&#2497;ত ল&#2507;ড আর সহজ ব&#2509;যবহ&#2494;র&#2404;</p><p style='margin-top:auto;padding-top:12px'><a href='/p/tutorial.html'>আরও পড&#2492;&#2497;ন &#8594;</a></p></article>
+        <article><div class='learn-thumb'><img alt='Themes Plugin থেকে Blogger টেমপ্লেট' loading='lazy' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOiR5evlELXV06QcXBDELA7PQ0_nCxaKz1Nh9VM9-ZgMNNFUuL3FrzQ2131BCwgrA5RzDr5kxZ7FBHI2tKNPE5d2EI5yrq1u7pN65AajmRY8YH3voNgKWgIH9R0t008ldRkPJ3FpLQZxdwB50TLe2F8ScwxX93cEH61R3Ee1MpSLc_pwn0DghCve8UeiA/s1600/media-generation-learn-why-themes-plugin-0-63bda78b-fe81-4a1c-8d1e-73ca42986d45.webp'/></div><h3>Themes Plugin থ&#2503;ক&#2503; Blogger ট&#2503;মপ&#2509;ল&#2503;ট ক&#2503;ন ন&#2503;ব&#2503;ন?</h3><p>Blogger হল&#2507; Google-এর ব&#2495;ন&#2494;ম&#2498;ল&#2509;য&#2503;র ব&#2509;লগ&#2495;&#2434; প&#2509;ল&#2509;য&#2494;টফর&#2509;ম: হ&#2507;স&#2509;ট&#2495;&#2434;য&#2492;&#2503;র ব&#2495;ল ন&#2503;ই, ন&#2495;র&#2494;পত&#2509;ত&#2494; ও আপট&#2494;ইম Google দ&#2503;খ&#2503;&#2404; আমর&#2494; প&#2509;রত&#2495;ট&#2495; ট&#2503;মপ&#2509;ল&#2503;ট SEO, গত&#2495; ও AdSense য&#2494;চ&#2494;ই কর&#2503; ত&#2494;ল&#2495;ক&#2494;ভ&#2497;ক&#2509;ত কর&#2495;&#2404;</p><p style='margin-top:auto;padding-top:12px'><a href='/p/tutorial.html'>আরও পড&#2492;&#2497;ন &#8594;</a></p></article>
+        <article><div class='learn-thumb'><img alt='ক্র্যাকড টেমপ্লেট থেকে দূরে থাকুন' loading='lazy' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCic9ofoH1dCjlrR4BCnOnUCID4dqMUqoL0qHxk7m-qvp7gn6gtMmE094LBwJxhnWSbqiA7Rso0jaQ1iYGMc_V32Te5AdTglhHzM4MXNZTup5C3aMF9zB0BeSOlqbK4aSBT0pdV3myOk0EBrjbSUiN7ekjWgsorLufugbWQ617-akV34Ts9L-B5rKhRww/s1600/media-generation-learn-avoid-cracked-templates-0-a6811b20-bf00-4145-ad28-093375ea76b5.webp'/></div><h3>ক&#2509;র&#2509;য&#2494;কড ট&#2503;মপ&#2509;ল&#2503;ট থ&#2503;ক&#2503; দ&#2498;র&#2503; থ&#2494;ক&#2497;ন</h3><p>&#8220;প&#2509;র&#2495;ম&#2495;য&#2492;&#2494;ম ট&#2503;মপ&#2509;ল&#2503;ট ফ&#2509;র&#2495; ড&#2494;উনল&#2507;ড&#8221; কপ&#2495;গ&#2497;ল&#2507;ত&#2503; প&#2509;র&#2494;য&#2492;ই ক&#2509;ষত&#2495;কর ক&#2507;ড, স&#2509;প&#2509;য&#2494;ম ল&#2495;&#2434;ক ও ভ&#2494;ঙ&#2494; আপড&#2503;ট থ&#2494;ক&#2503;&#2404; আসল ফ&#2509;র&#2495; স&#2434;স&#2509;করণ ব&#2509;যবহ&#2494;র কর&#2497;ন অথব&#2494; আসল ল&#2494;ইস&#2503;ন&#2509;স ক&#2495;ন&#2497;ন &#8212; এট&#2494;ই আম&#2494;দ&#2503;র একম&#2494;ত&#2509;র পর&#2494;মর&#2509;শ&#2404;</p><p style='margin-top:auto;padding-top:12px'><a href='/p/tutorial.html'>আরও পড&#2492;&#2497;ন &#8594;</a></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class='section soft' data-tp-section='reviews'>
+    <div class='wrap'>
+      <div class='section-head'>
+        <span class='eyebrow'>ক&#2494;স&#2509;টম&#2494;র র&#2495;ভ&#2495;উ</span>
+        <h2>আম&#2494;দ&#2503;র ক&#2509;ল&#2494;য&#2492;&#2503;ন&#2509;টর&#2494; য&#2494; বল&#2503;ন</h2>
+        <p>Facebook-এ আম&#2494;দ&#2503;র প&#2503;জ&#2503; ক&#2509;র&#2503;ত&#2494;র&#2494; য&#2494; ল&#2495;খ&#2503;ছ&#2503;ন &#8212; ৩৫৪ট&#2495; র&#2495;ভ&#2495;উ, ১০০% recommend&#2404;</p>
+      </div>
+      <div class='review-grid'>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>It was great working with Joynal! Clear communication, quick feedback, and a smooth project. I&#39;d be happy to work with him again.</p><div class='reviewer'>Ataur Rahman &#8212; September 4, 2026</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>Joynal Abdin vai is a really helpful, friendly, and trusted person. I prefer everyone &#10084;&#10084;&#10084;.</p><div class='reviewer'>Md Altaf Hossain &#8212; September 3, 2026</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>জয&#2492;ন&#2494;ল আব&#2503;দ&#2496;ন (Joynal Abdin) ভ&#2494;ই এব&#2434; উন&#2494;র &#39;WP Theme Bazar&#39;-এর স&#2494;র&#2509;ভ&#2495;স এককথ&#2494;য&#2492; অস&#2494;ধ&#2494;রণ&#2404; ব&#2495;শ&#2503;ষ কর&#2503; ওয&#2492;&#2494;র&#2509;ডপ&#2509;র&#2503;স ওয&#2492;&#2503;বস&#2494;ইট&#2503;র ম&#2509;য&#2494;লওয&#2492;&#2509;য&#2494;র র&#2495;ম&#2497;ভ&#2494;ল এব&#2434; ব&#2509;ল&#2509;য&#2494;কল&#2495;স&#2509;ট ফ&#2495;ক&#2509;স&#2495;&#2434;য&#2492;&#2503;র ক&#2494;জ&#2503; উন&#2494;র দক&#2509;ষত&#2494; সত&#2509;য&#2495;ই প&#2509;রশ&#2434;সন&#2496;য&#2492;&#2404; অত&#2509;যন&#2509;ত ন&#2495;খ&#2497;&#2433;তভ&#2494;ব&#2503; উন&#2495; য&#2503;ক&#2507;ন&#2507; জট&#2495;ল সমস&#2509;য&#2494;র সম&#2494;ধ&#2494;ন কর&#2503; দ&#2495;ত&#2503; প&#2494;র&#2503;ন&#2404; এছ&#2494;ড&#2492;&#2494; উন&#2494;র ক&#2494;ছ থ&#2503;ক&#2503; প&#2494;ওয&#2492;&#2494; প&#2509;র&#2495;ম&#2495;য&#2492;&#2494;ম থ&#2495;ম, প&#2509;ল&#2494;গ&#2495;ন এব&#2434; ওয&#2492;&#2503;বস&#2494;ইট স&#2494;র&#2509;ভ&#2495;সগ&#2497;ল&#2507; শতভ&#2494;গ খ&#2494;&#2433;ট&#2495; ও ন&#2495;র&#2494;পদ&#2404; ক&#2494;জ&#2503;র প&#2509;রত&#2495; উন&#2494;র সতত&#2494;, চমৎক&#2494;র ব&#2509;যবহ&#2494;র এব&#2434; দ&#2494;র&#2497;ণ ক&#2494;স&#2509;টম&#2494;র স&#2494;প&#2507;র&#2509;ট আম&#2494;ক&#2503; ম&#2497;গ&#2509;ধ কর&#2503;ছ&#2503;&#2404; য&#2494;র&#2494; একট&#2495; স&#2497;রক&#2509;ষ&#2495;ত এব&#2434; প&#2509;রফ&#2503;শন&#2494;ল ওয&#2492;&#2503;বস&#2494;ইট স&#2494;র&#2509;ভ&#2495;স খ&#2497;&#2433;জছ&#2503;ন, ত&#2494;র&#2494; চ&#2507;খ বন&#2509;ধ কর&#2503; জয&#2492;ন&#2494;ল ভ&#2494;ইয&#2492;&#2503;র ওপর ভরস&#2494; করত&#2503; প&#2494;র&#2503;ন&#2404; উন&#2494;র জন&#2509;য অন&#2503;ক শ&#2497;ভক&#2494;মন&#2494;!</p><div class='reviewer'>Nurmohammad Siddiqui &#8212; July 3, 2026</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>Joynal Bhai onek helpful akjon manush. Ami ter theke onek din jabon Theme Plugin Nei. Bhai Sob somai 100% Original Product den. After sale service O Bhai er Best. Thank you Bhai!</p><div class='reviewer'>Tutul &#8212; June 30, 2026</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>গত চ&#2494;র বছর য&#2494;বত জয&#2492;ন&#2494;ল ভ&#2494;ইয&#2492;&#2503;র স&#2494;থ&#2503; ক&#2494;জ করত&#2503;ছ&#2495; ত&#2494;র ক&#2494;ছ থ&#2503;ক&#2503; থ&#2495;ম প&#2509;ল&#2494;গ&#2495;ন ন&#2495;য&#2492;ম&#2495;ত ন&#2495;চ&#2509;ছ&#2495; এখন পর&#2509;যন&#2509;ত একট&#2494;ও খ&#2494;র&#2494;প প&#2494;ইন&#2495;</p><div class='reviewer'>MD Mostofa &#8212; May 4, 2026</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>i always buy wordpress plugins and theme from Mr Joyal Abdin bhai. i am very satisfied with his service.</p><div class='reviewer'>Sheikh Mohammad Shifat &#8212; January 19, 2026</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>I had a big problem with a site but Joynal Brother fixed it for me very quickly. I am very happy with him. I hope he will win everyone&#39;s hearts with his work. I highly recommend him. Thank you so much for help &#10084;&#65039;&#10084;&#65039;&#10084;&#65039;&#10084;&#65039;</p><div class='reviewer'>Md Rezaul Islam &#8212; December 11, 2025</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>&#8220;Jaynal is a very good developer and supporter. He has been supporting me continuously. I hope you will stay with him forever.&#8221;</p><div class='reviewer'>MD Alam Chowdhury &#8212; December 10, 2025</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>A great developer. I&#39;m happy to work with him. I would like to work with him again.</p><div class='reviewer'>Freelancer Sanjoy &#8212; December 9, 2025</div></div>
+        <div class='review-card'><div class='review-reco'>&#10003; Recommend কর&#2503;ছ&#2503;ন</div><p>I had the privilege of working with Jaynal Abedin, and I can confidently say he is one of the most skilled and reliable professionals I&#39;ve met in the field of web design and cyber security.</p><div class='reviewer'>Sultana Chowdhury &#8212; December 9, 2025</div></div>
+      </div>
+      <div class='review-more'>
+        <a class='review-fb' href='https://www.facebook.com/Devjoynal/reviews' rel='noopener' target='_blank'>Facebook-এ সব ৩৫৪ট&#2495; র&#2495;ভ&#2495;উ দ&#2503;খ&#2497;ন &#8594;</a>
+        <a class='btn btn-gold' href='https://wa.me/8801919052411?text=%E0%A6%86%E0%A6%AE%E0%A6%BF%20Themes%20Plugin%20%E0%A6%8F%E0%A6%B0%20%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%89%20%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87' rel='noopener' target='_blank'>হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; র&#2495;ভ&#2495;উ প&#2494;ঠ&#2494;ন</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About strip (themebari layout) &#8212; own paragraph only. WhatsApp + Email links only; no Facebook/YouTube icons (no verified URLs exist). -->
+  <section class='section about-strip' data-tp-section='about'>
+    <div class='wrap'>
+      <div class='section-head'>
+        <span class='eyebrow'>Themes Plugin সম&#2509;পর&#2509;ক&#2503;</span>
+        <h2>Themes Plugin &#8212; প&#2509;র&#2495;ম&#2495;য&#2492;&#2494;ম ম&#2494;র&#2509;ক&#2503;টপ&#2509;ল&#2503;স</h2>
+      </div>
+      <p>Themes Plugin Blogger ও WordPress থ&#2495;ম ও প&#2509;ল&#2494;গইন দ&#2503;য&#2492;, য&#2494; SEO, AdSense প&#2509;রস&#2509;ত&#2497;ত&#2495;, গত&#2495; ও Core Web Vitals-এ য&#2494;চ&#2494;ই কর&#2494;, ল&#2494;ইভ ড&#2503;ম&#2507; ও সৎ দ&#2494;ম সহ&#2404; প&#2509;রত&#2495;ট&#2495; ট&#2503;মপ&#2509;ল&#2503;ট আসল &#8212; কখন&#2507; ক&#2509;র&#2509;য&#2494;কড ব&#2494; ন&#2494;লড নয&#2492; &#8212; স&#2503;টআপ গ&#2494;ইড সহ&#2404;</p>
+      <div class='about-links'>
+        <a class='btn btn-gold' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; চ&#2509;য&#2494;ট কর&#2497;ন</a>
+        <a class='btn btn-preview' href='mailto:joynalabddinofficial@gmail.com'>ইম&#2503;ইল কর&#2497;ন</a>
+      </div>
+    </div>
+  </section>
+</b:if>
+
+<!-- ================= FOOTER ================= -->
+<footer class='site-footer' data-tp-section='footer'>
+  <div class='wrap'>
+    <div class='footer-grid'>
+      <div class='footer-about'>
+        <img alt='Themes Plugin' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguL5sU8F8BGbrrWVmHiCqoS-f-Tk89WrQkFqBrjM4Op0V7Rr4B7X_6MPlbF3RrJu5Gs9PFRjg9UcF9m_C-Xd5i3FhomusudSQnkX2FGIz-ZRrLWwzz32m6G0XKZjvZizlERq_abDxy0TMLoC1Htjj-wL9PWE21dRSIlp9V6SkN4fmOeoRrGqud22UFmUI/s1600/media-generation-themesplugin-logo-wordmark-0-e5d58ea9-1035-476d-b8d6-ea7eaa316e2e.webp'/>
+        <b:section class='footer-about-section' id='footer-about' maxwidgets='1' name='Footer About' showaddelement='no'>
+          <b:widget id='Text2' locked='false' title='Footer About' type='Text' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='content'><![CDATA[<p>Blogger ও WordPress থিম ও প্লাগইন — SEO, AdSense প্রস্তুতি, গতি ও Core Web Vitals-এ যাচাই করা, লাইভ ডেমো ও সৎ দাম সহ।</p>]]></b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'><data:content/></b:includable>
+          </b:widget>
+        </b:section>
+        <div class='social-icons'>
+          <a aria-label='হোয়াটসঅ্যাপে চ্যাট করুন' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>&#9990;</a>
+          <a aria-label='আমাদের ইমেইল করুন' href='mailto:joynalabddinofficial@gmail.com'>&#9993;</a>
+        </div>
+      </div>
+      <div>
+        <h3>স&#2494;প&#2507;র&#2509;ট ও ন&#2496;ত&#2495;ম&#2494;ল&#2494;</h3>
+        <!-- WARNING: every /p/ link below is UNVERIFIED on this blog (0 pages exist yet). Create each page or remove its link before going live &#8212; see README-apply.md &#167;2. -->
+        <b:section class='footer-links-section' id='footer-support' maxwidgets='1' name='Footer Support Links' showaddelement='no'>
+          <b:widget id='LinkList3' locked='false' title='Footer Support Links' type='LinkList' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='link-3'>/p/privacy-policy.html</b:widget-setting>
+              <b:widget-setting name='sorting'>NONE</b:widget-setting>
+              <b:widget-setting name='link-4'>/p/terms-and-conditions.html</b:widget-setting>
+              <b:widget-setting name='text-1'>য&#2507;গ&#2494;য&#2507;গ কর&#2497;ন</b:widget-setting>
+              <b:widget-setting name='link-1'>/p/contact.html</b:widget-setting>
+              <b:widget-setting name='text-0'>আম&#2494;দ&#2503;র সম&#2509;পর&#2509;ক&#2503;</b:widget-setting>
+              <b:widget-setting name='link-2'>/p/tutorial.html</b:widget-setting>
+              <b:widget-setting name='text-3'>গ&#2507;পন&#2496;য&#2492;ত&#2494; ন&#2496;ত&#2495;</b:widget-setting>
+              <b:widget-setting name='link-0'>/p/about-us.html</b:widget-setting>
+              <b:widget-setting name='text-2'>ভ&#2495;ড&#2495;ও ট&#2495;উট&#2507;র&#2495;য&#2492;&#2494;ল</b:widget-setting>
+              <b:widget-setting name='text-4'>শর&#2509;ত&#2494;বল&#2496;</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+            <ul>
+              <b:loop values='data:links' var='link'>
+                <li><a expr:href='data:link.target'><data:link.name/></a></li>
+              </b:loop>
+            </ul>
+          </b:includable>
+            <b:includable id='content'>
+ <div class='widget-content'>
+   <ul>
+     <b:loop values='data:links' var='link'>
+       <li><a expr:href='data:link.target'><data:link.name/></a></li>
+     </b:loop>
+   </ul>
+ </div>
+</b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+      <div>
+        <h3>দ&#2509;র&#2497;ত ল&#2495;&#2434;ক</h3>
+        <b:section class='footer-links-section' id='footer-quick' maxwidgets='1' name='Footer Quick Links' showaddelement='no'>
+          <b:widget id='LinkList2' locked='false' title='Footer Quick Links' type='LinkList' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='link-5'>/p/membership.html</b:widget-setting>
+              <b:widget-setting name='link-3'>/p/hosting.html</b:widget-setting>
+              <b:widget-setting name='link-4'>/p/tutorial.html</b:widget-setting>
+              <b:widget-setting name='text-1'>WordPress</b:widget-setting>
+              <b:widget-setting name='text-0'>সব Blogger ট&#2503;মপ&#2509;ল&#2503;ট</b:widget-setting>
+              <b:widget-setting name='text-3'>হ&#2507;স&#2509;ট&#2495;&#2434;</b:widget-setting>
+              <b:widget-setting name='text-2'>ড&#2507;ম&#2503;ইন</b:widget-setting>
+              <b:widget-setting name='text-5'>ম&#2503;ম&#2509;ব&#2494;রশ&#2495;প</b:widget-setting>
+              <b:widget-setting name='text-4'>ট&#2495;উট&#2507;র&#2495;য&#2492;&#2494;ল</b:widget-setting>
+              <b:widget-setting name='sorting'>NONE</b:widget-setting>
+              <b:widget-setting name='link-1'>/search/label/WordPress</b:widget-setting>
+              <b:widget-setting name='link-2'>/p/domain.html</b:widget-setting>
+              <b:widget-setting name='link-0'>/search/label/Blogger</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+            <ul>
+              <b:loop values='data:links' var='link'>
+                <li><a expr:href='data:link.target'><data:link.name/></a></li>
+              </b:loop>
+            </ul>
+          </b:includable>
+            <b:includable id='content'>
+ <div class='widget-content'>
+   <ul>
+     <b:loop values='data:links' var='link'>
+       <li><a expr:href='data:link.target'><data:link.name/></a></li>
+     </b:loop>
+   </ul>
+ </div>
+</b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+      <div class='footer-contact'>
+        <h3>য&#2507;গ&#2494;য&#2507;গ কর&#2497;ন</h3>
+        <b:section class='footer-contact-section' id='footer-contact' maxwidgets='1' name='Footer Contact' showaddelement='no'>
+          <b:widget id='Text3' locked='false' title='Footer Contact' type='Text' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='content'><![CDATA[<p><b>Joynal Abdin</b></p><p>ঠিকানা: ননী, নালিতাবাড়ী, শেরপুর</p><p>ফোন / হোয়াটসঅ্যাপ: <a href="https://wa.me/8801919052411">01919052411</a></p><p>ইমেইল: <a href="mailto:joynalabddinofficial@gmail.com">joynalabddinofficial@gmail.com</a></p>]]></b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'><data:content/></b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+    </div>
+    <div class='footer-bottom'>
+      <span>&#169; ২০২৬ Themes Plugin &#8212; Blogger ও WordPress থ&#2495;ম&#2404; সর&#2509;বস&#2509;বত&#2509;ব স&#2434;রক&#2509;ষ&#2495;ত&#2404;</span>
+      <span><a href='/p/privacy-policy.html'>গ&#2507;পন&#2496;য&#2492;ত&#2494; ন&#2496;ত&#2495;</a> | <a href='/p/terms-and-conditions.html'>শর&#2509;ত&#2494;বল&#2496;</a> | ব&#2494;&#2434;ল&#2494;দ&#2503;শ&#2503; ত&#2504;র&#2495;</span>
+    </div>
+  </div>
+</footer>
+
+<div class='whatsapp-wrap' data-tp-section='whatsapp'>
+  <span class='whatsapp-bubble' id='whatsappBubble'>ক&#2507;ন&#2507; প&#2509;রশ&#2509;ন? আম&#2494;দ&#2503;র সঙ&#2509;গ&#2503; চ&#2509;য&#2494;ট কর&#2497;ন! <button aria-label='বন্ধ করুন' class='whatsapp-bubble-x' id='whatsappBubbleX' type='button'>&#215;</button></span>
+  <a aria-label='হোয়াটসঅ্যাপে চ্যাট করুন' class='whatsapp-float' href='https://wa.me/8801919052411' rel='noopener' target='_blank'>&#9990;</a>
+</div>
+
+
+<!-- ================= v31: ON-BLOG CART + CHECKOUT ================= -->
+<!-- Cart lives entirely on this site: localStorage cart, bKash Payment + TrxID,
+     order sent to the seller on WhatsApp (prefilled message), thank-you view on
+     this page. Seller-assisted activation &#8212; NO download links are ever given. -->
+<div class='tp-cart-overlay' id='tpCartOverlay'/>
+<aside aria-label='কার্ট' class='tp-cart-drawer' id='tpCartDrawer'>
+  <div class='tp-cart-head'>
+    <h3>আপন&#2494;র ক&#2494;র&#2509;ট</h3>
+    <button aria-label='কার্ট বন্ধ করুন' class='tp-cart-close' id='tpCartClose' type='button'>&#215;</button>
+  </div>
+  <div class='tp-cart-body' id='tpCartBody'/>
+  <div class='tp-cart-foot' id='tpCartFoot'/>
+</aside>
+
+<section aria-label='চেকআউট' class='tp-checkout' id='tpCheckout'>
+  <div class='wrap'>
+    <a class='tp-back' href='#' id='tpCheckoutBack'>&#8592; ফ&#2495;র&#2503; য&#2494;ন</a>
+    <h2>চ&#2503;কআউট</h2>
+    <div id='tpCheckoutEmpty' style='display:none'>
+      <p>আপন&#2494;র ক&#2494;র&#2509;ট খ&#2494;ল&#2495; আছ&#2503;&#2404; প&#2509;রথম&#2503; একট&#2495; ট&#2503;মপ&#2509;ল&#2503;ট ব&#2503;ছ&#2503; ন&#2495;ন&#2404;</p>
+      <a class='btn btn-gold' href='#main' id='tpCheckoutEmptyBrowse'>ট&#2503;মপ&#2509;ল&#2503;ট দ&#2503;খ&#2497;ন</a>
+    </div>
+    <form id='tpCheckoutForm' novalidate='novalidate'>
+      <div class='tp-checkout-grid' id='tpCheckoutGrid'>
+        <div>
+          <div class='tp-card tp-billing'>
+            <h3>ব&#2495;ল&#2495;&#2434; তথ&#2509;য</h3>
+            <p class='tp-card-sub'>অর&#2509;ড&#2494;রট&#2495; সম&#2509;প&#2498;র&#2509;ণ করত&#2503; ন&#2495;চ&#2503;র তথ&#2509;যগ&#2497;ল&#2507; দ&#2495;ন&#2404;</p>
+            <div class='tp-field-row'>
+              <div class='tp-field' id='tpFieldName'>
+                <label for='tpName'>আপন&#2494;র ন&#2494;ম *</label>
+                <input autocomplete='name' id='tpName' name='name' placeholder='যেমন: রহিম উদ্দিন' type='text'/>
+                <span class='tp-err'>আপন&#2494;র ন&#2494;ম ল&#2495;খ&#2497;ন&#2404;</span>
+              </div>
+              <div class='tp-field' id='tpFieldPhone'>
+                <label for='tpPhone'>ম&#2507;ব&#2494;ইল / হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প নম&#2509;বর *</label>
+                <input autocomplete='tel' id='tpPhone' inputmode='tel' name='phone' placeholder='01XXXXXXXXX' type='tel'/>
+                <span class='tp-err'>সঠ&#2495;ক ১১ স&#2434;খ&#2509;য&#2494;র ম&#2507;ব&#2494;ইল নম&#2509;বর দ&#2495;ন (01 দ&#2495;য&#2492;&#2503; শ&#2497;র&#2497;)&#2404;</span>
+              </div>
+            </div>
+            <div class='tp-field' id='tpFieldEmail'>
+              <label for='tpEmail'>ইম&#2503;ইল (ঐচ&#2509;ছ&#2495;ক)</label>
+              <input autocomplete='email' id='tpEmail' name='email' placeholder='you@example.com' type='email'/>
+              <span class='tp-err'>সঠ&#2495;ক ইম&#2503;ইল ঠ&#2495;ক&#2494;ন&#2494; দ&#2495;ন&#2404;</span>
+            </div>
+          </div>
+          <div class='tp-card tp-payment'>
+            <h3>প&#2503;ম&#2503;ন&#2509;ট</h3>
+            <p class='tp-card-sub'>bKash Payment দ&#2495;য&#2492;&#2503; প&#2503;ম&#2503;ন&#2509;ট কর&#2497;ন, ত&#2494;রপর TrxID দ&#2495;ন&#2404;</p>
+            <div class='tp-bkash'>
+              <h3>bKash Payment</h3>
+              <p style='margin:0 0 4px'>ন&#2495;চ&#2503;র নম&#2509;বর&#2503; ম&#2507;ট ট&#2494;ক&#2494; Payment কর&#2497;ন:</p>
+              <div class='tp-bkash-num'><span id='tpBkashNo'>01919052411</span><button id='tpBkashCopy' type='button'>কপ&#2495; কর&#2497;ন</button><span class='tp-copied' id='tpBkashCopied'>কপ&#2495; হয&#2492;&#2503;ছ&#2503; &#10003;</span></div>
+              <ol>
+                <li>bKash অ&#2509;য&#2494;প খ&#2497;ল&#2503; Payment-এ য&#2494;ন</li>
+                <li>নম&#2509;বর 01919052411, ট&#2494;ক&#2494;র পর&#2495;ম&#2494;ণ ম&#2507;ট ট&#2494;ক&#2494;</li>
+                <li>কনফ&#2494;র&#2509;ম কর&#2503; TrxID কপ&#2495; কর&#2497;ন</li>
+              </ol>
+            </div>
+            <div class='tp-field' id='tpFieldTrx'>
+              <label for='tpTrxId'>TrxID *</label>
+              <input autocomplete='off' id='tpTrxId' name='trxid' placeholder='যেমন: 9HX7K2M4P1' type='text'/>
+              <span class='tp-err'>প&#2503;ম&#2503;ন&#2509;ট&#2503;র TrxID ল&#2495;খ&#2497;ন&#2404;</span>
+            </div>
+          </div>
+        </div>
+        <aside class='tp-side'>
+          <div class='tp-card tp-order-card'>
+            <h3>আপন&#2494;র অর&#2509;ড&#2494;র</h3>
+            <div id='tpOrderSummary'/>
+          </div>
+          <button class='btn btn-buy tp-submit' id='tpSubmitOrder' type='submit'>অর&#2509;ড&#2494;র কর&#2497;ন</button>
+          <p class='tp-secure-note'>অর&#2509;ড&#2494;র কর&#2494;র পর হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; অর&#2509;ড&#2494;র&#2503;র ম&#2503;স&#2503;জট&#2495; প&#2494;ঠ&#2494;ন &#8212; প&#2503;ম&#2503;ন&#2509;ট য&#2494;চ&#2494;ই কর&#2503; অ&#2509;য&#2494;ক&#2509;ট&#2495;ভ কর&#2503; দ&#2503;ওয&#2492;&#2494; হব&#2503;&#2404;</p>
+        </aside>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section aria-label='ধন্যবাদ' class='tp-thankyou' id='tpThankyou'>
+  <div class='wrap'>
+    <div class='tp-thankyou-card'>
+      <div class='tp-ok'>&#10003;</div>
+      <h2>ধন&#2509;যব&#2494;দ! আপন&#2494;র অর&#2509;ড&#2494;রট&#2495; প&#2503;য&#2492;&#2503;ছ&#2495;</h2>
+      <p>আপন&#2494;র অর&#2509;ড&#2494;র নম&#2509;বর:</p>
+      <span class='tp-order-no' id='tpOrderNo'/>
+      <div class='tp-sum' id='tpThankyouSummary'/>
+      <p>আপন&#2494;র প&#2503;ম&#2503;ন&#2509;ট য&#2494;চ&#2494;ই কর&#2503; হ&#2507;য&#2492;&#2494;টসঅ&#2509;য&#2494;প&#2503; অ&#2509;য&#2494;ক&#2509;ট&#2495;ভ কর&#2503; দ&#2503;ওয&#2492;&#2494; হব&#2503;&#2404;</p>
+      <a class='btn btn-gold' href='#main' id='tpThankyouBrowse'>আরও ট&#2503;মপ&#2509;ল&#2503;ট দ&#2503;খ&#2497;ন</a>
+    </div>
+  </div>
+</section>
+<script>
+//<![CDATA[
+(function(){
+  /* ===== SECTION ON/OFF — কোন সেকশন দেখাবে? true = দেখাবে, false = লুকাবে =====
+     (এক লাইন বদলালেই হবে — true লিখলে দেখাবে, false লিখলে লুকিয়ে যাবে।
+      header বন্ধ করলে মেনুও লুকিয়ে যাবে। reviews চালু আছে — আসল
+      রিভিউ এলে কার্ড হিসেবে বসবে, ততদিন খালি অবস্থা + পাঠানোর বোতাম দেখাবে।) */
+  var tpSections={header:true,hero:true,templates:true,reviews:true,shopping:true,features:true,category:true,learn:true,about:true,footer:true,whatsapp:true};
+  try{
+    var tpName,tpEls,tpJ;
+    for(tpName in tpSections){
+      tpEls=document.querySelectorAll('[data-tp-section="'+tpName+'"]');
+      for(tpJ=0;tpJ<tpEls.length;tpJ++){
+        if(tpSections[tpName]===false){tpEls[tpJ].style.display='none';}
+        else if(tpEls[tpJ].style.display==='none'){tpEls[tpJ].style.display='';}
+      }
+    }
+  }catch(tpErr){}
+  var toggle=document.getElementById('navToggle'),
+      closeBtn=document.getElementById('navClose'),
+      nav=document.getElementById('mobileNav'),
+      overlay=document.getElementById('navOverlay');
+  function openNav(){nav.classList.add('open');overlay.classList.add('show');if(toggle)toggle.setAttribute('aria-expanded','true');}
+  function closeNav(){nav.classList.remove('open');overlay.classList.remove('show');if(toggle)toggle.setAttribute('aria-expanded','false');}
+  if(toggle)toggle.addEventListener('click',openNav);
+  if(closeBtn)closeBtn.addEventListener('click',closeNav);
+  if(overlay)overlay.addEventListener('click',closeNav);
+  /* v10: when 0 posts, hide the empty grid + pager and collapse the section spacing — only the compact notice bar shows */
+  var grid=document.querySelector('.post-grid');
+  var empty=document.getElementById('tpEmptyState');
+  if(grid && empty && grid.querySelectorAll('.post-card').length===0){
+    empty.style.display='block';
+    grid.style.display='none';
+    var pager=document.querySelector('.blog-pager');
+    if(pager)pager.style.display='none';
+    var wsSection=grid.closest('section');
+    if(wsSection)wsSection.style.paddingBottom='28px';
+  }
+  /* v39: mobile menu mirrors the Layout-editable primary menu (LinkList gadget) — clone the desktop links so a Layout edit updates both menus. */
+  try{var tpDeskNav=document.querySelector('.main-nav ul'),tpMobNav=document.querySelector('#mobileNav ul');if(tpDeskNav&&tpMobNav){tpMobNav.innerHTML=tpDeskNav.innerHTML;}}catch(tpNavErr){}
+  var links=nav.querySelectorAll('a');
+  for(var i=0;i<links.length;i++){links[i].addEventListener('click',closeNav);}
+  /* v10: Reviews section is hidden until the first real review arrives — carousel JS removed with it. */
+  /* v6 — Dark mode: toggles .dark-mode on <body>, persists in localStorage, sun <-> moon icon */
+  var dmBtn=document.getElementById('darkToggle');
+  function setDark(on){
+    document.body.classList.toggle('dark-mode',on);
+    try{localStorage.setItem('tp-dark',on?'1':'0');}catch(e){}
+    if(dmBtn){dmBtn.innerHTML=on?'&#9790;':'&#9728;';dmBtn.setAttribute('aria-label',on?'হালকা মোডে যান':'ডার্ক মোডে যান');}
+  }
+  try{if(localStorage.getItem('tp-dark')==='1'){setDark(true);}}catch(e){}
+  if(dmBtn){dmBtn.addEventListener('click',function(){setDark(!document.body.classList.contains('dark-mode'));});}
+  /* v18: Google Translate Element widget REMOVED (v12–v17) — it rendered in the owner's real
+     Chrome and its white "Select Language" dropdown broke out of the maroon pill. Our own
+     language-list panel below is the ONLY Translate control. */
+  /* v15 Translate — PRIMARY control is OUR OWN language LIST (themebari pattern): clickable links to
+     the translate.goog proxy. Plain proxy LINKS were verified working in v13 (page translates in
+     place, Google top bar, no robot check), while Google's widget failed 3x and the v14 <select>
+     fallback failed on live click. The proxy host is built from parts so the literal string never appears in this file. */
+  function tpTranslateFallbackUrl(lang){
+    if(lang==='en'){return location.pathname+location.search;}
+    var host=location.hostname.replace(/\./g,'-'),
+        sep=location.search?'&':'?';
+    return 'https://'+host+'.translate'+'.goog'+location.pathname+location.search+sep+'_x_tr_sl=auto&_x_tr_tl='+lang+'&_x_tr_hl=en&_x_tr_pto=wapp';
+  }
+  /* Language list: [proxy code, name in its own script]. English = the original page. */
+  var tpLangs=[
+    ['en','English (Original)'],['bn','বাংলা'],['hi','हिन्दी'],['ar','العربية'],
+    ['es','Español'],['fr','Français'],['pt','Português'],['ru','Русский'],
+    ['zh-CN','中文'],['ja','日本語'],['de','Deutsch'],['it','Italiano'],
+    ['tr','Türkçe'],['ur','اردو'],['id','Bahasa Indonesia'],['vi','Tiếng Việt'],
+    ['th','ไทย'],['ko','한국어'],['nl','Nederlands'],['sv','Svenska'],
+    ['pl','Polski'],['uk','Українська'],['fa','فارسی'],['ne','नेपाली']
+  ];
+  var tpPanel=document.getElementById('translatePanel'),
+      tpPill=document.getElementById('translateWidget');
+  if(tpPanel){
+    /* v27: mega-menu heading (prepended — the panel HTML is rebuilt here, so a static heading would be wiped). */
+    var tpHtml='<p class=\"tp-panel-head\">ভাষা বেছে নিন</p>';
+    for(var li=0;li<tpLangs.length;li++){
+      var tpCode=tpLangs[li][0],tpName=tpLangs[li][1];
+      tpHtml+='<a href="'+tpTranslateFallbackUrl(tpCode)+'" role="menuitem"'+(tpCode==='en'?' class="tp-lang-current"':'')+'>'+tpName+'</a>';
+    }
+    tpPanel.innerHTML=tpHtml;
+  }
+  function tpPanelClose(){
+    if(tpPanel){tpPanel.classList.remove('open');}
+    if(tpPill){tpPill.setAttribute('aria-expanded','false');}
+  }
+  if(tpPill&&tpPanel){
+    tpPill.addEventListener('click',function(e){
+      /* If Google's widget ever rendered a <select> inside the pill, let its own clicks work. */
+      if(e.target&&e.target.tagName==='SELECT'){return;}
+      var tpOpen=tpPanel.classList.toggle('open');
+      tpPill.setAttribute('aria-expanded',tpOpen?'true':'false');
+      e.stopPropagation();
+    });
+    tpPill.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();tpPill.click();}
+      if(e.key==='Escape'){tpPanelClose();}
+    });
+    document.addEventListener('click',function(e){
+      if(tpPanel.classList.contains('open')&&!tpPanel.contains(e.target)){tpPanelClose();}
+    });
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'){tpPanelClose();}});
+  }
+  /* v14 — Card images from the JSON feed: Blogger's data:post.firstImageUrl is EMPTY for all 6 posts
+     (externally hosted images get no Blogger thumbnail, and the one blogger-hosted
+     image also renders empty on index pages), so every card falls back to the site logo. The post
+     bodies DO contain the correct <img> tags. On index pages only, fetch the posts feed, read each
+     entry's FIRST <img src> from its content HTML, match it to its card by post URL, and replace
+     only logo-fallback images. No image URL is hardcoded; if the fetch fails or an entry has no
+     image, the logo fallback stays. */
+  (function(){
+    var grid=document.querySelector('.post-grid');
+    if(!grid||!grid.querySelector('.post-card')){return;}
+    function tpFirstImg(html){
+      if(!html){return null;}
+      var m=/<img[^>]+src=["']([^"']+)["']/i.exec(html);
+      return m?m[1]:null;
+    }
+    function tpNormUrl(u){
+      if(!u){return '';}
+      return u.replace(/^https?:\/\//,'').replace(/\/$/,'');
+    }
+    fetch('/feeds/posts/default?alt=json&max-results=12').then(function(r){return r.json();}).then(function(data){
+      var map={},entries=(data&&data.feed&&data.feed.entry)||[];
+      for(var i=0;i<entries.length;i++){
+        var e=entries[i],url='',img=null;
+        if(e.link){for(var j=0;j<e.link.length;j++){if(e.link[j].rel==='alternate'){url=e.link[j].href;break;}}}
+        if(e.content&&e.content.$t){img=tpFirstImg(e.content.$t);}
+        if(url&&img){map[tpNormUrl(url)]=img;}
+      }
+      var thumbs=grid.querySelectorAll('.post-card a.card-thumb');
+      for(var k=0;k<thumbs.length;k++){
+        var a=thumbs[k],imgEl=a.querySelector('img[data-tp-logo-fallback]');
+        if(!imgEl){continue;}
+        var found=map[tpNormUrl(a.getAttribute('href')||'')];
+        if(found){
+          imgEl.src=found;
+          imgEl.removeAttribute('data-tp-logo-fallback');
+          /* v15: alt text = the card's own title, not the generic logo text. */
+          var tpCard=a.closest? a.closest('article'):null,
+              tpTitle=tpCard? tpCard.querySelector('h3 a'):null;
+          if(tpTitle&&tpTitle.textContent){imgEl.alt=tpTitle.textContent.trim();}
+        }
+      }
+    }).catch(function(){/* feed unavailable — logo fallback stays */});
+  })();
+  /* v28: WhatsApp bubble — dismiss (x) + auto-collapse after 8s; circle click brings it back. */
+  (function(){
+    var waWrap=document.querySelector('.whatsapp-wrap'),
+        waX=document.getElementById('whatsappBubbleX'),
+        waFloat=document.querySelector('.whatsapp-float'),
+        waTimer=null;
+    if(!waWrap){return;}
+    function waHideBubble(){waWrap.classList.add('bubble-hidden');if(waTimer){clearTimeout(waTimer);waTimer=null;}}
+    function waShowBubble(){waWrap.classList.remove('bubble-hidden');}
+    if(waX){waX.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();waHideBubble();});}
+    if(waFloat){waFloat.addEventListener('click',function(){waShowBubble();});}
+    waTimer=setTimeout(waHideBubble,8000);
+  })();
+  /* v31: ON-BLOG CART + CHECKOUT — everything happens on this site.
+     The v29 server-side post.id conditions AND the v29 JS safety net are both
+     GONE (they linked out to wpthemebazar; the owner wants all commerce here).
+     Catalog keyed by Blogger post ID; prices are the owner-confirmed blog
+     prices. Cart persists in localStorage ('tp-cart'). On order, a prefilled
+     WhatsApp message goes to the seller (he activates the product himself);
+     the buyer sees the thank-you view here. NO download links are ever given. */
+  /* ============================================================================
+     DYNAMIC CATALOG — prototype loader (drop-in replacement for the hardcoded
+     `var tpCatalog={...}` block and the `var tpSlugToId={...}` block).
+     See dynamic-catalog-design.md for the full design + usage map.
+
+     WHAT CHANGED (and what did not):
+     - URLs no longer live in the theme. They come from the blog's live JSON
+       feed at page load, so a slug change can never break a store link again.
+     - Names + prices stay in ONE embedded table (tpPrices). Prices are a
+       seller decision, not derived data; they never come from post bodies
+       (body parsing fails on 5/196 posts and cannot supply multi-plan prices).
+     - Every existing function keeps reading `tpCatalog[id]` exactly as
+       before (same shape: {name, url, plans:[{label, price}]}), so cart,
+       checkout, order message, thank-you view and Buy-Now wiring are
+       unchanged. Only how tpCatalog gets filled changes.
+     - The homepage fixed-9 list (tpHomeFixed8) is unchanged (post IDs never
+       change). The v173 per-post feed upgrade for thumbs/titles is unchanged.
+
+     HOW IT WORKS
+     Phase 1 (synchronous, at parse time — page renders instantly):
+       tpCatalog is built from tpPrices + tpUrlFallback (a build-time snapshot
+       of live feed URLs, regenerated by offline-test.py / generate-artefacts.py
+       whenever the theme is rebuilt). Cart, prices and buttons work at once.
+     Phase 2 (asynchronous, immediately after first render):
+       For every catalog id actually used on this page (Buy-Now buttons,
+       homepage cards, cart items), fetch its single-post feed
+       (/feeds/posts/default/<id>?alt=json, ~20 KB each) and:
+         - if the live URL differs from the snapshot -> patch tpCatalog[id].url,
+           rebuild tpSlugToId, re-render the cart and re-wire Buy-Now buttons,
+           and patch any visible card link still pointing at the old URL;
+         - if the feed returns 404 (post deleted/unpublished) -> remove the id
+           from tpCatalog, so its Buy button hides and the cart skips it
+           (the existing `if(!p)` guards already do this).
+       A full-feed download (~10 MB over 4 pages) is deliberately NOT done at
+       page load; the lazy per-id refresh is the same pattern v173 already
+       proves for homepage cards. If all feed fetches fail (offline), the
+       snapshot keeps the store working exactly as today.
+     ========================================================================== */
+
+  /* SINGLE PRICE + NAME SOURCE — generated from the theme catalog.
+     Add a product: one line here (id, name, plans). The URL comes from the
+     live feed automatically; never type a URL in the theme again. */
+  var tpPrices = {"1073213515145962480": {"name": "Slider Revolution", "plans": [{"label": "", "price": 10000}]}, "1082124176686701218": {"name": "WPML", "plans": [{"label": "", "price": 3000}]}, "1130869500885215096": {"name": "WP Force SSL Pro", "plans": [{"label": "", "price": 1000}]}, "1177792784511103103": {"name": "GenerateBlocks Pro", "plans": [{"label": "", "price": 350}]}, "120213807702774061": {"name": "Bricks Builder", "plans": [{"label": "", "price": 500}]}, "1210511103909822202": {"name": "WP Review Slider Pro", "plans": [{"label": "", "price": 2000}]}, "1214975804099325941": {"name": "Fotogenic Pro Theme", "plans": [{"label": "", "price": 500}]}, "1269556747469882359": {"name": "Paid Memberships Pro", "plans": [{"label": "", "price": 7000}]}, "1326546644818250308": {"name": "Divi Website Portfolio", "plans": [{"label": "", "price": 200}]}, "1392414887277998562": {"name": "WP Table Builder Pro", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "1557533321159008314": {"name": "CrocoBlock", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "1579309287147254691": {"name": "Swatchly Pro", "plans": [{"label": "", "price": 500}]}, "1587141883869055230": {"name": "MagPro Blogger Template", "plans": [{"label": "", "price": 300}]}, "1612522828108129028": {"name": "Premium Addons Pro", "plans": [{"label": "", "price": 500}]}, "1641278742356495047": {"name": "WowAddons Pro", "plans": [{"label": "", "price": 2000}]}, "1655073710722961722": {"name": "Flexible Pro", "plans": [{"label": "", "price": 500}]}, "1695884606848047444": {"name": "EWWW Image Optimizer Pro", "plans": [{"label": "", "price": 2500}]}, "1729162532915861243": {"name": "WCFM Marketplace", "plans": [{"label": "", "price": 4800}]}, "1753428647912857169": {"name": "Color Blog Pro", "plans": [{"label": "", "price": 500}]}, "1802812691448165113": {"name": "Elementor Pro", "plans": [{"label": "", "price": 299}]}, "1822634522434891060": {"name": "Novamira Pro", "plans": [{"label": "", "price": 510}]}, "1866262044766893526": {"name": "Avanti Child Theme", "plans": [{"label": "", "price": 400}]}, "1883750504453991308": {"name": "Amelia Pro", "plans": [{"label": "", "price": 1500}]}, "1899916739065361982": {"name": "Speed Bundle WP Rocket Imagify Perfmatters", "plans": [{"label": "", "price": 1450}]}, "1947307839223258162": {"name": "Hero Sections for Divi", "plans": [{"label": "", "price": 300}]}, "1962304165411031034": {"name": "Divi Attorney Child Theme", "plans": [{"label": "", "price": 300}]}, "1975152351569799982": {"name": "Saaya Pro", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "1986975958223497932": {"name": "OMGF Pro", "plans": [{"label": "", "price": 1000}]}, "2002699125894273966": {"name": "Greenshift Query", "plans": [{"label": "", "price": 300}]}, "20412659128232705": {"name": "HT Click To Call", "plans": [{"label": "", "price": 350}]}, "2100450461074848216": {"name": "Marketer Power Bundle", "plans": [{"label": "", "price": 2500}]}, "216083789537530970": {"name": "Elegant Magazine Pro", "plans": [{"label": "", "price": 600}]}, "2198695644340927963": {"name": "DarkNews Pro", "plans": [{"label": "", "price": 700}]}, "22100644712465407": {"name": "Freebify Blogger Template", "plans": [{"label": "", "price": 300}]}, "2323902317742111170": {"name": "Actions Pack", "plans": [{"label": "১ সাইট", "price": 2000}, {"label": "৩ সাইট", "price": 5400}, {"label": "৫ সাইট", "price": 8000}]}, "2334131056394242146": {"name": "Dooplay Theme", "plans": [{"label": "", "price": 500}]}, "2340207975000375153": {"name": "Easy Store Pro", "plans": [{"label": "", "price": 500}]}, "2397923545876616824": {"name": "Ninja Security", "plans": [{"label": "", "price": 4200}]}, "2408095286092003027": {"name": "WPvivid Pro", "plans": [{"label": "", "price": 500}]}, "2445123626686248832": {"name": "RevivePress Pro", "plans": [{"label": "", "price": 1000}]}, "2479222043473680015": {"name": "WP Compress Pro", "plans": [{"label": "", "price": 3000}]}, "2486551020614205456": {"name": "WP Diary Pro", "plans": [{"label": "", "price": 500}]}, "2598237599831926749": {"name": "Pricing Table Layouts for Divi", "plans": [{"label": "", "price": 300}]}, "2616289479327483483": {"name": "Greenshift Greenlight Pulse", "plans": [{"label": "", "price": 300}]}, "2649926009758206797": {"name": "Quick View for WooCommerce", "plans": [{"label": "", "price": 2000}]}, "265649216163519436": {"name": "DiviMenus", "plans": [{"label": "", "price": 500}]}, "2729794028002708851": {"name": "Premium Addons for Elementor", "plans": [{"label": "", "price": 1200}]}, "2732387895732642549": {"name": "WPForms Elite", "plans": [{"label": "", "price": 950}]}, "2775277330933264233": {"name": "Headers for Divi", "plans": [{"label": "", "price": 300}]}, "2790328027795577371": {"name": "Divi Layouts for WooCommerce", "plans": [{"label": "", "price": 300}]}, "2791047124294877982": {"name": "Divi Classic Agency Child Theme", "plans": [{"label": "", "price": 300}]}, "2809399427004672788": {"name": "Kadence Pro Theme", "plans": [{"label": "", "price": 510}]}, "2826942436239472944": {"name": "Divi Edu Child Theme", "plans": [{"label": "", "price": 300}]}, "2924147163643718790": {"name": "Royal Elementor Addons", "plans": [{"label": "", "price": 3300}]}, "3073983947260112390": {"name": "Woolentor Shoplentor", "plans": [{"label": "", "price": 600}]}, "3098793859944147755": {"name": "Uniform Pro", "plans": [{"label": "", "price": 500}]}, "3160753887436172725": {"name": "Divi Supreme Pro", "plans": [{"label": "", "price": 500}]}, "3169849441973014543": {"name": "Divi Dental Child Theme", "plans": [{"label": "", "price": 300}]}, "3219537262457899391": {"name": "Editorial Pro", "plans": [{"label": "", "price": 510}]}, "3239266518924253451": {"name": "Greenshift SEO", "plans": [{"label": "", "price": 300}]}, "3270642802698962237": {"name": "Nokke Theme", "plans": [{"label": "", "price": 510}]}, "3298568593013229688": {"name": "Divi Modules Pro", "plans": [{"label": "", "price": 300}]}, "3328158860939121816": {"name": "Blockspare", "plans": [{"label": "", "price": 300}]}, "3349679741892849872": {"name": "Greenshift Complete Bundle", "plans": [{"label": "", "price": 1000}]}, "3385754063554602277": {"name": "Wordfence Security Premium", "plans": [{"label": "", "price": 5400}]}, "3515211605611767441": {"name": "Stackable", "plans": [{"label": "", "price": 500}]}, "3516246134183472565": {"name": "Adore News Pro", "plans": [{"label": "", "price": 500}]}, "3649248280907980194": {"name": "Divi Bars", "plans": [{"label": "", "price": 500}]}, "3684566141788514970": {"name": "WowStore Pro", "plans": [{"label": "", "price": 2000}]}, "3741644059199043882": {"name": "Divi Chef Child Theme", "plans": [{"label": "", "price": 300}]}, "3830261823459996243": {"name": "Divi Hacks", "plans": [{"label": "", "price": 300}]}, "3833183517964681549": {"name": "Zion Builder Pro", "plans": [{"label": "", "price": 500}]}, "3895736031809291952": {"name": "Speed Bundle FlyingPress Imagify Perfmatters", "plans": [{"label": "", "price": 1200}]}, "3928483929451406954": {"name": "All in One WP Migration Google Drive Extension", "plans": [{"label": "", "price": 1500}]}, "3949384057497987756": {"name": "SEOPress Pro Lifetime", "plans": [{"label": "", "price": 1000}]}, "3950485939299004356": {"name": "GreenShift Plugin", "plans": [{"label": "", "price": 500}]}, "397242297002867391": {"name": "Doctor List Bd", "plans": [{"label": "থিম মাত্র", "price": 4000}, {"label": "সম্পূর্ণ সেটআপ", "price": 10000}]}, "3982691599979384129": {"name": "Divi Mega Pro", "plans": [{"label": "", "price": 300}]}, "4101594111017436306": {"name": "Woostify Theme", "plans": [{"label": "", "price": 1000}]}, "4180799767926108495": {"name": "Median UI Blogger Template", "plans": [{"label": "", "price": 1000}]}, "431240716555298325": {"name": "Swipe Pro", "plans": [{"label": "", "price": 500}]}, "4425688220804863557": {"name": "Modern Cart", "plans": [{"label": "", "price": 1000}]}, "443275464411349529": {"name": "Divi Headers Pack", "plans": [{"label": "", "price": 300}]}, "4474449134271863606": {"name": "HT Script Pro", "plans": [{"label": "", "price": 850}]}, "4488809141979751391": {"name": "Imagify API", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "4551612112496278228": {"name": "WP Encryption", "plans": [{"label": "", "price": 1000}]}, "4591593691330262123": {"name": "Divi Life Full Pack", "plans": [{"label": "", "price": 4000}]}, "4645598575128398577": {"name": "WP Login Lockdown Pro", "plans": [{"label": "", "price": 600}]}, "4757982592578928088": {"name": "Divi Ajax Search", "plans": [{"label": "", "price": 300}]}, "478898281542513083": {"name": "Prime Slider", "plans": [{"label": "", "price": 500}]}, "4876078901519231782": {"name": "WPBakery Page Builder", "plans": [{"label": "", "price": 1000}]}, "4897046657138100637": {"name": "Xtra Theme", "plans": [{"label": "", "price": 2000}]}, "4982299051145766940": {"name": "Magify Blogger Template", "plans": [{"label": "", "price": 200}]}, "4982402487253026584": {"name": "Divi WooCommerce Pro Theme", "plans": [{"label": "", "price": 500}]}, "4987501258626006934": {"name": "Divi Blog Extras", "plans": [{"label": "", "price": 300}]}, "4993647235631660126": {"name": "Elementskit Pro", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "4996615989637602819": {"name": "Shopay Pro", "plans": [{"label": "", "price": 500}]}, "5025198350347512241": {"name": "NotificationX Pro", "plans": [{"label": "", "price": 950}]}, "5045061190459766840": {"name": "Bosa Pro", "plans": [{"label": "", "price": 500}]}, "5062637839628260314": {"name": "Divi RealEstate Child Theme", "plans": [{"label": "", "price": 300}]}, "5162705934560256869": {"name": "Infinity Blogger Template", "plans": [{"label": "", "price": 300}]}, "5239231410821067120": {"name": "WP Rocket", "plans": [{"label": "", "price": 300}]}, "5256237701300054314": {"name": "Pixify Theme", "plans": [{"label": "", "price": 2000}]}, "5276583866090199476": {"name": "Medicare Theme", "plans": [{"label": "", "price": 1200}]}, "5277651623430115219": {"name": "WP Export Plugin", "plans": [{"label": "", "price": 2000}]}, "5407372779205703254": {"name": "WPFunnels Pro", "plans": [{"label": "", "price": 850}]}, "5473935525230714457": {"name": "Greenshift Page Builder", "plans": [{"label": "", "price": 300}]}, "5481180528226070880": {"name": "WC Builder Pro", "plans": [{"label": "", "price": 600}]}, "5558774236159681373": {"name": "Scholarship Pro", "plans": [{"label": "", "price": 500}]}, "557983027119481032": {"name": "Jannify Blogger Template", "plans": [{"label": "", "price": 300}]}, "5640657286846508977": {"name": "Perfmatters", "plans": [{"label": "", "price": 1000}]}, "5758737976249513451": {"name": "Templately Pro", "plans": [{"label": "", "price": 1000}]}, "5770193281692826761": {"name": "Superio Job Board Theme", "plans": [{"label": "", "price": 1200}]}, "5813318024079924945": {"name": "SSL Zen", "plans": [{"label": "", "price": 1500}]}, "5819688642243290138": {"name": "Divi Post Extended", "plans": [{"label": "", "price": 300}]}, "585415165337622967": {"name": "Developer Power Bundle", "plans": [{"label": "", "price": 1000}]}, "5959023672797465360": {"name": "Greenshift GSAP", "plans": [{"label": "", "price": 300}]}, "611051168914187682": {"name": "Autusin Theme", "plans": [{"label": "", "price": 4000}]}, "6183319393287726644": {"name": "Multi Currency Pro for WooCommerce", "plans": [{"label": "", "price": 600}]}, "6337351469313654307": {"name": "WAWP WhatsApp Plugin", "plans": [{"label": "", "price": 8500}]}, "6367078528083662759": {"name": "Artima Theme", "plans": [{"label": "", "price": 1500}]}, "6404575729384420314": {"name": "News 24x7 PRO", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "6418479529823179134": {"name": "Divi Girl Child Theme", "plans": [{"label": "", "price": 300}]}, "6462144744434867743": {"name": "WP Import Plugin", "plans": [{"label": "", "price": 2000}]}, "6490581733421439735": {"name": "Divi Cart Child Theme", "plans": [{"label": "", "price": 300}]}, "6534133387616500143": {"name": "Solid Affiliate", "plans": [{"label": "", "price": 1200}]}, "6541914435586727797": {"name": "Greenshift Chart", "plans": [{"label": "", "price": 300}]}, "6580132237571049292": {"name": "Divi Overlays", "plans": [{"label": "", "price": 300}]}, "668334610683941429": {"name": "WP Security Ninja Pro", "plans": [{"label": "", "price": 2000}]}, "6745954567861063173": {"name": "Blogger Power Bundle", "plans": [{"label": "", "price": 2500}]}, "686587868444391200": {"name": "Footers for Divi", "plans": [{"label": "", "price": 300}]}, "6876324118982071381": {"name": "Real Estate Homes Theme", "plans": [{"label": "", "price": 3500}]}, "6898853699189632371": {"name": "Divi Gallery Extended", "plans": [{"label": "", "price": 300}]}, "6903319903095636720": {"name": "EDigital Pro", "plans": [{"label": "", "price": 1000}]}, "6952345299744752625": {"name": "Whols Pro", "plans": [{"label": "", "price": 600}]}, "6976185441051663406": {"name": "Codilight Theme", "plans": [{"label": "", "price": 500}]}, "7001055313462182435": {"name": "Divi Restro Menu", "plans": [{"label": "", "price": 300}]}, "7109371165909923835": {"name": "Divi Content Toggle", "plans": [{"label": "", "price": 300}]}, "7119377645966439122": {"name": "Newspeed Blogger Template", "plans": [{"label": "", "price": 300}]}, "7163001206125439625": {"name": "All in One Migration Dropbox Extension", "plans": [{"label": "", "price": 2000}]}, "7222821210201860340": {"name": "Divi Blurb Extended", "plans": [{"label": "", "price": 300}]}, "7251074875632642917": {"name": "HT Mega Menu Pro", "plans": [{"label": "", "price": 600}]}, "7309317457463512364": {"name": "Thrive Suite", "plans": [{"label": "", "price": 4000}]}, "731253370163272995": {"name": "Elessi Theme", "plans": [{"label": "", "price": 3500}]}, "7338221095037628790": {"name": "SeoPro Blogger Template", "plans": [{"label": "", "price": 250}]}, "7406582448256472038": {"name": "Post X", "plans": [{"label": "", "price": 1000}]}, "7435691793873553026": {"name": "SeoPress", "plans": [{"label": "", "price": 600}]}, "7452832721190398720": {"name": "Blogy Divi Blog Layout Pack", "plans": [{"label": "", "price": 300}]}, "7470958570801228082": {"name": "HT Slider Pro for Elementor", "plans": [{"label": "", "price": 600}]}, "7560889806272274451": {"name": "WP Import Export Plugin", "plans": [{"label": "", "price": 2500}]}, "7576260787968081045": {"name": "Rank Math Pro", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "7587168693328552901": {"name": "Divi App Child Theme", "plans": [{"label": "", "price": 300}]}, "762650555181070315": {"name": "News Portal Pro", "plans": [{"label": "", "price": 500}]}, "7659977198734287302": {"name": "Astra Pro", "plans": [{"label": "Pro", "price": 500}, {"label": "Essential", "price": 800}, {"label": "Growth", "price": 1000}]}, "7664041269936293734": {"name": "Divi Agency Child Theme", "plans": [{"label": "", "price": 300}]}, "7666304720748221728": {"name": "AffiliateWP", "plans": [{"label": "", "price": 1500}]}, "7705328668014309425": {"name": "WPForms Pro Install Service", "plans": [{"label": "", "price": 800}]}, "7714923828068521645": {"name": "Landing Pages for Divi", "plans": [{"label": "", "price": 300}]}, "7753303815751109175": {"name": "Divi Accounting Child Theme", "plans": [{"label": "", "price": 500}]}, "7763129943622612198": {"name": "UpFilter Pro", "plans": [{"label": "", "price": 600}]}, "7805852745220648389": {"name": "Auto Featured Image Pro", "plans": [{"label": "১ সাইট", "price": 500}, {"label": "৩ সাইট", "price": 1350}, {"label": "৫ সাইট", "price": 2000}]}, "7862737768204453015": {"name": "SEOPress Pro Yearly", "plans": [{"label": "", "price": 500}]}, "7870040193606896526": {"name": "SchedulePress Pro", "plans": [{"label": "", "price": 500}]}, "7902168405711095678": {"name": "Flexile Divi Child Theme", "plans": [{"label": "", "price": 300}]}, "7921265202107642847": {"name": "Construktly Pro", "plans": [{"label": "", "price": 500}]}, "7945994716439016256": {"name": "Was This Helpful", "plans": [{"label": "", "price": 600}]}, "7992847946160187925": {"name": "Newspot", "plans": [{"label": "", "price": 350}]}, "8038505360625600567": {"name": "Floating Cart for WooCommerce", "plans": [{"label": "", "price": 3000}]}, "8045712401612988725": {"name": "WowOptin Pro", "plans": [{"label": "", "price": 2000}]}, "813416154203049502": {"name": "MasterStudy LMS Pro", "plans": [{"label": "", "price": 2000}]}, "8153646412194183134": {"name": "Divi Login Customizer", "plans": [{"label": "", "price": 500}]}, "8191123271209770968": {"name": "Pixel Your Site Pro", "plans": [{"label": "১ সাইট", "price": 1200}, {"label": "৩ সাইট", "price": 3240}, {"label": "৫ সাইট", "price": 4800}]}, "8246329590701289303": {"name": "Woostify Pro", "plans": [{"label": "", "price": 950}]}, "8257340477236424506": {"name": "EasyMega Pro", "plans": [{"label": "", "price": 400}]}, "8287792201189670309": {"name": "Greenshift Woo", "plans": [{"label": "", "price": 300}]}, "8340397749890825524": {"name": "Fletro Pro", "plans": [{"label": "", "price": 300}]}, "835201267071157145": {"name": "Axleo Theme", "plans": [{"label": "", "price": 2000}]}, "8436147182303063741": {"name": "Houzez Theme", "plans": [{"label": "", "price": 3500}]}, "8467710103753043920": {"name": "Power Pack Element Pro", "plans": [{"label": "", "price": 1000}]}, "8503416888357952334": {"name": "Zakra Pro Theme", "plans": [{"label": "", "price": 1020}]}, "8519219288912816406": {"name": "Divi Modal Popup", "plans": [{"label": "", "price": 300}]}, "8541594950027526780": {"name": "Divi Cart Module", "plans": [{"label": "", "price": 250}]}, "8555187758637203041": {"name": "Just Tables Pro for WooCommerce", "plans": [{"label": "", "price": 600}]}, "8575100280078967898": {"name": "FlexNews Blogger Template", "plans": [{"label": "", "price": 300}]}, "8580698233246123869": {"name": "Divi Testimonial Extended", "plans": [{"label": "", "price": 300}]}, "8614634214324742766": {"name": "CartFlows Pro", "plans": [{"label": "১ সাইট", "price": 800}, {"label": "৩ সাইট", "price": 2160}, {"label": "৫ সাইট", "price": 3200}]}, "8626506686205654872": {"name": "Newsphere Pro", "plans": [{"label": "", "price": 1000}]}, "877159478100834174": {"name": "FlyingPress", "plans": [{"label": "", "price": 510}]}, "8828329676471603097": {"name": "Greenshift HTML Converter", "plans": [{"label": "", "price": 300}]}, "8868802093024981014": {"name": "Divi Password Protected", "plans": [{"label": "", "price": 300}]}, "8876037980509625924": {"name": "Divi Side Cart", "plans": [{"label": "", "price": 300}]}, "8954668831529148469": {"name": "Dynamic Content for Elementor", "plans": [{"label": "", "price": 1000}]}, "8958169697621647090": {"name": "Blog Post Layouts", "plans": [{"label": "", "price": 300}]}, "9128313260154386043": {"name": "Semrush Toolkit", "plans": [{"label": "", "price": 1200}]}, "974402091559608096": {"name": "Hide My WP Ghost", "plans": [{"label": "১ সাইট", "price": 1000}, {"label": "৩ সাইট", "price": 2700}, {"label": "৫ সাইট", "price": 4000}]}};
+
+  /* BUILD-TIME URL SNAPSHOT — generated from the live feed (see generate-artefacts.py).
+     Fallback only. Live feed data overwrites it in Phase 2. */
+  var tpUrlFallback = {"1073213515145962480": "https://www.themesplugin.net/2026/11/slider-revolution.html", "1082124176686701218": "https://www.themesplugin.net/2026/11/wpml.html", "1130869500885215096": "https://www.themesplugin.net/2026/11/wp-force-ssl-pro.html", "1177792784511103103": "https://www.themesplugin.net/2026/11/generateblocks-pro.html", "120213807702774061": "https://www.themesplugin.net/2026/11/bricks-builder.html", "1210511103909822202": "https://www.themesplugin.net/2026/11/wp-review-slider-pro.html", "1214975804099325941": "https://www.themesplugin.net/2026/11/fotogenic-pro-theme.html", "1269556747469882359": "https://www.themesplugin.net/2026/11/paid-memberships-pro.html", "1326546644818250308": "https://www.themesplugin.net/2026/11/divi-website-portfolio.html", "1392414887277998562": "https://www.themesplugin.net/2026/11/wp-table-builder-pro.html", "1557533321159008314": "https://www.themesplugin.net/2026/11/crocoblock.html", "1579309287147254691": "https://www.themesplugin.net/2026/11/swatchly-pro.html", "1587141883869055230": "https://www.themesplugin.net/2026/11/magpro-blogger-template.html", "1612522828108129028": "https://www.themesplugin.net/2026/11/premium-addons-pro.html", "1641278742356495047": "https://www.themesplugin.net/2026/11/wowaddons-pro.html", "1655073710722961722": "https://www.themesplugin.net/2026/11/flexible-pro.html", "1695884606848047444": "https://www.themesplugin.net/2026/11/ewww-image-optimizer-pro.html", "1729162532915861243": "https://www.themesplugin.net/2026/11/wcfm-marketplace.html", "1753428647912857169": "https://www.themesplugin.net/2026/11/color-blog-pro.html", "1802812691448165113": "https://www.themesplugin.net/2026/11/elementor-pro.html", "1822634522434891060": "https://www.themesplugin.net/2026/11/novamira-pro.html", "1866262044766893526": "https://www.themesplugin.net/2026/11/avanti-child-theme.html", "1883750504453991308": "https://www.themesplugin.net/2026/11/amelia-pro.html", "1899916739065361982": "https://www.themesplugin.net/2026/11/speed-bundle-wp-rocket-imagify-perfmatters.html", "1947307839223258162": "https://www.themesplugin.net/2026/11/hero-sections-for-divi.html", "1962304165411031034": "https://www.themesplugin.net/2026/11/divi-attorney-child-theme.html", "1975152351569799982": "https://www.themesplugin.net/2026/11/saaya-pro.html", "1986975958223497932": "https://www.themesplugin.net/2026/11/omgf-pro.html", "2002699125894273966": "https://www.themesplugin.net/2026/11/greenshift-query.html", "20412659128232705": "https://www.themesplugin.net/2026/11/ht-click-to-call.html", "2100450461074848216": "https://www.themesplugin.net/2026/11/marketer-power-bundle.html", "216083789537530970": "https://www.themesplugin.net/2026/11/elegant-magazine-pro.html", "2198695644340927963": "https://www.themesplugin.net/2026/11/darknews-pro.html", "22100644712465407": "https://www.themesplugin.net/2026/11/freebify-blogger-template.html", "2323902317742111170": "https://www.themesplugin.net/2026/11/actions-pack.html", "2334131056394242146": "https://www.themesplugin.net/2026/11/dooplay-theme.html", "2340207975000375153": "https://www.themesplugin.net/2026/11/easy-store-pro.html", "2397923545876616824": "https://www.themesplugin.net/2026/11/ninja-security.html", "2408095286092003027": "https://www.themesplugin.net/2026/11/wpvivid-pro.html", "2445123626686248832": "https://www.themesplugin.net/2026/11/revivepress-pro.html", "2479222043473680015": "https://www.themesplugin.net/2026/11/wp-compress-pro.html", "2486551020614205456": "https://www.themesplugin.net/2026/11/wp-diary-pro.html", "2598237599831926749": "https://www.themesplugin.net/2026/11/pricing-table-layouts-for-divi.html", "2616289479327483483": "https://www.themesplugin.net/2026/11/greenshift-greenlight-pulse.html", "2649926009758206797": "https://www.themesplugin.net/2026/11/quick-view-for-woocommerce.html", "265649216163519436": "https://www.themesplugin.net/2026/11/divimenus.html", "2729794028002708851": "https://www.themesplugin.net/2026/11/premium-addons-for-elementor.html", "2732387895732642549": "https://www.themesplugin.net/2026/11/wpforms-elite.html", "2775277330933264233": "https://www.themesplugin.net/2026/11/headers-for-divi.html", "2790328027795577371": "https://www.themesplugin.net/2026/11/divi-layouts-for-woocommerce.html", "2791047124294877982": "https://www.themesplugin.net/2026/11/divi-classic-agency-child-theme.html", "2809399427004672788": "https://www.themesplugin.net/2026/11/kadence-pro-theme.html", "2826942436239472944": "https://www.themesplugin.net/2026/11/divi-edu-child-theme.html", "2924147163643718790": "https://www.themesplugin.net/2026/11/royal-elementor-addons.html", "3073983947260112390": "https://www.themesplugin.net/2026/11/woolentor-shoplentor.html", "3098793859944147755": "https://www.themesplugin.net/2026/11/uniform-pro.html", "3160753887436172725": "https://www.themesplugin.net/2026/11/divi-supreme-pro.html", "3169849441973014543": "https://www.themesplugin.net/2026/11/divi-dental-child-theme.html", "3219537262457899391": "https://www.themesplugin.net/2026/11/editorial-pro.html", "3239266518924253451": "https://www.themesplugin.net/2026/11/greenshift-seo.html", "3270642802698962237": "https://www.themesplugin.net/2026/11/nokke-theme.html", "3298568593013229688": "https://www.themesplugin.net/2026/11/divi-modules-pro.html", "3328158860939121816": "https://www.themesplugin.net/2026/11/blockspare.html", "3349679741892849872": "https://www.themesplugin.net/2026/11/greenshift-complete-bundle.html", "3385754063554602277": "https://www.themesplugin.net/2026/11/wordfence-security-premium.html", "3515211605611767441": "https://www.themesplugin.net/2026/11/stackable.html", "3516246134183472565": "https://www.themesplugin.net/2026/11/adore-news-pro.html", "3649248280907980194": "https://www.themesplugin.net/2026/11/divi-bars.html", "3684566141788514970": "https://www.themesplugin.net/2026/11/wowstore-pro.html", "3741644059199043882": "https://www.themesplugin.net/2026/11/divi-chef-child-theme.html", "3830261823459996243": "https://www.themesplugin.net/2026/11/divi-hacks.html", "3833183517964681549": "https://www.themesplugin.net/2026/11/zion-builder-pro.html", "3895736031809291952": "https://www.themesplugin.net/2026/11/speed-bundle-flyingpress-imagify-perfmatters.html", "3928483929451406954": "https://www.themesplugin.net/2026/11/all-in-one-wp-migration-google-drive-extension.html", "3949384057497987756": "https://www.themesplugin.net/2026/11/seopress-pro-lifetime.html", "3950485939299004356": "https://www.themesplugin.net/2026/11/greenshift-plugin.html", "397242297002867391": "https://www.themesplugin.net/2026/11/doctor-list-bd.html", "3982691599979384129": "https://www.themesplugin.net/2026/11/divi-mega-pro.html", "4101594111017436306": "https://www.themesplugin.net/2026/11/woostify-theme.html", "4180799767926108495": "https://www.themesplugin.net/2026/11/median-ui-blogger-template.html", "431240716555298325": "https://www.themesplugin.net/2026/11/swipe-pro.html", "4425688220804863557": "https://www.themesplugin.net/2026/11/modern-cart.html", "443275464411349529": "https://www.themesplugin.net/2026/11/divi-headers-pack.html", "4474449134271863606": "https://www.themesplugin.net/2026/11/ht-script-pro.html", "4488809141979751391": "https://www.themesplugin.net/2026/11/imagify-api.html", "4551612112496278228": "https://www.themesplugin.net/2026/11/wp-encryption.html", "4591593691330262123": "https://www.themesplugin.net/2026/11/divi-life-full-pack.html", "4645598575128398577": "https://www.themesplugin.net/2026/11/wp-login-lockdown-pro.html", "4757982592578928088": "https://www.themesplugin.net/2026/11/divi-ajax-search.html", "478898281542513083": "https://www.themesplugin.net/2026/11/prime-slider.html", "4876078901519231782": "https://www.themesplugin.net/2026/11/wpbakery-page-builder.html", "4897046657138100637": "https://www.themesplugin.net/2026/11/xtra-theme.html", "4982299051145766940": "https://www.themesplugin.net/2026/11/magify-blogger-template.html", "4982402487253026584": "https://www.themesplugin.net/2026/11/divi-woocommerce-pro-theme.html", "4987501258626006934": "https://www.themesplugin.net/2026/11/divi-blog-extras.html", "4993647235631660126": "https://www.themesplugin.net/2026/11/elementskit-pro.html", "4996615989637602819": "https://www.themesplugin.net/2026/11/shopay-pro.html", "5025198350347512241": "https://www.themesplugin.net/2026/11/notificationx-pro.html", "5045061190459766840": "https://www.themesplugin.net/2026/11/bosa-pro.html", "5062637839628260314": "https://www.themesplugin.net/2026/11/divi-realestate-child-theme.html", "5162705934560256869": "https://www.themesplugin.net/2026/11/infinity-blogger-template.html", "5239231410821067120": "https://www.themesplugin.net/2026/11/wp-rocket.html", "5256237701300054314": "https://www.themesplugin.net/2026/11/pixify-theme.html", "5276583866090199476": "https://www.themesplugin.net/2026/11/medicare-theme.html", "5277651623430115219": "https://www.themesplugin.net/2026/11/wp-export-plugin.html", "5407372779205703254": "https://www.themesplugin.net/2026/11/wpfunnels-pro.html", "5473935525230714457": "https://www.themesplugin.net/2026/11/greenshift-page-builder.html", "5481180528226070880": "https://www.themesplugin.net/2026/11/wc-builder-pro.html", "5558774236159681373": "https://www.themesplugin.net/2026/11/scholarship-pro.html", "557983027119481032": "https://www.themesplugin.net/2026/11/jannify-blogger-template.html", "5640657286846508977": "https://www.themesplugin.net/2026/11/perfmatters.html", "5758737976249513451": "https://www.themesplugin.net/2026/11/templately-pro.html", "5770193281692826761": "https://www.themesplugin.net/2026/11/superio-job-board-theme.html", "5813318024079924945": "https://www.themesplugin.net/2026/11/ssl-zen.html", "5819688642243290138": "https://www.themesplugin.net/2026/11/divi-post-extended.html", "585415165337622967": "https://www.themesplugin.net/2026/11/developer-power-bundle.html", "5959023672797465360": "https://www.themesplugin.net/2026/11/greenshift-gsap.html", "611051168914187682": "https://www.themesplugin.net/2026/11/autusin-theme.html", "6183319393287726644": "https://www.themesplugin.net/2026/11/multi-currency-pro-for-woocommerce.html", "6337351469313654307": "https://www.themesplugin.net/2026/11/wawp-whatsapp-plugin.html", "6367078528083662759": "https://www.themesplugin.net/2026/11/artima-theme.html", "6404575729384420314": "https://www.themesplugin.net/2026/11/news-24x7-pro.html", "6418479529823179134": "https://www.themesplugin.net/2026/11/divi-girl-child-theme.html", "6462144744434867743": "https://www.themesplugin.net/2026/11/wp-import-plugin.html", "6490581733421439735": "https://www.themesplugin.net/2026/11/divi-cart-child-theme.html", "6534133387616500143": "https://www.themesplugin.net/2026/11/solid-affiliate.html", "6541914435586727797": "https://www.themesplugin.net/2026/11/greenshift-chart.html", "6580132237571049292": "https://www.themesplugin.net/2026/11/divi-overlays.html", "668334610683941429": "https://www.themesplugin.net/2026/11/wp-security-ninja-pro.html", "6745954567861063173": "https://www.themesplugin.net/2026/11/blogger-power-bundle.html", "686587868444391200": "https://www.themesplugin.net/2026/11/footers-for-divi.html", "6876324118982071381": "https://www.themesplugin.net/2026/11/real-estate-homes-theme.html", "6898853699189632371": "https://www.themesplugin.net/2026/11/divi-gallery-extended.html", "6903319903095636720": "https://www.themesplugin.net/2026/11/edigital-pro.html", "6952345299744752625": "https://www.themesplugin.net/2026/11/whols-pro.html", "6976185441051663406": "https://www.themesplugin.net/2026/11/codilight-theme.html", "7001055313462182435": "https://www.themesplugin.net/2026/11/divi-restro-menu.html", "7109371165909923835": "https://www.themesplugin.net/2026/11/divi-content-toggle.html", "7119377645966439122": "https://www.themesplugin.net/2026/11/newspeed-blogger-template.html", "7163001206125439625": "https://www.themesplugin.net/2026/11/all-in-one-migration-dropbox-extension.html", "7222821210201860340": "https://www.themesplugin.net/2026/11/divi-blurb-extended.html", "7251074875632642917": "https://www.themesplugin.net/2026/11/ht-mega-menu-pro.html", "7309317457463512364": "https://www.themesplugin.net/2026/11/thrive-suite.html", "731253370163272995": "https://www.themesplugin.net/2026/11/elessi-theme.html", "7338221095037628790": "https://www.themesplugin.net/2026/11/seopro-blogger-template.html", "7406582448256472038": "https://www.themesplugin.net/2026/11/post-x.html", "7435691793873553026": "https://www.themesplugin.net/2026/11/seopress.html", "7452832721190398720": "https://www.themesplugin.net/2026/11/blogy-divi-blog-layout-pack.html", "7470958570801228082": "https://www.themesplugin.net/2026/11/ht-slider-pro-for-elementor.html", "7560889806272274451": "https://www.themesplugin.net/2026/11/wp-import-export-plugin.html", "7576260787968081045": "https://www.themesplugin.net/2026/11/rank-math-pro.html", "7587168693328552901": "https://www.themesplugin.net/2026/11/divi-app-child-theme.html", "762650555181070315": "https://www.themesplugin.net/2026/11/news-portal-pro.html", "7659977198734287302": "https://www.themesplugin.net/2026/11/astra-pro.html", "7664041269936293734": "https://www.themesplugin.net/2026/11/divi-agency-child-theme.html", "7666304720748221728": "https://www.themesplugin.net/2026/11/affiliatewp.html", "7705328668014309425": "https://www.themesplugin.net/2026/11/wpforms-pro-install-service.html", "7714923828068521645": "https://www.themesplugin.net/2026/11/landing-pages-for-divi.html", "7753303815751109175": "https://www.themesplugin.net/2026/11/divi-accounting-child-theme.html", "7763129943622612198": "https://www.themesplugin.net/2026/11/upfilter-pro.html", "7805852745220648389": "https://www.themesplugin.net/2026/11/auto-featured-image-pro.html", "7862737768204453015": "https://www.themesplugin.net/2026/11/seopress-pro-yearly.html", "7870040193606896526": "https://www.themesplugin.net/2026/11/schedulepress-pro.html", "7902168405711095678": "https://www.themesplugin.net/2026/11/flexile-divi-child-theme.html", "7921265202107642847": "https://www.themesplugin.net/2026/11/construktly-pro.html", "7945994716439016256": "https://www.themesplugin.net/2026/11/was-this-helpful.html", "7992847946160187925": "https://www.themesplugin.net/2026/11/newspot.html", "8038505360625600567": "https://www.themesplugin.net/2026/11/floating-cart-for-woocommerce.html", "8045712401612988725": "https://www.themesplugin.net/2026/11/wowoptin-pro.html", "813416154203049502": "https://www.themesplugin.net/2026/11/masterstudy-lms-pro.html", "8153646412194183134": "https://www.themesplugin.net/2026/11/divi-login-customizer.html", "8191123271209770968": "https://www.themesplugin.net/2026/11/pixel-your-site-pro.html", "8246329590701289303": "https://www.themesplugin.net/2026/11/woostify-pro.html", "8257340477236424506": "https://www.themesplugin.net/2026/11/easymega-pro.html", "8287792201189670309": "https://www.themesplugin.net/2026/11/greenshift-woo.html", "8340397749890825524": "https://www.themesplugin.net/2026/11/fletro-pro.html", "835201267071157145": "https://www.themesplugin.net/2026/11/axleo-theme.html", "8436147182303063741": "https://www.themesplugin.net/2026/11/houzez-theme.html", "8467710103753043920": "https://www.themesplugin.net/2026/11/power-pack-element-pro.html", "8503416888357952334": "https://www.themesplugin.net/2026/11/zakra-pro-theme.html", "8519219288912816406": "https://www.themesplugin.net/2026/11/divi-modal-popup.html", "8541594950027526780": "https://www.themesplugin.net/2026/11/divi-cart-module.html", "8555187758637203041": "https://www.themesplugin.net/2026/11/just-tables-pro-for-woocommerce.html", "8575100280078967898": "https://www.themesplugin.net/2026/11/flexnews-blogger-template.html", "8580698233246123869": "https://www.themesplugin.net/2026/11/divi-testimonial-extended.html", "8614634214324742766": "https://www.themesplugin.net/2026/11/cartflows-pro.html", "8626506686205654872": "https://www.themesplugin.net/2026/11/newsphere-pro.html", "877159478100834174": "https://www.themesplugin.net/2026/11/flyingpress.html", "8828329676471603097": "https://www.themesplugin.net/2026/11/greenshift-html-converter.html", "8868802093024981014": "https://www.themesplugin.net/2026/11/divi-password-protected.html", "8876037980509625924": "https://www.themesplugin.net/2026/11/divi-side-cart.html", "8954668831529148469": "https://www.themesplugin.net/2026/11/dynamic-content-for-elementor.html", "8958169697621647090": "https://www.themesplugin.net/2026/11/blog-post-layouts.html", "9128313260154386043": "https://www.themesplugin.net/2026/11/semrush-toolkit.html", "974402091559608096": "https://www.themesplugin.net/2026/11/hide-my-wp-ghost.html"};
+
+  var tpCatalog = {};
+  var tpSlugToId = {};
+
+  function tpSlugOfUrl(u){
+    var m = /\/([^\/\?#]+)\.html/.exec(u || '');
+    return m ? m[1] : null;
+  }
+  function tpRebuildSlugMap(){
+    tpSlugToId = {};
+    for (var id in tpCatalog){
+      if (!Object.prototype.hasOwnProperty.call(tpCatalog, id)) continue;
+      var sl = tpSlugOfUrl(tpCatalog[id].url);
+      if (sl) tpSlugToId[sl] = id;
+    }
+  }
+  /* Phase 1: build the catalog synchronously from prices + snapshot URLs. */
+  (function tpBuildCatalogFromSnapshot(){
+    for (var id in tpPrices){
+      if (!Object.prototype.hasOwnProperty.call(tpPrices, id)) continue;
+      var u = tpUrlFallback[id];
+      if (!u) continue; /* no URL anywhere: not sellable yet, skip silently */
+      tpCatalog[id] = {name: tpPrices[id].name, url: u, plans: tpPrices[id].plans};
+    }
+    tpRebuildSlugMap();
+  })();
+
+  /* Phase 2: lazy live-URL refresh for ids actually used on this page.
+     Call once after the first tpRenderCart() (hook: end of the theme script). */
+  function tpRefreshCatalogUrls(){
+    if (!window.fetch) return;
+    var ids = {}, n = 0, i, el;
+    function need(id){ if (id && tpPrices[id] && !ids[id]) { ids[id] = 1; n++; } }
+    var btns = document.querySelectorAll('[data-tp-add]');
+    for (i = 0; i < btns.length; i++) need(btns[i].getAttribute('data-tp-add'));
+    try {
+      var cart = JSON.parse(localStorage.getItem('tp-cart') || '[]');
+      if (Array.isArray(cart)) for (i = 0; i < cart.length; i++) need(cart[i].id);
+    } catch (e) {}
+    if (typeof tpHomeFixed8 !== 'undefined')
+      for (i = 0; i < tpHomeFixed8.length; i++) need(tpHomeFixed8[i]);
+    if (!n) return;
+    var changed = false, removed = false;
+    function afterOne(){
+      if (--n > 0) return;
+      if (!changed && !removed) return;
+      tpRebuildSlugMap();
+      /* re-render everything that reads tpCatalog (guards already skip
+         missing ids, so a removed product simply disappears from the cart). */
+      if (typeof tpRenderCart === 'function') tpRenderCart();
+      if (typeof tpWireBuyBtns === 'function') tpWireBuyBtns();
+      if (typeof tpRefreshCheckout === 'function' &&
+          document.body.classList.contains('tp-view-checkout')) tpRefreshCheckout();
+    }
+    Object.keys(ids).forEach(function(id){
+      fetch('/feeds/posts/default/' + id + '?alt=json').then(function(r){
+        if (!r.ok) {
+          if (r.status === 404 && tpCatalog[id]) { delete tpCatalog[id]; removed = true; }
+          return null;
+        }
+        return r.json();
+      }).then(function(dd){
+        if (!dd || !dd.entry) return;
+        var links = dd.entry.link || [], live = null;
+        for (var k = 0; k < links.length; k++)
+          if (links[k].rel === 'alternate') { live = links[k].href; break; }
+        if (!live || !tpCatalog[id]) return;
+        if (live !== tpCatalog[id].url){
+          var old = tpCatalog[id].url;
+          tpCatalog[id].url = live;
+          changed = true;
+          /* patch visible links still pointing at the pre-refresh URL */
+          var as = document.querySelectorAll('a[href="' + old + '"]');
+          for (var q = 0; q < as.length; q++) as[q].setAttribute('href', live);
+        }
+      }).catch(function(){}).then(afterOne, afterOne);
+    });
+  }
+  var tpBnDigits=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function tpBn(n){
+    var s=String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+    return s.replace(/\d/g,function(d){return tpBnDigits[+d];});
+  }
+  function tpTaka(n){return '৳'+tpBn(n);}
+  function tpLoadCart(){
+    try{var c=JSON.parse(localStorage.getItem('tp-cart')||'[]');return Array.isArray(c)?c:[];}catch(e){return [];}
+  }
+  function tpSaveCart(c){try{localStorage.setItem('tp-cart',JSON.stringify(c));}catch(e){}}
+  var tpCart=tpLoadCart();
+  function tpCartCount(){var n=0;for(var i=0;i<tpCart.length;i++){n+=tpCart[i].qty;}return n;}
+  function tpCartTotal(){var t=0;for(var i=0;i<tpCart.length;i++){var p=tpCatalog[tpCart[i].id];if(p){t+=p.plans[tpCart[i].plan].price*tpCart[i].qty;}}return t;}
+  function tpUpdateBadge(){
+    var b=document.getElementById('tpCartCount');
+    if(b){b.textContent=tpBn(tpCartCount());}
+  }
+  function tpAddToCart(id){
+    var p=tpCatalog[id];
+    if(!p){return false;}
+    for(var i=0;i<tpCart.length;i++){
+      if(tpCart[i].id===id&&tpCart[i].plan===0){tpCart[i].qty++;tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();return true;}
+    }
+    tpCart.push({id:id,plan:0,qty:1});
+    tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();return true;
+  }
+  /* ----- cart drawer ----- */
+  var tpCartBody=document.getElementById('tpCartBody'),
+      tpCartFoot=document.getElementById('tpCartFoot'),
+      tpDrawer=document.getElementById('tpCartDrawer'),
+      tpOverlay=document.getElementById('tpCartOverlay');
+  function tpThumbFor(id){
+    /* reuse the card thumbnail when this page rendered it; otherwise no image */
+    var btn=document.querySelector('[data-tp-add="'+id+'"]');
+    var card=btn&&btn.closest?btn.closest('.post-card'):null;
+    var img=card?card.querySelector('.card-thumb img'):null;
+    return img?img.getAttribute('src'):'';
+  }
+  function tpRenderCart(){
+    if(!tpCartBody){return;}
+    if(tpCart.length===0){
+      tpCartBody.innerHTML='<div class="tp-cart-empty"><p>কার্ট খালি আছে</p><button class="btn btn-gold" type="button" data-tp-browse="1">টেমপ্লেট দেখুন</button></div>';
+      tpCartFoot.innerHTML='';
+    }else{
+      var h='';
+      for(var i=0;i<tpCart.length;i++){
+        var it=tpCart[i],p=tpCatalog[it.id];
+        if(!p){continue;}
+        var plan=p.plans[it.plan];
+        var thumb=tpThumbFor(it.id);
+        h+='<div class="tp-cart-item">';
+        if(thumb){h+='<img alt="" class="tp-cart-thumb" src="'+thumb+'"/>';}
+        h+='<div class="tp-cart-info"><p class="tp-cart-name"><a href="'+p.url+'">'+p.name+'</a></p>';
+        if(p.plans.length>1){
+          h+='<select aria-label="প্ল্যান বেছে নিন" class="tp-cart-plan" data-tp-plan="'+i+'">';
+          for(var k=0;k<p.plans.length;k++){
+            h+='<option value="'+k+'"'+(k===it.plan?' selected="selected"':'')+'>'+p.plans[k].label+' — '+tpTaka(p.plans[k].price)+'</option>';
+          }
+          h+='</select>';
+        }else if(plan.label){
+          h+='<span class="tp-cart-plan-label">'+plan.label+'</span>';
+        }
+        h+='<div class="tp-cart-row"><span class="tp-qty"><button aria-label="কমান" data-tp-dec="'+i+'" type="button">−</button><span>'+tpBn(it.qty)+'</span><button aria-label="বাড়ান" data-tp-inc="'+i+'" type="button">+</button></span><span class="tp-cart-line-total">'+tpTaka(plan.price*it.qty)+'</span></div>';
+        h+='</div><button aria-label="সরান" class="tp-cart-remove" data-tp-del="'+i+'" type="button">×</button></div>';
+      }
+      tpCartBody.innerHTML=h;
+      tpCartFoot.innerHTML='<div class="tp-cart-total-row"><span>মোট</span><span>'+tpTaka(tpCartTotal())+'</span></div><button class="btn btn-buy" id="tpGoCheckout" type="button">চেকআউট</button><button class="btn btn-preview" id="tpContinueShopping" type="button">কেনাকাটা চালিয়ে যান</button>';
+      var go=document.getElementById('tpGoCheckout');
+      if(go){go.addEventListener('click',function(){tpCloseCart();tpOpenCheckout();});}
+      var cont=document.getElementById('tpContinueShopping');
+      if(cont){cont.addEventListener('click',tpCloseCart);}
+    }
+    var br=tpCartBody.querySelector('[data-tp-browse]');
+    if(br){br.addEventListener('click',function(){tpCloseCart();var m=document.getElementById('main');if(m){m.scrollIntoView();}});}
+  }
+  if(tpCartBody){
+    tpCartBody.addEventListener('click',function(e){
+      var t=e.target;
+      if(!t||!t.getAttribute){return;}
+      var inc=t.getAttribute('data-tp-inc'),
+          dec=t.getAttribute('data-tp-dec'),
+          del=t.getAttribute('data-tp-del');
+      if(inc!==null&&inc!==''){tpCart[+inc].qty++;tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();}
+      else if(dec!==null&&dec!==''){var d=+dec;tpCart[d].qty--;if(tpCart[d].qty<1){tpCart.splice(d,1);}tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();}
+      else if(del!==null&&del!==''){tpCart.splice(+del,1);tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();}
+    });
+    tpCartBody.addEventListener('change',function(e){
+      var t=e.target;
+      if(!t||!t.getAttribute){return;}
+      var pi=t.getAttribute('data-tp-plan');
+      if(pi===null||pi===''){return;}
+      var idx=+pi,newPlan=+t.value;
+      for(var j=0;j<tpCart.length;j++){
+        if(j!==idx&&tpCart[j].id===tpCart[idx].id&&tpCart[j].plan===newPlan){
+          tpCart[j].qty+=tpCart[idx].qty;tpCart.splice(idx,1);
+          tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();return;
+        }
+      }
+      tpCart[idx].plan=newPlan;
+      tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();
+    });
+  }
+  function tpOpenCart(){tpRenderCart();if(tpDrawer){tpDrawer.classList.add('open');}if(tpOverlay){tpOverlay.classList.add('show');}}
+  function tpCloseCart(){
+    if(tpDrawer){tpDrawer.classList.remove('open');}
+    if(tpOverlay){tpOverlay.classList.remove('show');}
+    if(document.body.classList.contains('tp-view-checkout')){tpRefreshCheckout();}
+  }
+  var tpCartBtn=document.getElementById('tpCartBtn');
+  if(tpCartBtn){tpCartBtn.addEventListener('click',tpOpenCart);}
+  var tpCartClose=document.getElementById('tpCartClose');
+  if(tpCartClose){tpCartClose.addEventListener('click',tpCloseCart);}
+  if(tpOverlay){tpOverlay.addEventListener('click',tpCloseCart);}
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){tpCloseCart();}});
+  /* ----- card prices + add-to-cart wiring (cards + post page) ----- */
+  function tpIdFromUrl(u){
+    if(!u){return null;}
+    var m=/\/([^\/\?#]+)\.html/.exec(u);
+    return m?tpSlugToId[m[1]]||null:null;
+  }
+  function tpWireBuyBtns(){
+    var tpBuyBtns=document.querySelectorAll('.card-actions .btn-buy, .post-actions .btn-buy');
+    for(var tpB=0;tpB<tpBuyBtns.length;tpB++){
+      (function(tpBtn){
+        if(tpBtn.getAttribute('data-tp-wired')){return;}
+        tpBtn.setAttribute('data-tp-wired','1');
+        var tpId=tpBtn.getAttribute('data-tp-add');
+        if(!tpId||!tpCatalog[tpId]){
+          var tpCard=tpBtn.closest?tpBtn.closest('.post-card'):null;
+          if(tpCard){
+            var tpTitleLink=tpCard.querySelector('h3 a');
+            tpId=tpIdFromUrl(tpTitleLink?tpTitleLink.getAttribute('href'):'');
+          }else{
+            tpId=tpIdFromUrl(location.pathname);
+          }
+          if(tpId){tpBtn.setAttribute('data-tp-add',tpId);}
+        }
+        if(!tpId||!tpCatalog[tpId]){
+          /* not a catalog product — a <button> would be dead, so hide it;
+             an <a> (static-page WhatsApp) is left exactly as-is. */
+          if(tpBtn.tagName==='BUTTON'){tpBtn.style.display='none';}
+          return;
+        }
+        tpBtn.addEventListener('click',function(tpEv){
+          tpEv.preventDefault();
+          if(tpAddToCart(tpId)){tpOpenCart();}
+        });
+        var tpCard2=tpBtn.closest?tpBtn.closest('.post-card'):null;
+        if(!tpCard2&&tpBtn.closest){tpCard2=tpBtn.closest('.post-full');}
+        if(tpCard2){
+          var tpPriceEl=tpCard2.querySelector('[data-tp-price]');
+          var tpProd=tpCatalog[tpId];
+          if(tpPriceEl){
+            if(tpProd.plans.length>1){tpPriceEl.innerHTML=tpTaka(tpProd.plans[0].price)+' <span class="tp-from">থেকে</span>';}
+            else{tpPriceEl.textContent=tpTaka(tpProd.plans[0].price);}
+          }
+        }
+      })(tpBuyBtns[tpB]);
+    }
+  }
+  tpWireBuyBtns();
+  /* v173: HOMEPAGE FIXED 8 — the homepage templates grid shows exactly these 8
+     products, in this order, instead of the newest-first post loop. Blogger's
+     server-side template cannot fetch arbitrary posts by ID, so the cards are
+     built here from tpCatalog (name/url/price) and each post's JSON feed
+     (exact title, first image, snippet); prices + Buy Now wire up the same
+     way as server-rendered cards via tpWireBuyBtns(). Label/search/archive
+     pages keep the normal post loop (no #tpHomeFixed8 marker there). If a
+     feed fetch fails, the catalog-built card stays as-is. */
+  var tpHomeFixed8=['7659977198734287302','2479222043473680015','8191123271209770968','2408095286092003027','7435691793873553026','974402091559608096','4897046657138100637','1802812691448165113','4425688220804863557'];
+  (function(){
+    if(!document.getElementById('tpHomeFixed8')){return;}
+    var grid=document.querySelector('.post-grid');
+    if(!grid){return;}
+    var tpLogoFallback='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguL5sU8F8BGbrrWVmHiCqoS-f-Tk89WrQkFqBrjM4Op0V7Rr4B7X_6MPlbF3RrJu5Gs9PFRjg9UcF9m_C-Xd5i3FhomusudSQnkX2FGIz-ZRrLWwzz32m6G0XKZjvZizlERq_abDxy0TMLoC1Htjj-wL9PWE21dRSIlp9V6SkN4fmOeoRrGqud22UFmUI/s1600/media-generation-themesplugin-logo-wordmark-0-e5d58ea9-1035-476d-b8d6-ea7eaa316e2e.webp';
+    function tpEsc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+    function tpCardHtml(id){
+      var p=tpCatalog[id]; if(!p){return '';}
+      return '<article class="post-card"><a class="card-thumb" href="'+tpEsc(p.url)+'"><img alt="'+tpEsc(p.name)+'" data-tp-logo-fallback="1" decoding="async" loading="lazy" src="'+tpLogoFallback+'"/></a><div class="card-body"><div class="card-labels"><span>WordPress </span></div><h3><a href="'+tpEsc(p.url)+'">'+tpEsc(p.name)+'</a></h3><p class="card-price" data-tp-price=""></p><p class="card-snippet"></p><div class="card-actions"><button class="btn btn-buy" data-tp-add="'+id+'" type="button">এখনই কিনুন</button><a class="btn btn-preview" href="'+tpEsc(p.url)+'">প্রিভিউ</a></div></div></article>';
+    }
+    var html='';
+    for(var i=0;i<tpHomeFixed8.length;i++){html+=tpCardHtml(tpHomeFixed8[i]);}
+    grid.innerHTML=html;
+    tpWireBuyBtns();
+    /* upgrade thumbs/titles/snippets from each post's feed (same source the v14
+       image fix uses); a failed fetch leaves the catalog-built card untouched. */
+    for(var j=0;j<tpHomeFixed8.length;j++){
+      (function(id){
+        fetch('/feeds/posts/default/'+id+'?alt=json').then(function(r){return r.json();}).then(function(dd){
+          var e=dd&&dd.entry?dd.entry:null; if(!e){return;}
+          var btn=document.querySelector('[data-tp-add="'+id+'"]');
+          var card=btn&&btn.closest?btn.closest('.post-card'):null; if(!card){return;}
+          var img=null;
+          if(e['media$thumbnail']&&e['media$thumbnail'].url){img=e['media$thumbnail'].url.replace('/s72-c/','/s400/');}
+          if(!img&&e.content&&e.content.$t){var mm=/<img[^>]+src=["']([^"']+)["']/i.exec(e.content.$t); if(mm){img=mm[1];}}
+          var imgEl=card.querySelector('.card-thumb img');
+          if(img&&imgEl){imgEl.src=img; imgEl.removeAttribute('data-tp-logo-fallback');}
+          if(e.title&&e.title.$t){
+            var tt=card.querySelector('h3 a'); if(tt){tt.textContent=e.title.$t;}
+            if(imgEl){imgEl.alt=e.title.$t;}
+          }
+          if(e.summary&&e.summary.$t){var sn=card.querySelector('.card-snippet'); if(sn){sn.textContent=e.summary.$t;}}
+        }).catch(function(){});
+      })(tpHomeFixed8[j]);
+    }
+  })();
+  /* v175 image SEO: lazy-load post-body images (hero stays eager for LCP) + descriptive alt
+     for hero/product-named gadget images. Post-body alt text is already complete in every
+     post (verified old + new); gadget images are hidden duplicates of body images, so
+     shot-NN files keep empty alt (decorative) and only descriptive filenames get alt. */
+  (function(){
+    var bodyImgs=document.querySelectorAll('.post-body img');
+    for(var i=0;i<bodyImgs.length;i++){
+      if(i===0){continue;}
+      bodyImgs[i].setAttribute('loading','lazy');
+      bodyImgs[i].setAttribute('decoding','async');
+    }
+    var gImgs=document.querySelectorAll("img[id^='Image'][id$='_img']");
+    for(var j=0;j<gImgs.length;j++){
+      var im=gImgs[j];
+      if(im.getAttribute('alt')){continue;}
+      var src=im.getAttribute('src')||'';
+      var m=/\/([^\/]+)\.(png|jpe?g|webp|gif)$/i.exec(src);
+      if(!m){continue;}
+      var name=m[1];
+      if(/^(shot|image|img|photo|pic)[-_ ]?\d*$/i.test(name)){continue;}
+      if(/logo/i.test(name)){continue;}
+      var words=name.replace(/[-_]+/g,' ').replace(/\b\w/g,function(c){return c.toUpperCase();});
+      im.setAttribute('alt',words);
+    }
+  })();
+  /* v54: hide the price label + empty price box when the post has no price (not in catalog) — keeps the WhatsApp button + note. */
+  /* v55: also hide the price card's empty .post-actions row (its Buy Now button is hidden, leaving a blank pink box). */
+  var tpSidePrice=document.querySelector('.side-price[data-tp-price]');
+  if(tpSidePrice&&!tpSidePrice.textContent.trim()){
+    var tpPriceCard=tpSidePrice.closest('.side-price-card');
+    var tpPriceLabel=tpPriceCard?tpPriceCard.querySelector('.side-price-label'):null;
+    var tpPriceActions=tpPriceCard?tpPriceCard.querySelector('.post-actions'):null;
+    tpSidePrice.style.display='none';
+    if(tpPriceLabel){tpPriceLabel.style.display='none';}
+    if(tpPriceActions){tpPriceActions.style.display='none';}
+  }
+  /* v50: light two-column product page — mark the article + body when a sidebar exists. */
+  var tpSide=document.querySelector('.post-sidebar');
+  if(tpSide){var tpArt=tpSide.closest('.post-full');if(tpArt){tpArt.classList.add('post-product');}document.body.classList.add('tp-product-page');}
+  /* ----- checkout + thank-you views ----- */
+  function tpShowView(which){
+    document.body.classList.remove('tp-view-checkout','tp-view-thankyou');
+    if(which==='checkout'){document.body.classList.add('tp-view-checkout');}
+    if(which==='thankyou'){document.body.classList.add('tp-view-thankyou');}
+    window.scrollTo(0,0);
+  }
+  function tpRenderSummary(){
+    var s=document.getElementById('tpOrderSummary');
+    if(!s){return;}
+    if(tpCart.length===0){
+      s.innerHTML='<p>কার্ট খালি আছে।</p>';
+      return;
+    }
+    var h='';
+    for(var i=0;i<tpCart.length;i++){
+      var it=tpCart[i],p=tpCatalog[it.id];if(!p){continue;}
+      var plan=p.plans[it.plan];
+      h+='<div class="tp-sum-line"><span>'+p.name+(plan.label?' ('+plan.label+')':'')+' × '+tpBn(it.qty)+'</span><span>'+tpTaka(plan.price*it.qty)+'</span></div>';
+    }
+    h+='<div class="tp-sum-total"><span>মোট</span><span>'+tpTaka(tpCartTotal())+'</span></div>';
+    s.innerHTML=h;
+  }
+  function tpRefreshCheckout(){
+    tpRenderSummary();
+    var sub=document.getElementById('tpSubmitOrder');
+    if(sub){sub.textContent='অর্ডার করুন — '+tpTaka(tpCartTotal());}
+  }
+  function tpOpenCheckout(){
+    var empty=document.getElementById('tpCheckoutEmpty'),
+        grid=document.getElementById('tpCheckoutGrid');
+    if(tpCart.length===0){
+      if(empty){empty.style.display='block';}
+      if(grid){grid.style.display='none';}
+    }else{
+      if(empty){empty.style.display='none';}
+      if(grid){grid.style.display='';}
+    }
+    tpRefreshCheckout();
+    tpShowView('checkout');
+  }
+  var tpBack=document.getElementById('tpCheckoutBack');
+  if(tpBack){tpBack.addEventListener('click',function(e){e.preventDefault();tpShowView(null);});}
+  var tpEmptyBrowse=document.getElementById('tpCheckoutEmptyBrowse');
+  if(tpEmptyBrowse){tpEmptyBrowse.addEventListener('click',function(e){e.preventDefault();tpShowView(null);var m=document.getElementById('main');if(m){m.scrollIntoView();}});}
+  var tpTyBrowse=document.getElementById('tpThankyouBrowse');
+  if(tpTyBrowse){tpTyBrowse.addEventListener('click',function(e){e.preventDefault();tpShowView(null);var m2=document.getElementById('main');if(m2){m2.scrollIntoView();}});}
+  /* ----- bKash number copy ----- */
+  var tpCopy=document.getElementById('tpBkashCopy');
+  if(tpCopy){
+    tpCopy.addEventListener('click',function(){
+      var no='01919052411';
+      function done(){
+        var c=document.getElementById('tpBkashCopied');
+        if(c){c.style.display='inline';setTimeout(function(){c.style.display='none';},2000);}
+        tpCopy.textContent='কপি হয়েছে ✓';
+        setTimeout(function(){tpCopy.textContent='কপি করুন';},2000);
+      }
+      try{
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(no).then(done,function(){done();});}
+        else{
+          var ta=document.createElement('textarea');ta.value=no;document.body.appendChild(ta);ta.select();
+          try{document.execCommand('copy');}catch(e2){}
+          document.body.removeChild(ta);done();
+        }
+      }catch(e){done();}
+    });
+  }
+  /* ----- place order ----- */
+  var tpForm=document.getElementById('tpCheckoutForm');
+  if(tpForm){
+    tpForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var name=document.getElementById('tpName').value.trim(),
+          phone=document.getElementById('tpPhone').value.replace(/[^0-9]/g,''),
+          email=document.getElementById('tpEmail').value.trim(),
+          trx=document.getElementById('tpTrxId').value.trim();
+      var ok=true;
+      function mark(fid,valid){
+        var f=document.getElementById(fid);
+        if(f){f.classList.toggle('tp-invalid',!valid);}
+        if(!valid){ok=false;}
+      }
+      mark('tpFieldName',name.length>0);
+      mark('tpFieldPhone',/^01[3-9][0-9]{8}$/.test(phone));
+      mark('tpFieldEmail',email===''||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+      mark('tpFieldTrx',trx.length>=4);
+      if(!ok||tpCart.length===0){return;}
+      /* order number: TP-YYYYMMDD-XXXX */
+      var d=new Date();
+      function p2(n){return (n<10?'0':'')+n;}
+      var orderNo='TP-'+d.getFullYear()+p2(d.getMonth()+1)+p2(d.getDate())+'-'+Math.floor(1000+Math.random()*9000);
+      /* WhatsApp order message for the seller */
+      var lines=[];
+      lines.push('নতুন অর্ডার — Themes Plugin');
+      lines.push('অর্ডার নম্বর: '+orderNo);
+      lines.push('--------------------------');
+      for(var i=0;i<tpCart.length;i++){
+        var it=tpCart[i],p=tpCatalog[it.id];if(!p){continue;}
+        var plan=p.plans[it.plan];
+        lines.push(tpBn(i+1)+'. '+p.name+(plan.label?' ('+plan.label+')':'')+' — '+tpTaka(plan.price)+' × '+tpBn(it.qty)+' = '+tpTaka(plan.price*it.qty));
+      }
+      lines.push('--------------------------');
+      lines.push('মোট: '+tpTaka(tpCartTotal()));
+      lines.push('নাম: '+name);
+      lines.push('মোবাইল: '+phone);
+      if(email){lines.push('ইমেইল: '+email);}
+      lines.push('TrxID: '+trx);
+      var msg=lines.join('\n');
+      /* v34: record the order in the Google Form/Sheet too (backup if the buyer never sends the WhatsApp message). Fire-and-forget — never blocks the order, the WhatsApp tab, or the thank-you view. */
+      try{
+        var tpFormData=new URLSearchParams();
+        var tpItemsText=[];
+        for(var fi=0;fi<tpCart.length;fi++){var fIt=tpCart[fi],fP=tpCatalog[fIt.id];if(!fP){continue;}var fPl=fP.plans[fIt.plan];tpItemsText.push(tpBn(fi+1)+'. '+fP.name+(fPl.label?' ('+fPl.label+')':'')+' — '+tpTaka(fPl.price)+' × '+tpBn(fIt.qty)+' = '+tpTaka(fPl.price*fIt.qty));}
+        tpFormData.append('entry.324399226',orderNo);
+        tpFormData.append('entry.354065511',tpItemsText.join('\n'));
+        tpFormData.append('entry.1337243729',tpTaka(tpCartTotal()));
+        tpFormData.append('entry.1486468965',name);
+        tpFormData.append('entry.456639568',phone);
+        tpFormData.append('entry.1302555239',email);
+        tpFormData.append('entry.1646003108',trx);
+        tpFormData.append('entry.1194253897',d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())+' '+p2(d.getHours())+':'+p2(d.getMinutes())+' PST');
+        if(window.fetch){var tpReq=fetch('https://docs.google.com/forms/d/e/1FAIpQLSfZSHpA1IrQ_1YTc2KtasZrZBpb3hoSlg9l-VVovsLany5rig/formResponse',{method:'POST',mode:'no-cors',body:tpFormData});if(tpReq&&tpReq.catch){tpReq.catch(function(){});}}
+      }catch(tpFormErr){}
+      /* thank-you summary (capture before clearing the cart) */
+      var ty=document.getElementById('tpThankyouSummary');
+      if(ty){
+        var sh='<h3 style="margin:0 0 8px">অর্ডার সারাংশ</h3>';
+        for(var j=0;j<tpCart.length;j++){
+          var it2=tpCart[j],pp=tpCatalog[it2.id];if(!pp){continue;}
+          var pl2=pp.plans[it2.plan];
+          sh+='<div class="tp-sum-line"><span>'+pp.name+(pl2.label?' ('+pl2.label+')':'')+' × '+tpBn(it2.qty)+'</span><span>'+tpTaka(pl2.price*it2.qty)+'</span></div>';
+        }
+        sh+='<div class="tp-sum-total"><span>মোট</span><span>'+tpTaka(tpCartTotal())+'</span></div>';
+        sh+='<div class="tp-sum-line"><span>TrxID</span><span>'+trx+'</span></div>';
+        ty.innerHTML=sh;
+      }
+      var ono=document.getElementById('tpOrderNo');
+      if(ono){ono.textContent=orderNo;}
+      tpCart=[];tpSaveCart(tpCart);tpUpdateBadge();tpRenderCart();
+      window.open('https://wa.me/8801919052411?text='+encodeURIComponent(msg),'_blank');
+      tpShowView('thankyou');
+    });
+  }
+  tpUpdateBadge();
+  tpRenderCart();
+  tpRefreshCatalogUrls();
+})();
+//]]>
+</script>
+</body>
+</html>
